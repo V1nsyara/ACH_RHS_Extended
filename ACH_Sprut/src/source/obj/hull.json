@@ -1,0 +1,3319 @@
+{
+ "prefab": "Assets/Resources_moved/ModelPrefabs/RU/RU_SPRUT.prefab",
+ "nodes": [
+  {
+   "path": "RU_SPRUT",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/Armored",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/BaseOptics",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/BaseOptics/RU_TanktrakLSD",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/BaseOptics/RU_TanktrakRSD",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/SprutSDM",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/SprutSDM/RU_TanktrakLSDM",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/SprutSDM/RU_TanktrakRSDM",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/BaseArmor",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/000_skinned_Chassis",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/001_skinned_Armored",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/002_skinned_BaseOptics",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/003_skinned_RU_TanktrakLSD",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/004_skinned_RU_TanktrakRSD",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/005_skinned_SprutSDM",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/006_skinned_RU_TanktrakLSDM",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/007_skinned_RU_TanktrakRSDM",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/000_skinned_Chassis",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/001_skinned_Armored",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/002_skinned_BaseOptics",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/003_skinned_RU_TanktrakLSD",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/004_skinned_RU_TanktrakRSD",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/005_skinned_SprutSDM",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/006_skinned_RU_TanktrakLSDM",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/007_skinned_RU_TanktrakRSDM",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Cube",
+   "active": true,
+   "pos": [
+    -0.0,
+    1.21,
+    -0.7
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    7.19333
+   ],
+   "up": [
+    -0.0,
+    1.24506,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.8099,
+    -0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/VFXPoint_OnSmokeAbility",
+   "active": true,
+   "pos": [
+    -0.0,
+    4.75991,
+    9.13199
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/exhaust_right",
+   "active": true,
+   "pos": [
+    -1.07,
+    1.15189,
+    -3.152
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/exhaust_left",
+   "active": true,
+   "pos": [
+    1.13,
+    1.21189,
+    -3.162
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/dust_point_left",
+   "active": true,
+   "pos": [
+    1.4,
+    0.0619,
+    0.068
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/dust_point_right",
+   "active": true,
+   "pos": [
+    -1.4,
+    0.0619,
+    0.068
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/death",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0599,
+    0.132
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR000SD",
+   "active": true,
+   "pos": [
+    1.48429,
+    0.76056,
+    2.51324
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR000SDM",
+   "active": true,
+   "pos": [
+    1.4578,
+    0.78946,
+    2.58008
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR008SD",
+   "active": true,
+   "pos": [
+    1.44729,
+    0.73217,
+    -3.02716
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR008SDM",
+   "active": true,
+   "pos": [
+    1.39293,
+    0.72702,
+    -3.09726
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR009SD",
+   "active": true,
+   "pos": [
+    1.42467,
+    0.94688,
+    -2.15082
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR009SDM",
+   "active": true,
+   "pos": [
+    1.32963,
+    0.90265,
+    -2.12325
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR010SD",
+   "active": true,
+   "pos": [
+    1.46298,
+    0.94688,
+    -1.4477
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR010SDM",
+   "active": true,
+   "pos": [
+    1.51506,
+    0.91176,
+    -1.45051
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR011SD",
+   "active": true,
+   "pos": [
+    1.42467,
+    0.94688,
+    -0.72952
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR011SDM",
+   "active": true,
+   "pos": [
+    1.32963,
+    0.92318,
+    -0.72993
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR012SD",
+   "active": true,
+   "pos": [
+    1.46298,
+    0.94688,
+    -0.02382
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR012SDM",
+   "active": true,
+   "pos": [
+    1.51506,
+    0.93731,
+    -0.03805
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR013SD",
+   "active": true,
+   "pos": [
+    1.42467,
+    0.94688,
+    0.68577
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR013SDM",
+   "active": true,
+   "pos": [
+    1.32963,
+    0.93361,
+    0.68294
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR014SD",
+   "active": true,
+   "pos": [
+    1.46298,
+    0.94688,
+    1.37374
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/LR014SDM",
+   "active": true,
+   "pos": [
+    1.51506,
+    0.93731,
+    1.37482
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR000SD",
+   "active": true,
+   "pos": [
+    -1.48429,
+    0.76056,
+    2.51324
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR000SDM",
+   "active": true,
+   "pos": [
+    -1.4578,
+    0.78946,
+    2.58008
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR008SD",
+   "active": true,
+   "pos": [
+    -1.4462,
+    0.73217,
+    -3.02716
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR008SDM",
+   "active": true,
+   "pos": [
+    -1.39293,
+    0.72702,
+    -3.09726
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR009SD",
+   "active": true,
+   "pos": [
+    -1.42467,
+    0.94688,
+    -2.15082
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR009SDM",
+   "active": true,
+   "pos": [
+    -1.32963,
+    0.90265,
+    -2.12325
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR010SD",
+   "active": true,
+   "pos": [
+    -1.46298,
+    0.94688,
+    -1.4477
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR010SDM",
+   "active": true,
+   "pos": [
+    -1.51506,
+    0.91176,
+    -1.45051
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR011SD",
+   "active": true,
+   "pos": [
+    -1.42467,
+    0.94688,
+    -0.72952
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR011SDM",
+   "active": true,
+   "pos": [
+    -1.32963,
+    0.92318,
+    -0.72993
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR012SD",
+   "active": true,
+   "pos": [
+    -1.46298,
+    0.94688,
+    -0.02382
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR012SDM",
+   "active": true,
+   "pos": [
+    -1.51506,
+    0.93731,
+    -0.03805
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR013SD",
+   "active": true,
+   "pos": [
+    -1.42467,
+    0.94688,
+    0.68577
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR013SDM",
+   "active": true,
+   "pos": [
+    -1.32963,
+    0.93361,
+    0.68294
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR014SD",
+   "active": true,
+   "pos": [
+    -1.46298,
+    0.94688,
+    1.37374
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/RR014SDM",
+   "active": true,
+   "pos": [
+    -1.51506,
+    0.93731,
+    1.37482
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/shnorkel",
+   "active": true,
+   "pos": [
+    -1.30756,
+    1.77399,
+    -1.7411
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/shnorkel/shnorkel_01",
+   "active": true,
+   "pos": [
+    -1.30756,
+    1.84582,
+    -1.7411
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/WShield_Helper_01",
+   "active": true,
+   "pos": [
+    0.0,
+    1.46778,
+    3.30084
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/WShield_Helper_01/WShield_Helper",
+   "active": true,
+   "pos": [
+    0.0,
+    1.39764,
+    3.5274
+   ],
+   "forward": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    -0.0,
+    -1.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/WShield_Main",
+   "active": true,
+   "pos": [
+    -3e-05,
+    1.39545,
+    3.55752
+   ],
+   "forward": [
+    0.0,
+    0.96745,
+    0.25305
+   ],
+   "up": [
+    0.0,
+    0.25305,
+    -0.96745
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/body/WShield_Main/WShield_Main_01",
+   "active": true,
+   "pos": [
+    0.0,
+    1.44378,
+    3.44847
+   ],
+   "forward": [
+    0.0,
+    0.96745,
+    0.25306
+   ],
+   "up": [
+    0.0,
+    0.25306,
+    -0.96745
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L001SD",
+   "active": true,
+   "pos": [
+    1.1985,
+    0.33497,
+    1.7772
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L001SD/LR001SD",
+   "active": true,
+   "pos": [
+    1.46977,
+    0.33336,
+    1.77511
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L001SDM",
+   "active": true,
+   "pos": [
+    1.15196,
+    0.33497,
+    1.78017
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L001SDM/LR001SDM",
+   "active": true,
+   "pos": [
+    1.46729,
+    0.33191,
+    1.7814
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L002SD",
+   "active": true,
+   "pos": [
+    1.1985,
+    0.33497,
+    1.04978
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L002SD/LR002SD",
+   "active": true,
+   "pos": [
+    1.46977,
+    0.33336,
+    1.04769
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L002SDM",
+   "active": true,
+   "pos": [
+    1.15196,
+    0.33497,
+    1.04345
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L002SDM/LR002SDM",
+   "active": true,
+   "pos": [
+    1.46729,
+    0.33191,
+    1.04468
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L003SD",
+   "active": true,
+   "pos": [
+    1.1985,
+    0.33497,
+    0.33344
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L003SD/LR003SD",
+   "active": true,
+   "pos": [
+    1.46977,
+    0.33336,
+    0.33135
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L003SDM",
+   "active": true,
+   "pos": [
+    1.15196,
+    0.33497,
+    0.33105
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L003SDM/LR003SDM",
+   "active": true,
+   "pos": [
+    1.46729,
+    0.33191,
+    0.33228
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L004SD",
+   "active": true,
+   "pos": [
+    1.1985,
+    0.33497,
+    -0.38413
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L004SD/LR004SD",
+   "active": true,
+   "pos": [
+    1.46977,
+    0.33336,
+    -0.38622
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L004SDM",
+   "active": true,
+   "pos": [
+    1.15196,
+    0.33497,
+    -0.38661
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L004SDM/LR004SDM",
+   "active": true,
+   "pos": [
+    1.46729,
+    0.33191,
+    -0.38538
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L005SD",
+   "active": true,
+   "pos": [
+    1.1985,
+    0.33497,
+    -1.0862
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L005SD/LR005SD",
+   "active": true,
+   "pos": [
+    1.46977,
+    0.33336,
+    -1.08829
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L005SDM",
+   "active": true,
+   "pos": [
+    1.15196,
+    0.33497,
+    -1.09356
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L005SDM/LR005SDM",
+   "active": true,
+   "pos": [
+    1.46729,
+    0.33191,
+    -1.09233
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L006SD",
+   "active": true,
+   "pos": [
+    1.1985,
+    0.33497,
+    -1.80666
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L006SD/LR006SD",
+   "active": true,
+   "pos": [
+    1.46977,
+    0.33336,
+    -1.80874
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L006SDM",
+   "active": true,
+   "pos": [
+    1.15196,
+    0.33497,
+    -1.81336
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L006SDM/LR006SDM",
+   "active": true,
+   "pos": [
+    1.46729,
+    0.33191,
+    -1.81213
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L007SD",
+   "active": true,
+   "pos": [
+    1.1985,
+    0.33497,
+    -2.52231
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L007SD/LR007SD",
+   "active": true,
+   "pos": [
+    1.46977,
+    0.33336,
+    -2.5244
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L007SDM",
+   "active": true,
+   "pos": [
+    1.15196,
+    0.33497,
+    -2.5207
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/L007SDM/LR007SDM",
+   "active": true,
+   "pos": [
+    1.46729,
+    0.33191,
+    -2.51947
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R001SD",
+   "active": true,
+   "pos": [
+    -1.1985,
+    0.33497,
+    1.7772
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R001SD/RR001SD",
+   "active": true,
+   "pos": [
+    -1.46977,
+    0.33336,
+    1.77511
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R001SDM",
+   "active": true,
+   "pos": [
+    -1.15196,
+    0.33497,
+    1.78017
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R001SDM/RR001SDM",
+   "active": true,
+   "pos": [
+    -1.46729,
+    0.33191,
+    1.7814
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R002SD",
+   "active": true,
+   "pos": [
+    -1.1985,
+    0.33497,
+    1.04978
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R002SD/RR002SD",
+   "active": true,
+   "pos": [
+    -1.46977,
+    0.33336,
+    1.04769
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R002SDM",
+   "active": true,
+   "pos": [
+    -1.15196,
+    0.33497,
+    1.04345
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R002SDM/RR002SDM",
+   "active": true,
+   "pos": [
+    -1.46729,
+    0.33191,
+    1.04468
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R003SD",
+   "active": true,
+   "pos": [
+    -1.1985,
+    0.33497,
+    0.33344
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R003SD/RR003SD",
+   "active": true,
+   "pos": [
+    -1.46977,
+    0.33336,
+    0.33135
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R003SDM",
+   "active": true,
+   "pos": [
+    -1.15196,
+    0.33497,
+    0.33105
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R003SDM/RR003SDM",
+   "active": true,
+   "pos": [
+    -1.46729,
+    0.33191,
+    0.33228
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R004SD",
+   "active": true,
+   "pos": [
+    -1.1985,
+    0.33497,
+    -0.38413
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R004SD/RR004SD",
+   "active": true,
+   "pos": [
+    -1.46977,
+    0.33336,
+    -0.38622
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R004SDM",
+   "active": true,
+   "pos": [
+    -1.15196,
+    0.33497,
+    -0.38661
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R004SDM/RR004SDM",
+   "active": true,
+   "pos": [
+    -1.46729,
+    0.33191,
+    -0.38538
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R005SD",
+   "active": true,
+   "pos": [
+    -1.1985,
+    0.33497,
+    -1.0862
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R005SD/RR005SD",
+   "active": true,
+   "pos": [
+    -1.46977,
+    0.33336,
+    -1.08829
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R005SDM",
+   "active": true,
+   "pos": [
+    -1.15196,
+    0.33497,
+    -1.09356
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R005SDM/RR005SDM",
+   "active": true,
+   "pos": [
+    -1.46729,
+    0.33191,
+    -1.09233
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R006SD",
+   "active": true,
+   "pos": [
+    -1.1985,
+    0.33497,
+    -1.80666
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R006SD/RR006SD",
+   "active": true,
+   "pos": [
+    -1.46977,
+    0.33336,
+    -1.80874
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R006SDM",
+   "active": true,
+   "pos": [
+    -1.15196,
+    0.33497,
+    -1.81336
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R006SDM/RR006SDM",
+   "active": true,
+   "pos": [
+    -1.46729,
+    0.33191,
+    -1.81213
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R007SD",
+   "active": true,
+   "pos": [
+    -1.1985,
+    0.33497,
+    -2.52231
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R007SD/RR007SD",
+   "active": true,
+   "pos": [
+    -1.46977,
+    0.33336,
+    -2.5244
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R007SDM",
+   "active": true,
+   "pos": [
+    -1.15196,
+    0.33497,
+    -2.5207
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT/root/R007SDM/RR007SDM",
+   "active": true,
+   "pos": [
+    -1.46729,
+    0.33191,
+    -2.51947
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "node": "RU_SPRUT/Chassis",
+   "mesh": "Chassis",
+   "active": true,
+   "verts": 10136,
+   "tris": 8079,
+   "bones": [
+    "WShield_Helper",
+    "WShield_Helper_01",
+    "WShield_Main",
+    "WShield_Main_01",
+    "body"
+   ],
+   "min": [
+    -1.607,
+    0.435,
+    -3.59
+   ],
+   "max": [
+    1.607,
+    1.812,
+    3.575
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/Armored",
+   "mesh": "ArmoredHull",
+   "active": false,
+   "verts": 17348,
+   "tris": 9780,
+   "bones": [
+    "body"
+   ],
+   "min": [
+    -1.993,
+    0.622,
+    -3.486
+   ],
+   "max": [
+    1.993,
+    1.762,
+    3.728
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/BaseOptics",
+   "mesh": "SprutSD",
+   "active": true,
+   "verts": 18563,
+   "tris": 16876,
+   "bones": [
+    "L001SD",
+    "L002SD",
+    "L003SD",
+    "L004SD",
+    "L005SD",
+    "L006SD",
+    "L007SD",
+    "LR000SD",
+    "LR001SD",
+    "LR002SD",
+    "LR003SD",
+    "LR004SD",
+    "LR005SD",
+    "LR006SD",
+    "LR007SD",
+    "LR008SD",
+    "LR009SD",
+    "LR010SD",
+    "LR011SD",
+    "LR012SD",
+    "LR013SD",
+    "LR014SD",
+    "R001SD",
+    "R002SD",
+    "R003SD",
+    "R004SD",
+    "R005SD",
+    "R006SD",
+    "R007SD",
+    "RR000SD",
+    "RR001SD",
+    "RR002SD",
+    "RR003SD",
+    "RR004SD",
+    "RR005SD",
+    "RR006SD",
+    "RR007SD",
+    "RR008SD",
+    "RR009SD",
+    "RR010SD",
+    "RR011SD",
+    "RR012SD",
+    "RR013SD",
+    "RR014SD",
+    "body",
+    "shnorkel",
+    "shnorkel_01"
+   ],
+   "min": [
+    -1.645,
+    0.034,
+    -3.618
+   ],
+   "max": [
+    1.645,
+    1.846,
+    3.574
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/BaseOptics/RU_TanktrakLSD",
+   "mesh": "RU_TanktrakLSD",
+   "active": true,
+   "verts": 2176,
+   "tris": 2212,
+   "bones": [
+    "L001SD",
+    "L002SD",
+    "L003SD",
+    "L004SD",
+    "L005SD",
+    "L006SD",
+    "L007SD",
+    "body"
+   ],
+   "min": [
+    1.213,
+    -0.012,
+    -3.377
+   ],
+   "max": [
+    1.57,
+    1.085,
+    2.814
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/BaseOptics/RU_TanktrakRSD",
+   "mesh": "RU_TanktrakRSD",
+   "active": true,
+   "verts": 2176,
+   "tris": 2212,
+   "bones": [
+    "R001SD",
+    "R002SD",
+    "R003SD",
+    "R004SD",
+    "R005SD",
+    "R006SD",
+    "R007SD",
+    "body"
+   ],
+   "min": [
+    -1.57,
+    -0.012,
+    -3.377
+   ],
+   "max": [
+    -1.213,
+    1.085,
+    2.814
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/SprutSDM",
+   "mesh": "SprutSDM",
+   "active": false,
+   "verts": 15371,
+   "tris": 13906,
+   "bones": [
+    "L001SDM",
+    "L002SDM",
+    "L003SDM",
+    "L004SDM",
+    "L005SDM",
+    "L006SDM",
+    "L007SDM",
+    "LR000SDM",
+    "LR001SDM",
+    "LR002SDM",
+    "LR003SDM",
+    "LR004SDM",
+    "LR005SDM",
+    "LR006SDM",
+    "LR007SDM",
+    "LR008SDM",
+    "LR009SDM",
+    "LR010SDM",
+    "LR011SDM",
+    "LR012SDM",
+    "LR013SDM",
+    "LR014SDM",
+    "R001SDM",
+    "R002SDM",
+    "R003SDM",
+    "R004SDM",
+    "R005SDM",
+    "R006SDM",
+    "R007SDM",
+    "RR000SDM",
+    "RR001SDM",
+    "RR002SDM",
+    "RR003SDM",
+    "RR004SDM",
+    "RR005SDM",
+    "RR006SDM",
+    "RR007SDM",
+    "RR008SDM",
+    "RR009SDM",
+    "RR010SDM",
+    "RR011SDM",
+    "RR012SDM",
+    "RR013SDM",
+    "RR014SDM",
+    "body",
+    "shnorkel",
+    "shnorkel_01"
+   ],
+   "min": [
+    -1.646,
+    0.047,
+    -3.567
+   ],
+   "max": [
+    1.646,
+    1.846,
+    3.574
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/SprutSDM/RU_TanktrakLSDM",
+   "mesh": "RU_TanktrakLSDM",
+   "active": false,
+   "verts": 1287,
+   "tris": 1400,
+   "bones": [
+    "L001SDM",
+    "L002SDM",
+    "L003SDM",
+    "L004SDM",
+    "L005SDM",
+    "L006SDM",
+    "L007SDM",
+    "body"
+   ],
+   "min": [
+    1.171,
+    -0.011,
+    -3.412
+   ],
+   "max": [
+    1.527,
+    1.108,
+    2.865
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/SprutSDM/RU_TanktrakRSDM",
+   "mesh": "RU_TanktrakRSDM",
+   "active": false,
+   "verts": 1287,
+   "tris": 1400,
+   "bones": [
+    "R001SDM",
+    "R002SDM",
+    "R003SDM",
+    "R004SDM",
+    "R005SDM",
+    "R006SDM",
+    "R007SDM",
+    "body"
+   ],
+   "min": [
+    -1.527,
+    -0.011,
+    -3.412
+   ],
+   "max": [
+    -1.171,
+    1.108,
+    2.865
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/000_skinned_Chassis",
+   "mesh": "02_Chassis",
+   "active": true,
+   "verts": 4518,
+   "tris": 3232,
+   "bones": [
+    "WShield_Helper",
+    "WShield_Helper_01",
+    "WShield_Main",
+    "WShield_Main_01",
+    "body"
+   ],
+   "min": [
+    -1.607,
+    0.435,
+    -3.586
+   ],
+   "max": [
+    1.607,
+    1.81,
+    3.574
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/001_skinned_Armored",
+   "mesh": "02_ArmoredHull",
+   "active": false,
+   "verts": 6880,
+   "tris": 3912,
+   "bones": [
+    "body"
+   ],
+   "min": [
+    -1.993,
+    0.623,
+    -3.486
+   ],
+   "max": [
+    1.993,
+    1.756,
+    3.726
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/002_skinned_BaseOptics",
+   "mesh": "02_SprutSD",
+   "active": true,
+   "verts": 8554,
+   "tris": 6751,
+   "bones": [
+    "L001SD",
+    "L002SD",
+    "L003SD",
+    "L004SD",
+    "L005SD",
+    "L006SD",
+    "L007SD",
+    "LR000SD",
+    "LR001SD",
+    "LR002SD",
+    "LR003SD",
+    "LR004SD",
+    "LR005SD",
+    "LR006SD",
+    "LR007SD",
+    "LR008SD",
+    "LR009SD",
+    "LR010SD",
+    "LR011SD",
+    "LR012SD",
+    "LR013SD",
+    "LR014SD",
+    "R001SD",
+    "R002SD",
+    "R003SD",
+    "R004SD",
+    "R005SD",
+    "R006SD",
+    "R007SD",
+    "RR000SD",
+    "RR001SD",
+    "RR002SD",
+    "RR003SD",
+    "RR004SD",
+    "RR005SD",
+    "RR006SD",
+    "RR007SD",
+    "RR008SD",
+    "RR009SD",
+    "RR010SD",
+    "RR011SD",
+    "RR012SD",
+    "RR013SD",
+    "RR014SD",
+    "body",
+    "shnorkel",
+    "shnorkel_01"
+   ],
+   "min": [
+    -1.645,
+    0.034,
+    -3.618
+   ],
+   "max": [
+    1.645,
+    1.846,
+    3.574
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/003_skinned_RU_TanktrakLSD",
+   "mesh": "02_RU_TanktrakLSD",
+   "active": true,
+   "verts": 958,
+   "tris": 885,
+   "bones": [
+    "L001SD",
+    "L002SD",
+    "L003SD",
+    "L004SD",
+    "L005SD",
+    "L006SD",
+    "L007SD",
+    "body"
+   ],
+   "min": [
+    1.213,
+    -0.012,
+    -3.354
+   ],
+   "max": [
+    1.541,
+    1.063,
+    2.791
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/004_skinned_RU_TanktrakRSD",
+   "mesh": "02_RU_TanktrakRSD",
+   "active": true,
+   "verts": 958,
+   "tris": 885,
+   "bones": [
+    "R001SD",
+    "R002SD",
+    "R003SD",
+    "R004SD",
+    "R005SD",
+    "R006SD",
+    "R007SD",
+    "body"
+   ],
+   "min": [
+    -1.541,
+    -0.012,
+    -3.354
+   ],
+   "max": [
+    -1.213,
+    1.063,
+    2.791
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/005_skinned_SprutSDM",
+   "mesh": "02_SprutSDM",
+   "active": false,
+   "verts": 6500,
+   "tris": 5562,
+   "bones": [
+    "L001SDM",
+    "L002SDM",
+    "L003SDM",
+    "L004SDM",
+    "L005SDM",
+    "L006SDM",
+    "L007SDM",
+    "LR000SDM",
+    "LR001SDM",
+    "LR002SDM",
+    "LR003SDM",
+    "LR004SDM",
+    "LR005SDM",
+    "LR006SDM",
+    "LR007SDM",
+    "LR008SDM",
+    "LR009SDM",
+    "LR010SDM",
+    "LR011SDM",
+    "LR012SDM",
+    "LR013SDM",
+    "LR014SDM",
+    "R001SDM",
+    "R002SDM",
+    "R003SDM",
+    "R004SDM",
+    "R005SDM",
+    "R006SDM",
+    "R007SDM",
+    "RR000SDM",
+    "RR001SDM",
+    "RR002SDM",
+    "RR003SDM",
+    "RR004SDM",
+    "RR005SDM",
+    "RR006SDM",
+    "RR007SDM",
+    "RR008SDM",
+    "RR009SDM",
+    "RR010SDM",
+    "RR011SDM",
+    "RR012SDM",
+    "RR013SDM",
+    "RR014SDM",
+    "body",
+    "shnorkel",
+    "shnorkel_01"
+   ],
+   "min": [
+    -1.64,
+    0.047,
+    -3.565
+   ],
+   "max": [
+    1.64,
+    1.846,
+    3.574
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/006_skinned_RU_TanktrakLSDM",
+   "mesh": "02_RU_TanktrakLSDM",
+   "active": false,
+   "verts": 594,
+   "tris": 560,
+   "bones": [
+    "L001SDM",
+    "L002SDM",
+    "L003SDM",
+    "L004SDM",
+    "L005SDM",
+    "L006SDM",
+    "L007SDM",
+    "body"
+   ],
+   "min": [
+    1.171,
+    -0.011,
+    -3.412
+   ],
+   "max": [
+    1.527,
+    1.108,
+    2.865
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level02/007_skinned_RU_TanktrakRSDM",
+   "mesh": "02_RU_TanktrakRSDM",
+   "active": false,
+   "verts": 595,
+   "tris": 560,
+   "bones": [
+    "R001SDM",
+    "R002SDM",
+    "R003SDM",
+    "R004SDM",
+    "R005SDM",
+    "R006SDM",
+    "R007SDM",
+    "body"
+   ],
+   "min": [
+    -1.527,
+    -0.011,
+    -3.412
+   ],
+   "max": [
+    -1.171,
+    1.108,
+    2.865
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/000_skinned_Chassis",
+   "mesh": "03_Chassis",
+   "active": true,
+   "verts": 767,
+   "tris": 403,
+   "bones": [
+    "WShield_Main",
+    "body"
+   ],
+   "min": [
+    -1.586,
+    0.435,
+    -3.564
+   ],
+   "max": [
+    1.586,
+    1.799,
+    3.574
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/001_skinned_Armored",
+   "mesh": "03_ArmoredHull",
+   "active": false,
+   "verts": 776,
+   "tris": 490,
+   "bones": [
+    "body"
+   ],
+   "min": [
+    -1.895,
+    0.721,
+    -3.486
+   ],
+   "max": [
+    1.895,
+    1.755,
+    3.628
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/002_skinned_BaseOptics",
+   "mesh": "03_SprutSD",
+   "active": true,
+   "verts": 1233,
+   "tris": 844,
+   "bones": [
+    "LR000SD",
+    "LR001SD",
+    "LR002SD",
+    "LR003SD",
+    "LR004SD",
+    "LR005SD",
+    "LR006SD",
+    "LR007SD",
+    "LR008SD",
+    "RR000SD",
+    "RR001SD",
+    "RR002SD",
+    "RR003SD",
+    "RR004SD",
+    "RR005SD",
+    "RR006SD",
+    "RR007SD",
+    "RR008SD",
+    "body",
+    "shnorkel",
+    "shnorkel_01"
+   ],
+   "min": [
+    -1.625,
+    0.038,
+    -3.601
+   ],
+   "max": [
+    1.626,
+    1.815,
+    3.574
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/003_skinned_RU_TanktrakLSD",
+   "mesh": "03_RU_TanktrakLSD",
+   "active": true,
+   "verts": 123,
+   "tris": 111,
+   "bones": [
+    "L001SD",
+    "L002SD",
+    "L003SD",
+    "L004SD",
+    "L005SD",
+    "L006SD",
+    "L007SD",
+    "body"
+   ],
+   "min": [
+    1.271,
+    0.012,
+    -3.33
+   ],
+   "max": [
+    1.541,
+    1.058,
+    2.737
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/004_skinned_RU_TanktrakRSD",
+   "mesh": "03_RU_TanktrakRSD",
+   "active": true,
+   "verts": 120,
+   "tris": 110,
+   "bones": [
+    "R001SD",
+    "R002SD",
+    "R003SD",
+    "R004SD",
+    "R005SD",
+    "R006SD",
+    "R007SD",
+    "body"
+   ],
+   "min": [
+    -1.541,
+    0.012,
+    -3.329
+   ],
+   "max": [
+    -1.271,
+    1.058,
+    2.737
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/005_skinned_SprutSDM",
+   "mesh": "03_SprutSDM",
+   "active": false,
+   "verts": 1070,
+   "tris": 695,
+   "bones": [
+    "LR000SDM",
+    "LR001SDM",
+    "LR002SDM",
+    "LR003SDM",
+    "LR004SDM",
+    "LR005SDM",
+    "LR006SDM",
+    "LR007SDM",
+    "LR008SDM",
+    "RR000SDM",
+    "RR001SDM",
+    "RR002SDM",
+    "RR003SDM",
+    "RR004SDM",
+    "RR005SDM",
+    "RR006SDM",
+    "RR007SDM",
+    "RR008SDM",
+    "RR013SDM",
+    "body",
+    "shnorkel",
+    "shnorkel_01"
+   ],
+   "min": [
+    -1.592,
+    0.053,
+    -3.565
+   ],
+   "max": [
+    1.576,
+    1.815,
+    3.574
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/006_skinned_RU_TanktrakLSDM",
+   "mesh": "03_RU_TanktrakLSDM",
+   "active": false,
+   "verts": 106,
+   "tris": 70,
+   "bones": [
+    "L001SDM",
+    "L002SDM",
+    "L003SDM",
+    "L004SDM",
+    "L005SDM",
+    "L006SDM",
+    "L007SDM",
+    "body"
+   ],
+   "min": [
+    1.171,
+    -0.011,
+    -3.35
+   ],
+   "max": [
+    1.527,
+    1.067,
+    2.782
+   ]
+  },
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Level03/007_skinned_RU_TanktrakRSDM",
+   "mesh": "03_RU_TanktrakRSDM",
+   "active": false,
+   "verts": 99,
+   "tris": 71,
+   "bones": [
+    "R001SDM",
+    "R002SDM",
+    "R003SDM",
+    "R004SDM",
+    "R005SDM",
+    "R006SDM",
+    "R007SDM",
+    "body"
+   ],
+   "min": [
+    -1.527,
+    -0.011,
+    -3.35
+   ],
+   "max": [
+    -1.171,
+    1.071,
+    2.782
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "node": "RU_SPRUT/Chassis/(POLY FEW)_LODS-DON'T-DELETE-MANUALLY/Cube",
+   "skipped": "external"
+  }
+ ]
+}

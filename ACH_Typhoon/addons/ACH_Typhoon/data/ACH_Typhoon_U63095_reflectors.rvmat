@@ -1,0 +1,23 @@
+ambient[]={1,1,1,1};
+diffuse[]={0.5,0.5,0.5,1};
+forcedDiffuse[]={0,0,0,0};
+emmisive[]={0,0,0,1};
+specular[]={0,0,0,1};
+specularPower=100;
+renderFlags[]=
+{
+	"NoAlphaWrite"
+};
+nextPass="ACH_Typhoon\data\ACH_Typhoon_U63095_glass-pass2.rvmat";
+PixelShaderID="Glass";
+VertexShaderID="Glass";
+class Stage1
+{
+	texture="#(ai,64,64,1)fresnelGlass()";
+	uvSource="none";
+};
+class Stage2
+{
+	texture="ACH_Typhoon\data\ACH_Typhoon_U63095_reflect_co.paa";
+	uvSource="none";
+};

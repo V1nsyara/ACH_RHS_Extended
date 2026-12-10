@@ -1,0 +1,599 @@
+{
+ "prefab": "Assets/Resources_moved/ModelPrefabs/US/Turrets/US_Stryker_MGS/US_STRYKER_MGS_M2.prefab",
+ "nodes": [
+  {
+   "path": "US_STRYKER_MGS_M2",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body",
+   "active": true,
+   "pos": [
+    0.0,
+    1.2174,
+    0.38116
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0",
+   "active": true,
+   "pos": [
+    -0.00483,
+    1.90009,
+    -0.76589
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/turret_0_0",
+   "active": true,
+   "pos": [
+    -0.67197,
+    2.12153,
+    -0.7592
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/turret_0_0/weapon_0",
+   "active": true,
+   "pos": [
+    -0.73056,
+    2.47388,
+    -0.05267
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/turret_0_0/weapon_0/shell_spawn_0",
+   "active": true,
+   "pos": [
+    -0.73912,
+    2.49198,
+    1.11783
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/turret_0_0/weapon_0/M2Browning_Box",
+   "active": true,
+   "pos": [
+    -0.74206,
+    2.49198,
+    0.17083
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/turret_0_0/weapon_0/M2Browning_Box/M2_BOX",
+   "active": true,
+   "pos": [
+    -0.74206,
+    2.49198,
+    0.17083
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/turret_0_0/weapon_0/M2Browning_Box/M2_BOX/box",
+   "active": true,
+   "pos": [
+    -1.19815,
+    2.49198,
+    0.17083
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/turret_0_0/weapon_0/M2Browning_Box/M2_BOX/M2",
+   "active": true,
+   "pos": [
+    -0.74206,
+    2.49198,
+    0.17083
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/weapon_0_1",
+   "active": true,
+   "pos": [
+    0.04034,
+    2.49385,
+    -0.71339
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/weapon_0_1/eject_point",
+   "active": true,
+   "pos": [
+    0.00034,
+    2.44925,
+    -2.07969
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/weapon_0_1/shell_spawn_1_0",
+   "active": true,
+   "pos": [
+    0.33734,
+    2.74785,
+    -0.3103
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/weapon_0_1/M240C_coax_clean",
+   "active": true,
+   "pos": [
+    0.33734,
+    2.73185,
+    -1.00439
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/weapon_0_1/M240C_coax_clean/m240_coax_nobelt",
+   "active": true,
+   "pos": [
+    0.33734,
+    2.75585,
+    -0.93769
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/weapon_0_1/shell_spawn_0_0",
+   "active": true,
+   "pos": [
+    0.00034,
+    2.49486,
+    4.01911
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/weapon_0_1/recoil_0_0",
+   "active": true,
+   "pos": [
+    4e-05,
+    2.49524,
+    2.71833
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/weapon_0_1/scope_00",
+   "active": true,
+   "pos": [
+    -0.38122,
+    2.82452,
+    -1.90919
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/weapon_0_1/special_0",
+   "active": true,
+   "pos": [
+    -0.00434,
+    2.7274,
+    -2.48268
+   ],
+   "forward": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/root/body/turret_0/weapon_0_1/special_1",
+   "active": true,
+   "pos": [
+    -0.00049,
+    2.26702,
+    -2.07338
+   ],
+   "forward": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/Turret",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/Turret/000_skinned_Turret",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_STRYKER_MGS_M2/Turret/000_skinned_Turret",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "node": "US_STRYKER_MGS_M2/root/body/turret_0/turret_0_0/weapon_0/M2Browning_Box/M2_BOX/box",
+   "mesh": "box",
+   "active": true,
+   "verts": 202,
+   "tris": 126,
+   "bones": [],
+   "min": [
+    -1.138,
+    2.342,
+    -0.225
+   ],
+   "max": [
+    -0.807,
+    2.537,
+    -0.065
+   ]
+  },
+  {
+   "node": "US_STRYKER_MGS_M2/root/body/turret_0/turret_0_0/weapon_0/M2Browning_Box/M2_BOX/M2",
+   "mesh": "M2",
+   "active": true,
+   "verts": 3077,
+   "tris": 2462,
+   "bones": [],
+   "min": [
+    -0.911,
+    2.41,
+    -0.778
+   ],
+   "max": [
+    -0.652,
+    2.642,
+    1.119
+   ]
+  },
+  {
+   "node": "US_STRYKER_MGS_M2/root/body/turret_0/weapon_0_1/M240C_coax_clean/m240_coax_nobelt",
+   "mesh": "blast9",
+   "active": true,
+   "verts": 2783,
+   "tris": 2201,
+   "bones": [],
+   "min": [
+    0.264,
+    2.669,
+    -1.252
+   ],
+   "max": [
+    0.384,
+    2.801,
+    -0.31
+   ]
+  },
+  {
+   "node": "US_STRYKER_MGS_M2/Turret",
+   "mesh": "Turret",
+   "active": true,
+   "verts": 13336,
+   "tris": 10905,
+   "bones": [
+    "recoil_0_0",
+    "scope_00",
+    "special_0",
+    "special_1",
+    "turret_0",
+    "turret_0_0",
+    "weapon_0",
+    "weapon_0_1"
+   ],
+   "min": [
+    -1.201,
+    1.821,
+    -2.642
+   ],
+   "max": [
+    1.037,
+    3.263,
+    4.015
+   ]
+  },
+  {
+   "node": "US_STRYKER_MGS_M2/Turret/000_skinned_Turret",
+   "mesh": "02_Turret",
+   "active": true,
+   "verts": 5900,
+   "tris": 4363,
+   "bones": [
+    "recoil_0_0",
+    "scope_00",
+    "special_0",
+    "special_1",
+    "turret_0",
+    "turret_0_0",
+    "weapon_0",
+    "weapon_0_1"
+   ],
+   "min": [
+    -1.201,
+    1.821,
+    -2.642
+   ],
+   "max": [
+    1.037,
+    3.263,
+    4.015
+   ]
+  },
+  {
+   "node": "US_STRYKER_MGS_M2/Turret/000_skinned_Turret",
+   "mesh": "03_Turret",
+   "active": true,
+   "verts": 1659,
+   "tris": 1090,
+   "bones": [
+    "recoil_0_0",
+    "scope_00",
+    "special_0",
+    "special_1",
+    "turret_0",
+    "turret_0_0",
+    "weapon_0",
+    "weapon_0_1"
+   ],
+   "min": [
+    -1.201,
+    1.821,
+    -2.642
+   ],
+   "max": [
+    0.991,
+    2.999,
+    4.015
+   ]
+  }
+ ],
+ "skipped": []
+}

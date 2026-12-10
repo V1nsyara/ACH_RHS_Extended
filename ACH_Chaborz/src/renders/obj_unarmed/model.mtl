@@ -1,0 +1,14 @@
+newmtl ach_chaborz_m6_standard_co
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Chaborz/src/renders/tex_all/ach_chaborz_m6_standard_co.png
+
+newmtl PLAIN
+Kd 0.06 0.06 0.06
+
+newmtl ach_chaborz_m6_standard_ca
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Chaborz/src/renders/tex_all/ach_chaborz_m6_standard_ca.png
+
+newmtl ach_chaborz_m6_glass_ca
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Chaborz/src/renders/tex_all/ach_chaborz_m6_glass_ca.png

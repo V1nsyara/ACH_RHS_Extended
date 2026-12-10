@@ -1,0 +1,1019 @@
+[
+ {
+  "i": 0,
+  "name": "damagehide",
+  "type": "hide",
+  "bone": "damagehide",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 1,
+  "name": "hitglass1",
+  "type": "hide",
+  "bone": "glass1",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 2,
+  "name": "hitglass2",
+  "type": "hide",
+  "bone": "glass2",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 3,
+  "name": "hitglass3",
+  "type": "hide",
+  "bone": "glass3",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 4,
+  "name": "hitglass4",
+  "type": "hide",
+  "bone": "glass4",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 5,
+  "name": "hitglass5",
+  "type": "hide",
+  "bone": "glass5",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 6,
+  "name": "hitglass6",
+  "type": "hide",
+  "bone": "glass6",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 7,
+  "name": "wheel_1_1",
+  "type": "rotationX",
+  "bone": "wheel_1_1",
+  "axis": "wheel_1_1_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "center",
+  "axisPos": [
+   0.9201666116714478,
+   0.6354358196258545,
+   -2.7231431007385254
+  ],
+  "axisDir": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 8,
+  "name": "wheel_2_1",
+  "type": "rotationX",
+  "bone": "wheel_2_1",
+  "axis": "wheel_2_1_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "center",
+  "axisPos": [
+   -1.0022878646850586,
+   0.6354383230209351,
+   -2.723144292831421
+  ],
+  "axisDir": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 9,
+  "name": "wheel_1_2",
+  "type": "rotationX",
+  "bone": "wheel_1_2",
+  "axis": "wheel_1_2_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "center",
+  "axisPos": [
+   0.9201666116714478,
+   0.6354250311851501,
+   0.9932841062545776
+  ],
+  "axisDir": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 10,
+  "name": "wheel_2_2",
+  "type": "rotationX",
+  "bone": "wheel_2_2",
+  "axis": "wheel_2_2_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "center",
+  "axisPos": [
+   -1.0022878646850586,
+   0.6354247331619263,
+   0.9932838678359985
+  ],
+  "axisDir": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 11,
+  "name": "wheel_1_1_damage",
+  "type": "translation",
+  "bone": "wheel_1_1_damper",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "zero axis in ODOL (axis missing in source)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 12,
+  "name": "wheel_1_2_damage",
+  "type": "translation",
+  "bone": "wheel_1_2_damper",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "zero axis in ODOL (axis missing in source)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 13,
+  "name": "wheel_2_1_damage",
+  "type": "translation",
+  "bone": "wheel_2_1_damper",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "zero axis in ODOL (axis missing in source)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 14,
+  "name": "wheel_2_2_damage",
+  "type": "translation",
+  "bone": "wheel_2_2_damper",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "zero axis in ODOL (axis missing in source)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 15,
+  "name": "wheel_1_1_damper_damage_backanim",
+  "type": "translation",
+  "bone": "wheel_1_1_damper",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "zero axis in ODOL (axis missing in source)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 16,
+  "name": "wheel_1_2_damper_damage_backanim",
+  "type": "translation",
+  "bone": "wheel_1_2_damper",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "zero axis in ODOL (axis missing in source)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 17,
+  "name": "wheel_2_1_damper_damage_backanim",
+  "type": "translation",
+  "bone": "wheel_2_1_damper",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "zero axis in ODOL (axis missing in source)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 18,
+  "name": "wheel_2_2_damper_damage_backanim",
+  "type": "translation",
+  "bone": "wheel_2_2_damper",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "zero axis in ODOL (axis missing in source)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 19,
+  "name": "wheel_1_1_damper",
+  "type": "translation",
+  "bone": "wheel_1_1_damper_land",
+  "axis": "posun wheel_2_1",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "alt": "posun wheel_1_1(axis,6)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   -0.29876863956451416,
+   0.0024747848510742188
+  ]
+ },
+ {
+  "i": 20,
+  "name": "wheel_2_1_damper",
+  "type": "translation",
+  "bone": "wheel_2_1_damper_land",
+  "axis": "posun wheel_2_1",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "alt": "posun wheel_1_1(axis,4)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   -0.29876863956451416,
+   0.0024747848510742188
+  ]
+ },
+ {
+  "i": 21,
+  "name": "wheel_1_2_damper",
+  "type": "translation",
+  "bone": "wheel_1_2_damper_land",
+  "axis": "posun wheel_2_1",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "alt": "posun wheel_1_1(axis,4)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   -0.29876863956451416,
+   0.0024747848510742188
+  ]
+ },
+ {
+  "i": 22,
+  "name": "wheel_2_2_damper",
+  "type": "translation",
+  "bone": "wheel_2_2_damper_land",
+  "axis": "posun wheel_2_1",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "alt": "posun wheel_1_1(axis,2)",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   0,
+   -0.29876863956451416,
+   0.0024747848510742188
+  ]
+ },
+ {
+  "i": 23,
+  "name": "wheel_1_1_destruct",
+  "type": "hide",
+  "bone": "wheel_1_1_unhide",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 24,
+  "name": "wheel_1_2_destruct",
+  "type": "hide",
+  "bone": "wheel_1_2_unhide",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 25,
+  "name": "wheel_2_1_destruct",
+  "type": "hide",
+  "bone": "wheel_2_1_unhide",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 26,
+  "name": "wheel_2_2_destruct",
+  "type": "hide",
+  "bone": "wheel_2_2_unhide",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 27,
+  "name": "wheel_1_1_destruct_unhide",
+  "type": "hide",
+  "bone": "wheel_1_1_hide",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 28,
+  "name": "wheel_1_2_destruct_unhide",
+  "type": "hide",
+  "bone": "wheel_1_2_hide",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 29,
+  "name": "wheel_2_1_destruct_unhide",
+  "type": "hide",
+  "bone": "wheel_2_1_hide",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 30,
+  "name": "wheel_2_2_destruct_unhide",
+  "type": "hide",
+  "bone": "wheel_2_2_hide",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 31,
+  "name": "drivingwheel",
+  "type": "rotation",
+  "bone": "drivewheel",
+  "axis": "drivewheel_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "axisPos": [
+   0.6368881464004517,
+   1.428943395614624,
+   -1.869767427444458
+  ],
+  "axisDir": [
+   0,
+   0.8319122195243835,
+   0.5549073815345764
+  ]
+ },
+ {
+  "i": 32,
+  "name": "steering_1_1",
+  "type": "rotation",
+  "bone": "wheel_1_1_steering",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "NO MATCH",
+  "axisPos": [
+   0.9287446737289429,
+   0.6574955582618713,
+   -2.7229807376861572
+  ],
+  "axisDir": [
+   0,
+   0.9999420642852783,
+   0.010762377642095089
+  ]
+ },
+ {
+  "i": 33,
+  "name": "steering_2_1",
+  "type": "rotation",
+  "bone": "wheel_2_1_steering",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "NO MATCH",
+  "axisPos": [
+   -0.8017265200614929,
+   0.6574955582618713,
+   -2.722640037536621
+  ],
+  "axisDir": [
+   0,
+   0.9999999403953552,
+   0
+  ]
+ },
+ {
+  "i": 34,
+  "name": "mainturret",
+  "type": "rotationY",
+  "bone": "otocvez",
+  "axis": "axis_turret",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "center",
+  "axisPos": [
+   0.003307740204036236,
+   2.3867599964141846,
+   -0.6196779012680054
+  ],
+  "axisDir": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 35,
+  "name": "maingun",
+  "type": "rotationX",
+  "bone": "otochlaven",
+  "axis": "axis_gun",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "center",
+  "axisPos": [
+   -0.006410449743270874,
+   2.6498193740844727,
+   -1.1839097738265991
+  ],
+  "axisDir": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 36,
+  "name": "2a42recoil",
+  "type": "translation",
+  "bone": "recoil",
+  "axis": "osa_antena",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "axisPos": [
+   0,
+   0,
+   0
+  ],
+  "axisDir": [
+   -0.0019981861114501953,
+   0,
+   -0.20016860961914062
+  ]
+ },
+ {
+  "i": 37,
+  "name": "zasleh_rot",
+  "type": "rotation",
+  "bone": "zasleh",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "NO MATCH",
+  "axisPos": [
+   -0.012381553649902344,
+   2.6800827980041504,
+   -1.6132347583770752
+  ],
+  "axisDir": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "i": 38,
+  "name": "zasleh_1_rot",
+  "type": "rotation",
+  "bone": "zasleh_1",
+  "axis": "zasleh_1_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "axisPos": [
+   -0.16643795371055603,
+   2.6672463417053223,
+   -1.4687753915786743
+  ],
+  "axisDir": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "i": 39,
+  "name": "zasleh_hide",
+  "type": "hide",
+  "bone": "zasleh",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 40,
+  "name": "zasleh_1_hide",
+  "type": "hide",
+  "bone": "zasleh_1",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 41,
+  "name": "frontdoorl",
+  "type": "rotation",
+  "bone": "door_1_1",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "NO MATCH",
+  "axisPos": [
+   1.1807146072387695,
+   1.721803903579712,
+   -1.8546777963638306
+  ],
+  "axisDir": [
+   0,
+   -1,
+   -0.00009929625230142847
+  ]
+ },
+ {
+  "i": 42,
+  "name": "frontdoorr",
+  "type": "rotation",
+  "bone": "door_1_2",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": "NO MATCH",
+  "axisPos": [
+   -1.1740751266479492,
+   1.721803903579712,
+   -1.8546777963638306
+  ],
+  "axisDir": [
+   0,
+   -1,
+   -0.00009929625230142847
+  ]
+ },
+ {
+  "i": 43,
+  "name": "backdoorl",
+  "type": "rotation",
+  "bone": "door_2_1",
+  "axis": "door_2_1_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "alt": "objbody(axis,0)",
+  "axisPos": [
+   0.4924132525920868,
+   2.2054977416992188,
+   0.9742319583892822
+  ],
+  "axisDir": [
+   0,
+   -1,
+   -5.099344662085059e-7
+  ]
+ },
+ {
+  "i": 44,
+  "name": "hatch_left",
+  "type": "rotation",
+  "bone": "hatch_left",
+  "axis": "hatch_left_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "axisPos": [
+   0.7261963486671448,
+   2.4070487022399902,
+   0.3971579074859619
+  ],
+  "axisDir": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "i": 45,
+  "name": "hatch_right",
+  "type": "rotation",
+  "bone": "hatch_right",
+  "axis": "hatch_right_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "axisPos": [
+   -0.7215829491615295,
+   2.407050132751465,
+   0.7024730443954468
+  ],
+  "axisDir": [
+   0,
+   0,
+   -1
+  ]
+ },
+ {
+  "i": 46,
+  "name": "mainsight_destruct",
+  "type": "hide",
+  "bone": "mainsight",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 47,
+  "name": "reverse_light",
+  "type": "hide",
+  "bone": "reverse_light",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 48,
+  "name": "lights_hide",
+  "type": "hide",
+  "bone": "lights",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 49,
+  "name": "cabinlights_hide",
+  "type": "hide",
+  "bone": "cabin_light",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 50,
+  "name": "indicatorspeed_mfd_driver",
+  "type": "rotation",
+  "bone": "mfd_driver_speed",
+  "axis": "mfd_driver_speed_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "axisPos": [
+   0.5881233811378479,
+   1.689076542854309,
+   -1.8403316736221313
+  ],
+  "axisDir": [
+   0,
+   -0.3302859365940094,
+   -0.9438809752464294
+  ]
+ },
+ {
+  "i": 51,
+  "name": "indicatorrpm_mfd_driver",
+  "type": "rotation",
+  "bone": "mfd_driver_rpm",
+  "axis": "mfd_driver_rpm_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "axisPos": [
+   0.5874270796775818,
+   1.623718023300171,
+   -1.8174821138381958
+  ],
+  "axisDir": [
+   0,
+   -0.3302384614944458,
+   -0.943897545337677
+  ]
+ },
+ {
+  "i": 52,
+  "name": "indicatortempwater_mfd_driver",
+  "type": "rotation",
+  "bone": "mfd_driver_water",
+  "axis": "mfd_driver_water_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "axisPos": [
+   0.5458356142044067,
+   1.6658133268356323,
+   -1.8330307006835938
+  ],
+  "axisDir": [
+   0,
+   0.32949724793434143,
+   0.9441565871238708
+  ]
+ },
+ {
+  "i": 53,
+  "name": "indicatorfuel_mfd_driver",
+  "type": "rotation",
+  "bone": "mfd_driver_fuel",
+  "axis": "mfd_driver_fuel_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "axisPos": [
+   0.6332302689552307,
+   1.6656460762023926,
+   -1.8330484628677368
+  ],
+  "axisDir": [
+   0,
+   0.3301141858100891,
+   0.9439409971237183
+  ]
+ },
+ {
+  "i": 54,
+  "name": "indicator_hull_direction_mfd_driver",
+  "type": "rotation",
+  "bone": "mfd_driver_hull_dir",
+  "axis": "mfd_driver_hull_dir_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "axisPos": [
+   0.49397552013397217,
+   1.6447523832321167,
+   -1.825590968132019
+  ],
+  "axisDir": [
+   0,
+   0.3300569951534271,
+   0.9439610242843628
+  ]
+ },
+ {
+  "i": 55,
+  "name": "indicator_main_turret_mfd_driver",
+  "type": "rotation",
+  "bone": "mfd_driver_main_gun",
+  "axis": "mfd_driver_hull_dir_axis",
+  "begin": null,
+  "end": null,
+  "note": "",
+  "how": "axis",
+  "axisPos": [
+   0.49397552013397217,
+   1.6447523832321167,
+   -1.825590968132019
+  ],
+  "axisDir": [
+   0,
+   0.3300569951534271,
+   0.9439610242843628
+  ]
+ },
+ {
+  "i": 56,
+  "name": "indicator_turret_damage_engine",
+  "type": "hide",
+  "bone": "mfd_dmg_tur_engine",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 57,
+  "name": "indicator_turret_damage_fuel",
+  "type": "hide",
+  "bone": "mfd_dmg_tur_fuel",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 58,
+  "name": "indicator_turret_damage_hull",
+  "type": "hide",
+  "bone": "mfd_dmg_tur_hull",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 59,
+  "name": "indicator_turret_damage_turret",
+  "type": "hide",
+  "bone": "mfd_dmg_tur_turret",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 60,
+  "name": "hide_mfd_and_pip_screen_gunner",
+  "type": "hide",
+  "bone": "mfd_pip_off_gunner",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 61,
+  "name": "indicator_damage_engine",
+  "type": "hide",
+  "bone": "mfd_dmg_engine",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 62,
+  "name": "indicator_damage_fuel",
+  "type": "hide",
+  "bone": "mfd_dmg_fuel",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ },
+ {
+  "i": 63,
+  "name": "indicator_damage_track",
+  "type": "hide",
+  "bone": "mfd_dmg_wheels",
+  "axis": null,
+  "begin": null,
+  "end": null,
+  "note": ""
+ }
+]

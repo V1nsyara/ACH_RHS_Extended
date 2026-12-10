@@ -1,0 +1,449 @@
+{
+ "turret_only_uv": true,
+ "turret_bodies": 1037,
+ "atlas": {
+  "density": 362.5372519693421,
+  "fill": 0.44184939059092976,
+  "area_turret": 54.4044801186449,
+  "area_hull": 19.349903874661386,
+  "area_hidden": 5.356738194134054,
+  "outside": 0,
+  "flat_uv_bodies": 0,
+  "copies": 235
+ },
+ "copies_other_class": 0,
+ "painted_copies": 0,
+ "overlap_texels": 0,
+ "overlap_worst": {},
+ "hull": {
+  "res 1": {
+   "faces": 21830,
+   "points_same": true,
+   "faces_count_same": true,
+   "new_material": 361,
+   "geometry_same": true,
+   "own_in_camo1": 0,
+   "own_without_camo_ad": 0
+  },
+  "View Gunner": {
+   "faces": 9023,
+   "points_same": true,
+   "faces_count_same": true,
+   "new_material": 361,
+   "geometry_same": true,
+   "own_in_camo1": 0,
+   "own_without_camo_ad": 0
+  },
+  "View Cargo": {
+   "faces": 10073,
+   "points_same": true,
+   "faces_count_same": true,
+   "new_material": 345,
+   "geometry_same": true,
+   "own_in_camo1": 0,
+   "own_without_camo_ad": 0
+  }
+ },
+ "hull_all_geometry_same": true,
+ "colour": {
+  "des": {
+   "own": [
+    101.0,
+    89.0,
+    70.0
+   ],
+   "donor_roof_side": [
+    102.0,
+    89.0,
+    70.0
+   ],
+   "donor_all_outer": [
+    101.0,
+    90.0,
+    71.0
+   ],
+   "max_diff": 0.5,
+   "own_std": 10.4,
+   "donor_std": 19.4
+  },
+  "wdl": {
+   "own": [
+    49.0,
+    47.0,
+    41.0
+   ],
+   "donor_roof_side": [
+    48.0,
+    47.0,
+    40.0
+   ],
+   "donor_all_outer": [
+    49.0,
+    46.0,
+    41.0
+   ],
+   "max_diff": 1.5,
+   "own_std": 5.8,
+   "donor_std": 9.5
+  },
+  "mdc": {
+   "own": [
+    58.0,
+    57.0,
+    41.0
+   ],
+   "donor_roof_side": [
+    58.0,
+    57.0,
+    42.0
+   ],
+   "donor_all_outer": [
+    58.0,
+    57.0,
+    44.0
+   ],
+   "max_diff": 1.5,
+   "own_std": 12.3,
+   "donor_std": 13.4
+  },
+  "oli": {
+   "own": [
+    47.0,
+    51.0,
+    41.0
+   ],
+   "donor_roof_side": [
+    46.0,
+    51.0,
+    40.0
+   ],
+   "donor_all_outer": [
+    46.0,
+    52.0,
+    41.0
+   ],
+   "max_diff": 1.5,
+   "own_std": 5.7,
+   "donor_std": 9.1
+  },
+  "salon": {
+   "own": [
+    85.0,
+    92.0,
+    82.0
+   ],
+   "donor": [
+    85.0,
+    92.0,
+    82.0
+   ],
+   "own_std": 4.2,
+   "donor_std": 17.6
+  }
+ },
+ "common_areas_equal_in_co": 0.12539167702198029,
+ "paa": {
+  "ach_lav_ad_as.paa": {
+   "size": [
+    4096,
+    4096
+   ],
+   "kb": 4130
+  },
+  "ach_lav_ad_des_co.paa": {
+   "size": [
+    4096,
+    4096
+   ],
+   "kb": 5975
+  },
+  "ach_lav_ad_mdc_co.paa": {
+   "size": [
+    4096,
+    4096
+   ],
+   "kb": 5791
+  },
+  "ach_lav_ad_nohq.paa": {
+   "size": [
+    4096,
+    4096
+   ],
+   "kb": 11904
+  },
+  "ach_lav_ad_oli_co.paa": {
+   "size": [
+    4096,
+    4096
+   ],
+   "kb": 5583
+  },
+  "ach_lav_ad_smdi.paa": {
+   "size": [
+    4096,
+    4096
+   ],
+   "kb": 5279
+  },
+  "ach_lav_ad_ti_ca.paa": {
+   "size": [
+    4096,
+    4096
+   ],
+   "kb": 1366
+  },
+  "ach_lav_ad_wdl_co.paa": {
+   "size": [
+    4096,
+    4096
+   ],
+   "kb": 5662
+  }
+ },
+ "nohq_green_corr": {
+  "own": -0.14195148912527034,
+  "donor": -0.24815328910381168
+ },
+ "rvmat": {
+  "ach_lav_ad.rvmat": {
+   "emissive_zero": true,
+   "own_maps": [
+    "ach_lav_ad_nohq.paa",
+    "ach_lav_ad_as.paa",
+    "ach_lav_ad_smdi.paa",
+    "ach_lav_ad_ti_ca.paa"
+   ],
+   "missing": []
+  },
+  "ach_lav_ad_damage.rvmat": {
+   "emissive_zero": true,
+   "own_maps": [
+    "ach_lav_ad_nohq.paa",
+    "ach_lav_ad_as.paa",
+    "ach_lav_ad_smdi.paa",
+    "ach_lav_ad_ti_ca.paa"
+   ],
+   "missing": []
+  },
+  "ach_lav_ad_destruct.rvmat": {
+   "emissive_zero": true,
+   "own_maps": [],
+   "missing": []
+  },
+  "ach_lav_ad_glass.rvmat": {
+   "emissive_zero": true,
+   "own_maps": [
+    "ach_lav_ad_nohq.paa",
+    "ach_lav_ad_as.paa",
+    "ach_lav_ad_smdi.paa",
+    "ach_lav_ad_ti_ca.paa"
+   ],
+   "missing": []
+  },
+  "ach_lav_ad_glass_damage.rvmat": {
+   "emissive_zero": true,
+   "own_maps": [
+    "ach_lav_ad_nohq.paa",
+    "ach_lav_ad_as.paa",
+    "ach_lav_ad_smdi.paa",
+    "ach_lav_ad_ti_ca.paa"
+   ],
+   "missing": []
+  },
+  "ach_lav_ad_glass_destruct.rvmat": {
+   "emissive_zero": true,
+   "own_maps": [],
+   "missing": []
+  }
+ },
+ "psd_vs_png": {
+  "des": {
+   "mean": 0.39905208349227905,
+   "p999": 3.0
+  },
+  "wdl": {
+   "mean": 0.23675759136676788,
+   "p999": 2.0
+  },
+  "mdc": {
+   "mean": 0.2750239372253418,
+   "p999": 2.0
+  },
+  "oli": {
+   "mean": 0.24039366841316223,
+   "p999": 2.0
+  }
+ },
+ "stencils": [
+  {
+   "body": "side_pod",
+   "text": "STINGER / FIM-92   4 MSL",
+   "texels": 742
+  },
+  {
+   "body": "side_pod",
+   "text": "DANGER / BACKBLAST AREA",
+   "texels": 466
+  },
+  {
+   "body": "side_pod",
+   "text": "1",
+   "texels": 14
+  },
+  {
+   "body": "side_pod",
+   "text": "1",
+   "texels": 14
+  },
+  {
+   "body": "side_pod",
+   "text": "2",
+   "texels": 28
+  },
+  {
+   "body": "side_pod",
+   "text": "2",
+   "texels": 30
+  },
+  {
+   "body": "side_pod",
+   "text": "3",
+   "texels": 24
+  },
+  {
+   "body": "side_pod",
+   "text": "3",
+   "texels": 22
+  },
+  {
+   "body": "side_pod",
+   "text": "4",
+   "texels": 28
+  },
+  {
+   "body": "side_pod",
+   "text": "4",
+   "texels": 30
+  },
+  {
+   "body": "st_pod",
+   "text": "STINGER / FIM-92   4 MSL",
+   "texels": 716
+  },
+  {
+   "body": "st_pod",
+   "text": "DANGER / BACKBLAST AREA",
+   "texels": 457
+  },
+  {
+   "body": "st_pod",
+   "text": "STINGER / FIM-92   4 MSL",
+   "texels": 768
+  },
+  {
+   "body": "st_pod",
+   "text": "DANGER / BACKBLAST AREA",
+   "texels": 471
+  },
+  {
+   "body": "st_pod",
+   "text": "5",
+   "texels": 24
+  },
+  {
+   "body": "st_pod",
+   "text": "5",
+   "texels": 25
+  },
+  {
+   "body": "st_pod",
+   "text": "6",
+   "texels": 30
+  },
+  {
+   "body": "st_pod",
+   "text": "6",
+   "texels": 32
+  },
+  {
+   "body": "st_pod",
+   "text": "7",
+   "texels": 17
+  },
+  {
+   "body": "st_pod",
+   "text": "7",
+   "texels": 18
+  },
+  {
+   "body": "st_pod",
+   "text": "8",
+   "texels": 31
+  },
+  {
+   "body": "st_pod",
+   "text": "8",
+   "texels": 32
+  },
+  {
+   "body": "hy_pod",
+   "text": "70MM  M261 / 19 TUBE LAUNCHER",
+   "texels": 651
+  },
+  {
+   "body": "hy_pod",
+   "text": "DANGER / BACKBLAST AREA",
+   "texels": 451
+  },
+  {
+   "body": "hy_pod",
+   "text": "70MM  M261 / 19 TUBE LAUNCHER",
+   "texels": 688
+  },
+  {
+   "body": "hy_pod",
+   "text": "DANGER / BACKBLAST AREA",
+   "texels": 464
+  },
+  {
+   "body": "ammo_lid",
+   "text": "25 MM  LINKED",
+   "texels": 206
+  },
+  {
+   "body": "ammo_lid",
+   "text": "APDS-T / HEI-T",
+   "texels": 114
+  },
+  {
+   "body": "ammo_box",
+   "text": "25MM",
+   "texels": 459
+  },
+  {
+   "body": "roof_access",
+   "text": "NO STEP",
+   "texels": 259
+  },
+  {
+   "body": "rear_door_left",
+   "text": "DANGER / 28 VOLTS DC",
+   "texels": 461
+  },
+  {
+   "body": "box_front_lid",
+   "text": "B.I.I.  STOWAGE",
+   "texels": 235
+  },
+  {
+   "body": "optic_hatch_rear",
+   "text": "CAUTION / OPTICAL UNIT",
+   "texels": 272
+  }
+ ],
+ "ti_fire": {
+  "texels": 509500,
+  "max": 235
+ },
+ "flat_normals": 0.0041357021119850165
+}

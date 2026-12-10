@@ -1,0 +1,5 @@
+newmtl RU_1SPRUT1_1
+newmtl RU_2SPRUT2_1
+newmtl RU_3SPRUT1_1
+newmtl RU_TrackOld
+map_Kd textures/RU_Track_Track72_BaseMap.png

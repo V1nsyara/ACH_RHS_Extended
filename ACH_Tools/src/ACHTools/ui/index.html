@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACH TOOLS</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app-bg"></div>
+<div class="frame">
+  <div class="shell">
+    <div class="topbar">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill="currentColor" d="M0 0h10v2H2v8H0zM22 0h10v10h-2V2h-8zM0 22h2v8h8v2H0zM30 22h2v10H22v-2h8z"/>
+          <path fill="currentColor" d="M16 6l9 20h-4.2l-1.8-4.2h-6L11.2 26H7zm0 7.2l-1.9 4.6h3.8z"/>
+        </svg>
+      </div>
+      <div class="brand-title" data-t="app.title"></div>
+      <div class="brand-sub" data-t="app.sub"></div>
+      <div class="topbar-spacer"></div>
+      <div class="topbar-info">
+        <span class="status"><i class="status-dot" id="st-arma"></i><span data-t="status.arma3"></span></span>
+        <span class="status"><i class="status-dot" id="st-tools"></i><span data-t="status.tools"></span></span>
+        <span class="ver" id="ver"></span>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="panel side">
+        <div class="panel-body" id="side"></div>
+      </div>
+      <div class="panel work" id="work">
+        <div class="loading-bar"></div>
+        <div class="panel-header">
+          <div class="work-title" id="work-title"></div>
+          <div class="work-hint" id="work-hint"></div>
+        </div>
+        <div class="panel-body" id="work-body"></div>
+        <div class="panel-footer" id="work-footer"></div>
+      </div>
+    </div>
+
+    <div class="logbar" id="logbar">
+      <div class="log-head">
+        <div class="panel-title" id="log-toggle" data-t="log.title"></div>
+        <button class="btn" id="log-clear" data-t="btn.clear"></button>
+      </div>
+      <div class="log-lines" id="log"></div>
+    </div>
+    <div class="statusline">
+      <span class="status"><i class="status-dot free" id="st-job"></i><span id="st-job-text"></span></span>
+      <span class="grow" id="st-label"></span>
+      <div class="progress" id="st-progress"></div>
+    </div>
+  </div>
+</div>
+
+<div class="gl" id="gl">
+  <div class="gl-box">
+    <i class="gl-corner tl"></i><i class="gl-corner tr"></i><i class="gl-corner bl"></i><i class="gl-corner br"></i>
+    <div class="gl-line top"></div><div class="gl-line bot"></div>
+    <div class="gl-title" id="gl-title"></div>
+    <div class="gl-sub" id="gl-sub"></div>
+    <div class="progress" id="gl-progress"></div>
+  </div>
+</div>
+
+<script src="i18n-ru.js"></script>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+<script src="views.js"></script>
+<script src="mods.js"></script>
+<script src="tools.js"></script>
+<script src="previews.js"></script>
+</body>
+</html>

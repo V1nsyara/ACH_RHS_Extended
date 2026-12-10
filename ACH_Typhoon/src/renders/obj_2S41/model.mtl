@@ -1,0 +1,26 @@
+newmtl ACH_Typhoon_K4386_body_dirt_co
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Typhoon/src/renders/tex/ACH_Typhoon_K4386_body_dirt_co.png
+
+newmtl ACH_Typhoon_kamaz_glass_ca
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Typhoon/src/renders/tex/ACH_Typhoon_kamaz_glass_ca.png
+
+newmtl PLAIN
+Kd 0.06 0.06 0.06
+
+newmtl ACH_Typhoon_K4386_turret_dirt_co
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Typhoon/src/renders/tex/ACH_Typhoon_K4386_turret_dirt_co.png
+
+newmtl ach_2s41_turret_dirt_co
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Typhoon/src/renders/tex/ach_2s41_turret_dirt_co.png
+
+newmtl ach_2s41_bed_dirt_co
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Typhoon/src/renders/tex/ach_2s41_bed_dirt_co.png
+
+newmtl ACH_Typhoon_KamAZ_wheel_co
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Typhoon/src/renders/tex/ACH_Typhoon_KamAZ_wheel_co.png

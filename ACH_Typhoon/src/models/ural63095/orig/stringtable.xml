@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Project name="ural63095">
+	<Package name="ural63095">
+		<Container name="ural63095">
+			<Key ID="STR_ural63095">
+				<Original>Ural-63095 Typhoon MRAP</Original>
+				<Russian>Урал-63095 «Тайфун-У»</Russian>
+			</Key>
+			<Key ID="STR_ural_green">
+				<Original>Green</Original>
+				<Russian>Зеленый</Russian>
+			</Key>
+			<Key ID="STR_ural_olive">
+				<Original>Olive</Original>
+				<Russian>Олива</Russian>
+			</Key>
+			<Key ID="STR_ural_sand">
+				<Original>Sand</Original>
+				<Russian>Пустынный</Russian>
+			</Key>
+			<Key ID="STR_ural_cdf">
+				<Original>CDF</Original>
+				<Russian>ЧСО</Russian>
+			</Key>
+			<Key ID="STR_ural_chdkz">
+				<Original>CHDKZ</Original>
+				<Russian>ЧДКЗ</Russian>
+			</Key>
+			<Key ID="STR_ural_winter">
+				<Original>Winter</Original>
+				<Russian>Зимний</Russian>
+			</Key>
+			<Key ID="STR_ural_field">
+                <Original>Field</Original>
+                <Russian>Полевой</Russian>
+			</Key>
+			<Key ID="STR_ural_grey">
+                <Original>Grey</Original>
+                <Russian>Серый</Russian>
+			</Key>
+			<Key ID="STR_ural_russian">
+				<Original>Russian</Original>
+				<Russian>Российский</Russian>
+			</Key>
+			<Key ID="STR_OpenHatch">
+				<Original>Open Hatch</Original>
+				<Russian>Открыть люк</Russian>
+			</Key>
+			<Key ID="STR_CloseHatch">
+				<Original>Close Hatch</Original>
+				<Russian>Закрыть люк</Russian>
+			</Key>
+			<Key ID="STR_Pass_Name_1">
+				<Original>Passenger (hatch)</Original>
+                <Russian>Пассажир (люк)</Russian>
+			</Key>
+			<Key ID="STR_Pass_Name_2">
+				<Original>Passenger</Original>
+				<Russian>Пассажир</Russian>
+			</Key>
+		</Container>
+	</Package>
+</Project>

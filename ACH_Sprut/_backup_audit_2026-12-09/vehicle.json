@@ -1,0 +1,22 @@
+{
+  "name": "ACH_Sprut",
+  "base": "rhs",
+  "faceOrder": {
+    "keepRuns": true,
+    "own": "ach_sprut",
+    "reference": {
+      "ACH_Sprut_SDM.p3d": "rhsafrf\\addons\\rhs_sprut\\rhs_sprut.p3d"
+    },
+    "alias": {
+      "rhs_bmd4m_w_co.paa|rhs_bmd4m_w.rvmat": "bmd34roadwheel_co.paa|rhs_bmd34roadwheel.rvmat",
+      "ach_sprut_track_co.paa|rhs_bmd34track.rvmat": "bmd34track_co.paa|rhs_bmd34track.rvmat"
+    }
+  },
+  "steps": [
+    { "script": "src/tools/stage7_shadow_weld.js", "fn": "weld", "title": "сварка открытых рёбер Shadow 10000 (допуск 6 мм)" }
+  ],
+  "noGameData": [
+    "src/source"
+  ],
+  "install": "T:\\Arma3\\Готовая сборка для AB\\ACH 141 Pack"
+}

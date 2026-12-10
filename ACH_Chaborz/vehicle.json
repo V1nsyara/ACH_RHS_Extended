@@ -1,0 +1,12 @@
+{
+  "name": "ACH_Chaborz",
+  "base": "own",
+  "install": "T:\\Arma3\\Готовая сборка для AB\\ACH 141 Pack",
+  "steps": [
+    {
+      "script": "src/tools/audit_points.js",
+      "fn": "effects",
+      "title": "точки выброса гильз ДШКМ"
+    }
+  ]
+}

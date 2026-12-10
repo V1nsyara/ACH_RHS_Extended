@@ -1,0 +1,82 @@
+{
+  "name": "ACH_Typhoon",
+  "base": "own",
+  "steps": [
+    {
+      "script": "src/tools/fire_proxies.js",
+      "fn": "addProxies",
+      "title": "прокси экипажа в Fire Geometry"
+    },
+    {
+      "script": "src/tools/fire_armor.js",
+      "fn": "remap",
+      "title": "броня 22 мм в Fire Geometry"
+    },
+    {
+      "script": "src/tools/memory_lights.js",
+      "fn": "fix",
+      "title": "точки фар в Memory"
+    },
+    {
+      "script": "src/tools/damage_sel.js",
+      "fn": "fix",
+      "title": "башня ДШКМ в zbytek"
+    },
+    {
+      "script": "src/tools/fix_geometry.js",
+      "fn": "splitFrontArmor",
+      "title": "нижняя передняя броня двумя телами"
+    },
+    {
+      "script": "src/tools/fix_geometry.js",
+      "fn": "closeUralShadows",
+      "title": "дыры в тенях Урала"
+    },
+    {
+      "script": "src/tools/fix_geometry.js",
+      "fn": "splitUralCab",
+      "title": "капот и кабина Урала двумя телами"
+    },
+    {
+      "script": "../_kit/lib/steps.js",
+      "fn": "componentFaces",
+      "title": "отметки граней у тел коллизии"
+    },
+    {
+      "script": "../_kit/lib/steps.js",
+      "fn": "convexBodies",
+      "title": "невыпуклые тела по выпуклой оболочке"
+    },
+    {
+      "script": "src/tools/audit_points.js",
+      "fn": "exhaust",
+      "title": "точки выхлопа"
+    },
+    {
+      "script": "src/tools/audit_points.js",
+      "fn": "effects",
+      "title": "точки эффектов оружия"
+    },
+    {
+      "script": "src/tools/audit_points.js",
+      "fn": "reverse",
+      "title": "плафоны заднего хода"
+    },
+    {
+      "script": "src/tools/audit_wheels.js",
+      "fn": "wheels",
+      "title": "разрушенные колёса К-53949"
+    },
+    {
+      "script": "src/tools/audit_ural.js",
+      "fn": "lods",
+      "title": "LOD’ы Урала"
+    },
+    {
+      "script": "src/tools/audit_ural.js",
+      "fn": "damage",
+      "title": "повреждения кузова Урала"
+    }
+  ],
+  "install": "T:\\Arma3\\Готовая сборка для AB\\ACH 141 Pack"
+}

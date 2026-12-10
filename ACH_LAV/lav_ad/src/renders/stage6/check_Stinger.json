@@ -1,0 +1,261 @@
+{
+ "lods": [
+  {
+   "lod": "res 1",
+   "faces": [
+    48779,
+    48779
+   ],
+   "points": [
+    49596,
+    48950
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    15,
+    15
+   ]
+  },
+  {
+   "lod": "res 2",
+   "faces": [
+    30693,
+    30693
+   ],
+   "points": [
+    24184,
+    24131
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    15,
+    15
+   ]
+  },
+  {
+   "lod": "res 3",
+   "faces": [
+    17062,
+    17062
+   ],
+   "points": [
+    13449,
+    13432
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    15,
+    15
+   ]
+  },
+  {
+   "lod": "res 4",
+   "faces": [
+    8261,
+    8261
+   ],
+   "points": [
+    6624,
+    6611
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    15,
+    15
+   ]
+  },
+  {
+   "lod": "res 5",
+   "faces": [
+    5064,
+    5064
+   ],
+   "points": [
+    4088,
+    4075
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    15,
+    15
+   ]
+  },
+  {
+   "lod": "res 6",
+   "faces": [
+    3823,
+    3823
+   ],
+   "points": [
+    3163,
+    3162
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    14,
+    14
+   ]
+  },
+  {
+   "lod": "View Gunner",
+   "faces": [
+    35972,
+    35972
+   ],
+   "points": [
+    31813,
+    31171
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    7,
+    7
+   ]
+  },
+  {
+   "lod": "View Cargo",
+   "faces": [
+    10073,
+    10073
+   ],
+   "points": [
+    15233,
+    14668
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    1,
+    1
+   ]
+  },
+  {
+   "lod": "Geometry",
+   "faces": [
+    1223,
+    1223
+   ],
+   "points": [
+    789,
+    789
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ]
+  },
+  {
+   "lod": "Geometry PhysX",
+   "faces": [
+    824,
+    824
+   ],
+   "points": [
+    444,
+    444
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ]
+  },
+  {
+   "lod": "Memory",
+   "faces": [
+    0,
+    0
+   ],
+   "points": [
+    217,
+    217
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ],
+   "memory": {
+    "selections": 161,
+    "missing": 0,
+    "moved": 0
+   }
+  },
+  {
+   "lod": "LandContact",
+   "faces": [
+    0,
+    0
+   ],
+   "points": [
+    8,
+    8
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ]
+  },
+  {
+   "lod": "HitPoints",
+   "faces": [
+    0,
+    0
+   ],
+   "points": [
+    138,
+    138
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ],
+   "memory": {
+    "selections": 21,
+    "missing": 0,
+    "moved": 0
+   }
+  },
+  {
+   "lod": "View Geometry",
+   "faces": [
+    1403,
+    1403
+   ],
+   "points": [
+    785,
+    785
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    3,
+    3
+   ]
+  },
+  {
+   "lod": "Fire Geometry",
+   "faces": [
+    1547,
+    1547
+   ],
+   "points": [
+    883,
+    883
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    11,
+    11
+   ]
+  }
+ ],
+ "problems": [],
+ "tubes": 8,
+ "cfg": {
+  "skeleton": "ACH_LAV_AD_Skeleton",
+  "animations": 121,
+  "missing": []
+ }
+}

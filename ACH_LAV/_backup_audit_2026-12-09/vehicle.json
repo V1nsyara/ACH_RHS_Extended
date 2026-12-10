@@ -1,0 +1,19 @@
+{
+  "name": "ACH_LAV",
+  "base": "rhs",
+  "faceOrder": {
+    "reference": {
+      "ACH_LAV_25.p3d": "src/source/mlod/ACH_LAV_25.p3d",
+      "ACH_LAV_25HQ.p3d": "src/source/mlod/ACH_LAV_25HQ.p3d",
+      "ACH_LAV_scope_7.p3d": "src/source/mlod/ACH_LAV_scope_7.p3d",
+      "ACH_LAV_scope_7_low.p3d": "src/source/mlod/ACH_LAV_scope_7_low.p3d",
+      "ACH_LAV_scope_7_high.p3d": "src/source/mlod/ACH_LAV_scope_7_high.p3d",
+      "ACH_LAV_scope_com.p3d": "src/source/mlod/ACH_LAV_scope_com.p3d",
+      "ACH_LAV_AD_Stinger.p3d": "src/source/mlod/ACH_LAV_25.p3d",
+      "ACH_LAV_AD_Hydra.p3d": "src/source/mlod/ACH_LAV_25.p3d"
+    },
+    "interior": "lav_int",
+    "own": "ach_lav_ad"
+  },
+  "install": "T:\\Arma3\\Готовая сборка для AB\\ACH 141 Pack"
+}

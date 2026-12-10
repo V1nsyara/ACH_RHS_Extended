@@ -1,0 +1,68 @@
+{
+ "holes_new1": {
+  "lid_left": {
+   "rays": 960,
+   "below_roof": 0,
+   "lowest": null
+  },
+  "lid_right": {
+   "rays": 960,
+   "below_roof": 0,
+   "lowest": null
+  },
+  "ring": {
+   "rays": 4828,
+   "below_roof": 0,
+   "lowest": null
+  }
+ },
+ "holes_newvg": {
+  "lid_left": {
+   "rays": 960,
+   "below_roof": 0,
+   "lowest": null
+  },
+  "lid_right": {
+   "rays": 960,
+   "below_roof": 0,
+   "lowest": null
+  },
+  "ring": {
+   "rays": 4828,
+   "below_roof": 0,
+   "lowest": null
+  }
+ },
+ "holes_newsh": {
+  "lid_left": {
+   "rays": 960,
+   "below_roof": 0,
+   "lowest": null
+  },
+  "lid_right": {
+   "rays": 960,
+   "below_roof": 0,
+   "lowest": null
+  },
+  "ring": {
+   "rays": 4828,
+   "below_roof": 0,
+   "lowest": null
+  }
+ },
+ "sweep": {
+  "hull": {
+   "angles": 60,
+   "min": [
+    -0.179,
+    2.112,
+    -3.074
+   ],
+   "max": [
+    0.718,
+    2.139,
+    0.35
+   ]
+  }
+ }
+}

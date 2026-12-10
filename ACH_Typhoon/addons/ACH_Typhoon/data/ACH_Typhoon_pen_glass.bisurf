@@ -1,0 +1,12 @@
+Density=5800;
+Thickness=22;
+rough=0;
+dust=0;
+bulletPenetrabilityWithThickness=15;
+soundEnviron=Empty;
+isWater=false;
+friction=0.1;
+restitution=0.1;
+impact = hitGlass;
+soundHit = Glass;
+deflection = 1;

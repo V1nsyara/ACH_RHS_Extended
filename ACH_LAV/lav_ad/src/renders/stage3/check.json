@@ -1,0 +1,1696 @@
+{
+ "closed": {
+  "bodies": 1037,
+  "triangles": 49476,
+  "open": []
+ },
+ "hull": [],
+ "rule": {
+  "otocvez": {
+   "y_min": 2.165,
+   "part": "half_left",
+   "elev": -8
+  },
+  "otochlaven": {
+   "y_min": 2.203,
+   "part": "hy_lip_rear",
+   "elev": 65
+  },
+  "ad_barrels": {
+   "y_min": 2.207,
+   "part": "muzzle_0",
+   "elev": -8
+  },
+  "ad_stg2": {
+   "y_min": 2.259,
+   "part": "side_cap_web_1_1",
+   "elev": 65
+  },
+  "ad_stg4": {
+   "y_min": 2.259,
+   "part": "side_cap_web_3_1",
+   "elev": 65
+  },
+  "ad_link": {
+   "y_min": 2.284,
+   "part": "bolt_link_bar_03",
+   "elev": -8
+  },
+  "ad_stg1": {
+   "y_min": 2.333,
+   "part": "side_cap_web_0_1",
+   "elev": 65
+  },
+  "ad_stg3": {
+   "y_min": 2.333,
+   "part": "side_cap_web_2_1",
+   "elev": 65
+  },
+  "ad_stg7": {
+   "y_min": 2.372,
+   "part": "st_cap_boss_2",
+   "elev": 65
+  },
+  "ad_stg5": {
+   "y_min": 2.38,
+   "part": "st_cap_0",
+   "elev": 65
+  },
+  "aerial_1": {
+   "y_min": 2.449,
+   "part": "aerial_1_spring",
+   "elev": -8
+  },
+  "aerial_2": {
+   "y_min": 2.449,
+   "part": "aerial_2_spring",
+   "elev": -8
+  },
+  "aerial_3": {
+   "y_min": 2.688,
+   "part": "aerial_3_spring",
+   "elev": -8
+  }
+ },
+ "rule_min": 2.165,
+ "radius_max": 1.769,
+ "self": [],
+ "hatch": [],
+ "gaps": {
+  "открытая крышка наводчика до верхнего блока, stinger": 0.022,
+  "открытая крышка наводчика до верхнего блока, hydra": 0.018
+ },
+ "crew": [
+  {
+   "pose": "aim",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "sight_band_r_0",
+   "verts_inside": 1,
+   "depth_m": 0.001,
+   "cut_tris": 30,
+   "elev": "65"
+  },
+  {
+   "pose": "aim",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "sight_r",
+   "verts_inside": 1,
+   "depth_m": 0.012,
+   "cut_tris": 66,
+   "elev": "65"
+  },
+  {
+   "pose": "aim",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "sight_band_r_0",
+   "verts_inside": 1,
+   "depth_m": 0.001,
+   "cut_tris": 30,
+   "elev": "65"
+  },
+  {
+   "pose": "aim",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "sight_r",
+   "verts_inside": 1,
+   "depth_m": 0.012,
+   "cut_tris": 66,
+   "elev": "65"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "hy_pod",
+   "verts_inside": 1,
+   "depth_m": 0.002,
+   "cut_tris": 10,
+   "elev": "-8"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "lid_gunner",
+   "verts_inside": 4,
+   "depth_m": 0.009,
+   "cut_tris": 66,
+   "elev": "0"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "lid_knob_g",
+   "verts_inside": 1,
+   "depth_m": 0.001,
+   "cut_tris": 24,
+   "elev": "0"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "lid_pad_g",
+   "verts_inside": 3,
+   "depth_m": 0.002,
+   "cut_tris": 86,
+   "elev": "0"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "lid_gunner",
+   "verts_inside": 4,
+   "depth_m": 0.009,
+   "cut_tris": 66,
+   "elev": "0"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "lid_knob_g",
+   "verts_inside": 1,
+   "depth_m": 0.001,
+   "cut_tris": 24,
+   "elev": "0"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "lid_pad_g",
+   "verts_inside": 3,
+   "depth_m": 0.002,
+   "cut_tris": 86,
+   "elev": "0"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "st_pod",
+   "verts_inside": 2,
+   "depth_m": 0.004,
+   "cut_tris": 12,
+   "elev": "-8..15"
+  },
+  {
+   "pose": "idle",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "coaming_right",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 6,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "lid_commander",
+   "verts_inside": 19,
+   "depth_m": 0.013,
+   "cut_tris": 65,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "lid_pad_c",
+   "verts_inside": 12,
+   "depth_m": 0.006,
+   "cut_tris": 118,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "coaming_right",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 6,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "lid_commander",
+   "verts_inside": 19,
+   "depth_m": 0.013,
+   "cut_tris": 65,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "lid_pad_c",
+   "verts_inside": 12,
+   "depth_m": 0.006,
+   "cut_tris": 118,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "coaming_left",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 6,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "lid_gunner",
+   "verts_inside": 4,
+   "depth_m": 0.01,
+   "cut_tris": 56,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "lid_leaf_g_80_1",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 7,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "lid_pad_g",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 19,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "lid_rib_g",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 12,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "ring",
+   "verts_inside": 3,
+   "depth_m": 0.017,
+   "cut_tris": 38,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "coaming_left",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 6,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "lid_gunner",
+   "verts_inside": 4,
+   "depth_m": 0.01,
+   "cut_tris": 56,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "lid_leaf_g_80_1",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 7,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "lid_pad_g",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 19,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "lid_rib_g",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 12,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "ring",
+   "verts_inside": 3,
+   "depth_m": 0.017,
+   "cut_tris": 38,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "handle_c_0",
+   "verts_inside": 3,
+   "depth_m": 0.01,
+   "cut_tris": 40,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "handle_c_1",
+   "verts_inside": 3,
+   "depth_m": 0.011,
+   "cut_tris": 75,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "handle_trigger_c_1",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 20,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "seat_c",
+   "verts_inside": 4,
+   "depth_m": 0.013,
+   "cut_tris": 39,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "handle_c_0",
+   "verts_inside": 3,
+   "depth_m": 0.01,
+   "cut_tris": 40,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "handle_c_1",
+   "verts_inside": 3,
+   "depth_m": 0.011,
+   "cut_tris": 75,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "handle_trigger_c_1",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 20,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "seat_c",
+   "verts_inside": 4,
+   "depth_m": 0.013,
+   "cut_tris": 39,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "handle_g_0",
+   "verts_inside": 3,
+   "depth_m": 0.01,
+   "cut_tris": 40,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "handle_g_1",
+   "verts_inside": 3,
+   "depth_m": 0.011,
+   "cut_tris": 75,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "handle_trigger_g_1",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 20,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "seat_g",
+   "verts_inside": 4,
+   "depth_m": 0.016,
+   "cut_tris": 34,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "handle_g_0",
+   "verts_inside": 3,
+   "depth_m": 0.01,
+   "cut_tris": 40,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "handle_g_1",
+   "verts_inside": 3,
+   "depth_m": 0.011,
+   "cut_tris": 75,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "handle_trigger_g_1",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 20,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "seat_g",
+   "verts_inside": 4,
+   "depth_m": 0.016,
+   "cut_tris": 34,
+   "elev": "0"
+  }
+ ],
+ "crew_max_depth_m": 0.017,
+ "head_top": {
+  "in|gunner": 2.02,
+  "in|commander": 2.02,
+  "idle|gunner": 3.235,
+  "idle|commander": 3.235,
+  "aim|gunner": 3.312,
+  "aim|commander": 3.312
+ },
+ "compartment": {
+  "res 1: башня (неподвижные относительно неё части)": {},
+  "res 1: сидящие": {},
+  "res 1: высунувшиеся": {
+   "idle|gunner": "0..357",
+   "aim|gunner": "0..357"
+  },
+  "res 1: орудие и пусковые, -8°": {},
+  "res 1: орудие и пусковые, 65°": {},
+  "View Gunner: башня (неподвижные относительно неё части)": {},
+  "View Gunner: сидящие": {},
+  "View Gunner: высунувшиеся": {
+   "idle|gunner": "0..357",
+   "aim|gunner": "0..357"
+  },
+  "View Gunner: орудие и пусковые, -8°": {},
+  "View Gunner: орудие и пусковые, 65°": {}
+ },
+ "coverage": {
+  "stinger": [
+   {
+    "mesh": "turret_0",
+    "piece": 8,
+    "uncovered": 1.0,
+    "median_m": 0.168,
+    "x": [
+     0.415,
+     0.903
+    ],
+    "y": [
+     1.673,
+     1.717
+    ],
+    "z": [
+     -0.844,
+     -0.501
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 7,
+    "uncovered": 0.95,
+    "median_m": 0.152,
+    "x": [
+     -0.591,
+     -0.103
+    ],
+    "y": [
+     1.673,
+     1.717
+    ],
+    "z": [
+     -0.844,
+     -0.501
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 98,
+    "uncovered": 1.0,
+    "median_m": 0.118,
+    "x": [
+     -0.25,
+     -0.192
+    ],
+    "y": [
+     1.921,
+     2.059
+    ],
+    "z": [
+     -0.352,
+     -0.294
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 34,
+    "uncovered": 0.81,
+    "median_m": 0.066,
+    "x": [
+     -0.405,
+     -0.225
+    ],
+    "y": [
+     1.95,
+     1.991
+    ],
+    "z": [
+     -0.346,
+     -0.306
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 33,
+    "uncovered": 0.63,
+    "median_m": 0.062,
+    "x": [
+     -0.369,
+     -0.264
+    ],
+    "y": [
+     1.926,
+     2.041
+    ],
+    "z": [
+     -0.352,
+     -0.215
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 100,
+    "uncovered": 0.76,
+    "median_m": 0.062,
+    "x": [
+     0.504,
+     0.562
+    ],
+    "y": [
+     1.921,
+     2.059
+    ],
+    "z": [
+     -0.352,
+     -0.294
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 68,
+    "uncovered": 0.62,
+    "median_m": 0.056,
+    "x": [
+     -0.908,
+     -0.843
+    ],
+    "y": [
+     2.123,
+     2.137
+    ],
+    "z": [
+     -0.611,
+     -0.572
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 32,
+    "uncovered": 0.63,
+    "median_m": 0.055,
+    "x": [
+     -0.494,
+     -0.081
+    ],
+    "y": [
+     1.915,
+     2.137
+    ],
+    "z": [
+     -0.261,
+     -0.143
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 69,
+    "uncovered": 1.0,
+    "median_m": 0.055,
+    "x": [
+     -0.861,
+     -0.796
+    ],
+    "y": [
+     2.123,
+     2.137
+    ],
+    "z": [
+     -0.469,
+     -0.431
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 65,
+    "uncovered": 0.88,
+    "median_m": 0.052,
+    "x": [
+     1.162,
+     1.227
+    ],
+    "y": [
+     2.123,
+     2.137
+    ],
+    "z": [
+     -0.611,
+     -0.572
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 66,
+    "uncovered": 0.88,
+    "median_m": 0.049,
+    "x": [
+     1.116,
+     1.181
+    ],
+    "y": [
+     2.123,
+     2.137
+    ],
+    "z": [
+     -0.469,
+     -0.431
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 62,
+    "uncovered": 0.69,
+    "median_m": 0.048,
+    "x": [
+     0.1,
+     0.245
+    ],
+    "y": [
+     2.287,
+     2.347
+    ],
+    "z": [
+     0.245,
+     0.3
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 35,
+    "uncovered": 0.52,
+    "median_m": 0.045,
+    "x": [
+     0.393,
+     0.806
+    ],
+    "y": [
+     1.915,
+     2.137
+    ],
+    "z": [
+     -0.261,
+     -0.143
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 101,
+    "uncovered": 0.49,
+    "median_m": 0.044,
+    "x": [
+     0.696,
+     0.754
+    ],
+    "y": [
+     1.921,
+     2.059
+    ],
+    "z": [
+     -0.352,
+     -0.294
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 12,
+    "uncovered": 0.4,
+    "median_m": 0.04,
+    "x": [
+     -0.079,
+     0.381
+    ],
+    "y": [
+     1.933,
+     2.362
+    ],
+    "z": [
+     -0.863,
+     -0.834
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 92,
+    "uncovered": 0.39,
+    "median_m": 0.04,
+    "x": [
+     -0.089,
+     0.028
+    ],
+    "y": [
+     2.301,
+     2.477
+    ],
+    "z": [
+     -1.197,
+     -0.957
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 1,
+    "uncovered": 0.47,
+    "median_m": 0.038,
+    "x": [
+     0.383,
+     1.275
+    ],
+    "y": [
+     1.408,
+     2.648
+    ],
+    "z": [
+     -0.949,
+     0.13
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 16,
+    "uncovered": 0.48,
+    "median_m": 0.038,
+    "x": [
+     -0.908,
+     -0.064
+    ],
+    "y": [
+     1.408,
+     2.648
+    ],
+    "z": [
+     -0.94,
+     0.13
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 93,
+    "uncovered": 0.38,
+    "median_m": 0.037,
+    "x": [
+     -0.024,
+     0.03
+    ],
+    "y": [
+     2.581,
+     2.625
+    ],
+    "z": [
+     -1.09,
+     -1.038
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 38,
+    "uncovered": 0.39,
+    "median_m": 0.032,
+    "x": [
+     0.623,
+     0.688
+    ],
+    "y": [
+     2.12,
+     2.237
+    ],
+    "z": [
+     0.073,
+     0.188
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 64,
+    "uncovered": 0.41,
+    "median_m": 0.03,
+    "x": [
+     1.127,
+     1.32
+    ],
+    "y": [
+     2.106,
+     2.356
+    ],
+    "z": [
+     -0.65,
+     -0.357
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 67,
+    "uncovered": 0.38,
+    "median_m": 0.029,
+    "x": [
+     -1.001,
+     -0.808
+    ],
+    "y": [
+     2.106,
+     2.356
+    ],
+    "z": [
+     -0.65,
+     -0.357
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 88,
+    "uncovered": 0.36,
+    "median_m": 0.027,
+    "x": [
+     0.713,
+     1.184
+    ],
+    "y": [
+     2.654,
+     2.955
+    ],
+    "z": [
+     -1.365,
+     -1.005
+    ]
+   },
+   {
+    "mesh": "weapon_0_1",
+    "piece": 25,
+    "uncovered": 0.36,
+    "median_m": 0.016,
+    "x": [
+     0.069,
+     0.273
+    ],
+    "y": [
+     2.759,
+     2.866
+    ],
+    "z": [
+     -1.13,
+     -0.525
+    ]
+   }
+  ],
+  "hydra": [
+   {
+    "mesh": "turret_0",
+    "piece": 8,
+    "uncovered": 1.0,
+    "median_m": 0.177,
+    "x": [
+     0.415,
+     0.903
+    ],
+    "y": [
+     1.673,
+     1.717
+    ],
+    "z": [
+     -0.844,
+     -0.501
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 7,
+    "uncovered": 0.93,
+    "median_m": 0.153,
+    "x": [
+     -0.591,
+     -0.103
+    ],
+    "y": [
+     1.673,
+     1.717
+    ],
+    "z": [
+     -0.844,
+     -0.501
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 98,
+    "uncovered": 1.0,
+    "median_m": 0.118,
+    "x": [
+     -0.25,
+     -0.192
+    ],
+    "y": [
+     1.921,
+     2.059
+    ],
+    "z": [
+     -0.352,
+     -0.294
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 35,
+    "uncovered": 0.67,
+    "median_m": 0.095,
+    "x": [
+     0.144,
+     0.211
+    ],
+    "y": [
+     3.015,
+     3.082
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 27,
+    "uncovered": 0.67,
+    "median_m": 0.093,
+    "x": [
+     0.18,
+     0.249
+    ],
+    "y": [
+     3.08,
+     3.15
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 36,
+    "uncovered": 0.68,
+    "median_m": 0.093,
+    "x": [
+     0.217,
+     0.286
+    ],
+    "y": [
+     3.014,
+     3.083
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 28,
+    "uncovered": 0.68,
+    "median_m": 0.091,
+    "x": [
+     0.106,
+     0.175
+    ],
+    "y": [
+     3.081,
+     3.149
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 34,
+    "uncovered": 0.66,
+    "median_m": 0.088,
+    "x": [
+     0.069,
+     0.138
+    ],
+    "y": [
+     3.015,
+     3.083
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 23,
+    "uncovered": 0.71,
+    "median_m": 0.08,
+    "x": [
+     0.181,
+     0.249
+    ],
+    "y": [
+     2.949,
+     3.017
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 24,
+    "uncovered": 0.67,
+    "median_m": 0.073,
+    "x": [
+     0.108,
+     0.173
+    ],
+    "y": [
+     2.951,
+     3.015
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 34,
+    "uncovered": 0.66,
+    "median_m": 0.064,
+    "x": [
+     -0.405,
+     -0.225
+    ],
+    "y": [
+     1.95,
+     1.991
+    ],
+    "z": [
+     -0.346,
+     -0.306
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 100,
+    "uncovered": 0.84,
+    "median_m": 0.06,
+    "x": [
+     0.504,
+     0.562
+    ],
+    "y": [
+     1.921,
+     2.059
+    ],
+    "z": [
+     -0.352,
+     -0.294
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 33,
+    "uncovered": 0.62,
+    "median_m": 0.055,
+    "x": [
+     -0.369,
+     -0.264
+    ],
+    "y": [
+     1.926,
+     2.041
+    ],
+    "z": [
+     -0.352,
+     -0.215
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 65,
+    "uncovered": 1.0,
+    "median_m": 0.053,
+    "x": [
+     1.162,
+     1.227
+    ],
+    "y": [
+     2.123,
+     2.137
+    ],
+    "z": [
+     -0.611,
+     -0.572
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 66,
+    "uncovered": 0.88,
+    "median_m": 0.051,
+    "x": [
+     1.116,
+     1.181
+    ],
+    "y": [
+     2.123,
+     2.137
+    ],
+    "z": [
+     -0.469,
+     -0.431
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 32,
+    "uncovered": 0.58,
+    "median_m": 0.05,
+    "x": [
+     -0.494,
+     -0.081
+    ],
+    "y": [
+     1.915,
+     2.137
+    ],
+    "z": [
+     -0.261,
+     -0.143
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 30,
+    "uncovered": 0.54,
+    "median_m": 0.049,
+    "x": [
+     0.254,
+     0.323
+    ],
+    "y": [
+     3.082,
+     3.15
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 62,
+    "uncovered": 0.69,
+    "median_m": 0.049,
+    "x": [
+     0.1,
+     0.245
+    ],
+    "y": [
+     2.287,
+     2.347
+    ],
+    "z": [
+     0.245,
+     0.3
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 35,
+    "uncovered": 0.54,
+    "median_m": 0.048,
+    "x": [
+     0.393,
+     0.806
+    ],
+    "y": [
+     1.915,
+     2.137
+    ],
+    "z": [
+     -0.261,
+     -0.143
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 26,
+    "uncovered": 0.53,
+    "median_m": 0.047,
+    "x": [
+     0.253,
+     0.322
+    ],
+    "y": [
+     2.949,
+     3.018
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 101,
+    "uncovered": 0.55,
+    "median_m": 0.047,
+    "x": [
+     0.696,
+     0.754
+    ],
+    "y": [
+     1.921,
+     2.059
+    ],
+    "z": [
+     -0.352,
+     -0.294
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 25,
+    "uncovered": 0.51,
+    "median_m": 0.046,
+    "x": [
+     0.031,
+     0.1
+    ],
+    "y": [
+     2.949,
+     3.018
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 29,
+    "uncovered": 0.51,
+    "median_m": 0.045,
+    "x": [
+     0.032,
+     0.101
+    ],
+    "y": [
+     3.081,
+     3.15
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 69,
+    "uncovered": 0.5,
+    "median_m": 0.045,
+    "x": [
+     -0.861,
+     -0.796
+    ],
+    "y": [
+     2.123,
+     2.137
+    ],
+    "z": [
+     -0.469,
+     -0.431
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 12,
+    "uncovered": 0.4,
+    "median_m": 0.042,
+    "x": [
+     -0.079,
+     0.381
+    ],
+    "y": [
+     1.933,
+     2.362
+    ],
+    "z": [
+     -0.863,
+     -0.834
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 32,
+    "uncovered": 0.46,
+    "median_m": 0.041,
+    "x": [
+     0.143,
+     0.212
+    ],
+    "y": [
+     3.149,
+     3.218
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 1,
+    "uncovered": 0.48,
+    "median_m": 0.04,
+    "x": [
+     0.383,
+     1.275
+    ],
+    "y": [
+     1.408,
+     2.648
+    ],
+    "z": [
+     -0.949,
+     0.13
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 16,
+    "uncovered": 0.47,
+    "median_m": 0.039,
+    "x": [
+     -0.908,
+     -0.064
+    ],
+    "y": [
+     1.408,
+     2.648
+    ],
+    "z": [
+     -0.94,
+     0.13
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 93,
+    "uncovered": 0.38,
+    "median_m": 0.039,
+    "x": [
+     -0.024,
+     0.03
+    ],
+    "y": [
+     2.581,
+     2.625
+    ],
+    "z": [
+     -1.09,
+     -1.038
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 21,
+    "uncovered": 0.37,
+    "median_m": 0.037,
+    "x": [
+     0.143,
+     0.211
+    ],
+    "y": [
+     2.882,
+     2.95
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 38,
+    "uncovered": 0.36,
+    "median_m": 0.034,
+    "x": [
+     0.623,
+     0.688
+    ],
+    "y": [
+     2.12,
+     2.237
+    ],
+    "z": [
+     0.073,
+     0.188
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 37,
+    "uncovered": 0.38,
+    "median_m": 0.033,
+    "x": [
+     0.292,
+     0.358
+    ],
+    "y": [
+     3.016,
+     3.081
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 64,
+    "uncovered": 0.41,
+    "median_m": 0.033,
+    "x": [
+     1.127,
+     1.32
+    ],
+    "y": [
+     2.106,
+     2.356
+    ],
+    "z": [
+     -0.65,
+     -0.357
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 38,
+    "uncovered": 0.37,
+    "median_m": 0.032,
+    "x": [
+     -0.003,
+     0.062
+    ],
+    "y": [
+     3.016,
+     3.081
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "M261",
+    "piece": 31,
+    "uncovered": 0.38,
+    "median_m": 0.031,
+    "x": [
+     0.071,
+     0.134
+    ],
+    "y": [
+     3.151,
+     3.214
+    ],
+    "z": [
+     -1.571,
+     0.107
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 67,
+    "uncovered": 0.39,
+    "median_m": 0.03,
+    "x": [
+     -1.001,
+     -0.808
+    ],
+    "y": [
+     2.106,
+     2.356
+    ],
+    "z": [
+     -0.65,
+     -0.357
+    ]
+   },
+   {
+    "mesh": "turret_0",
+    "piece": 88,
+    "uncovered": 0.38,
+    "median_m": 0.026,
+    "x": [
+     0.713,
+     1.184
+    ],
+    "y": [
+     2.654,
+     2.955
+    ],
+    "z": [
+     -1.365,
+     -1.005
+    ]
+   }
+  ]
+ },
+ "holes": {
+  "палуба вне круга": {
+   "лучей": 6707,
+   "провалов": 0,
+   "где": []
+  },
+  "внутри круга без башни доходят до пола отделения": "5511 из 5764",
+  "сквозь башню сверху ниже палубы": {
+   "площадь_см2": 564,
+   "x": [
+    -0.06,
+    0.48
+   ],
+   "z": [
+    -1.51,
+    -0.81
+   ],
+   "самое_глубокое_y": 1.84
+  }
+ }
+}

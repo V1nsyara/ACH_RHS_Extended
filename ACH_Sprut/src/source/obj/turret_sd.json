@@ -1,0 +1,556 @@
+{
+ "prefab": "Assets/Resources_moved/ModelPrefabs/RU/Turrets/RU_SprutSD/RU_SPRUT_SD.prefab",
+ "nodes": [
+  {
+   "path": "RU_SPRUT_SD",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/Armored",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/Armored_L",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/BaseArmor",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/BaseArmor_L",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/fire_y",
+   "active": true,
+   "pos": [
+    -0.569,
+    2.34,
+    -1.35893
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/death",
+   "active": true,
+   "pos": [
+    -0.0,
+    -0.02,
+    -0.08
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.8099,
+    -0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body/turret_0",
+   "active": true,
+   "pos": [
+    0.0,
+    1.73023,
+    0.16519
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body/turret_0/shell_case_spawn",
+   "active": true,
+   "pos": [
+    -0.019,
+    2.07322,
+    -1.39581
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body/turret_0/VFX_Potint_TurretFly",
+   "active": true,
+   "pos": [
+    0.01,
+    1.83223,
+    0.12419
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body/turret_0/eject",
+   "active": true,
+   "pos": [
+    -0.18524,
+    1.99304,
+    -1.41624
+   ],
+   "forward": [
+    0.00016,
+    -0.19115,
+    0.98156
+   ],
+   "up": [
+    -0.00013,
+    0.98156,
+    0.19115
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body/turret_0/LantennaSD",
+   "active": true,
+   "pos": [
+    0.96907,
+    4.18866,
+    -0.91563
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body/turret_0/RantennaSD",
+   "active": true,
+   "pos": [
+    -0.96799,
+    4.18866,
+    -0.91563
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body/turret_0/weapon_0_1",
+   "active": true,
+   "pos": [
+    -0.0,
+    2.03864,
+    1.25403
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body/turret_0/weapon_0_1/shell_spawn_1_0",
+   "active": true,
+   "pos": [
+    -0.3506,
+    2.03244,
+    1.41703
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body/turret_0/weapon_0_1/shell_spawn_0_0",
+   "active": true,
+   "pos": [
+    -0.011,
+    2.03365,
+    6.42203
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body/turret_0/weapon_0_1/fire_z",
+   "active": true,
+   "pos": [
+    -0.001,
+    2.01365,
+    6.41803
+   ],
+   "forward": [
+    -0.0,
+    -1e-05,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    1e-05
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/root/body/turret_0/weapon_0_1/recoil_0_0",
+   "active": true,
+   "pos": [
+    -0.0,
+    2.0227,
+    2.81581
+   ],
+   "forward": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/Turret_SD",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SD/Turret_SD_L",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "node": "RU_SPRUT_SD/Armored",
+   "mesh": "ArmoredSD",
+   "active": false,
+   "verts": 3196,
+   "tris": 1852,
+   "bones": [
+    "turret_0"
+   ],
+   "min": [
+    -1.501,
+    1.804,
+    -1.193
+   ],
+   "max": [
+    1.501,
+    2.503,
+    1.44
+   ]
+  },
+  {
+   "node": "RU_SPRUT_SD/Armored_L",
+   "mesh": "ArmoredSD-POLY_REDUCED",
+   "active": false,
+   "verts": 1208,
+   "tris": 740,
+   "bones": [
+    "turret_0"
+   ],
+   "min": [
+    -1.501,
+    1.802,
+    -1.193
+   ],
+   "max": [
+    1.501,
+    2.497,
+    1.44
+   ]
+  },
+  {
+   "node": "RU_SPRUT_SD/BaseArmor",
+   "mesh": "BaseArmor",
+   "active": true,
+   "verts": 140,
+   "tris": 192,
+   "bones": [
+    "turret_0"
+   ],
+   "min": [
+    -1.352,
+    1.952,
+    -0.927
+   ],
+   "max": [
+    1.352,
+    2.013,
+    -0.45
+   ]
+  },
+  {
+   "node": "RU_SPRUT_SD/BaseArmor_L",
+   "mesh": "BaseArmor-POLY_REDUCED",
+   "active": true,
+   "verts": 69,
+   "tris": 76,
+   "bones": [
+    "turret_0"
+   ],
+   "min": [
+    -1.349,
+    1.95,
+    -0.926
+   ],
+   "max": [
+    1.349,
+    2.015,
+    -0.451
+   ]
+  },
+  {
+   "node": "RU_SPRUT_SD/Turret_SD",
+   "mesh": "Turret_SD",
+   "active": true,
+   "verts": 11379,
+   "tris": 9895,
+   "bones": [
+    "LantennaSD",
+    "RantennaSD",
+    "eject",
+    "recoil_0_0",
+    "turret_0",
+    "weapon_0_1"
+   ],
+   "min": [
+    -1.341,
+    1.73,
+    -1.57
+   ],
+   "max": [
+    1.341,
+    4.19,
+    6.423
+   ]
+  },
+  {
+   "node": "RU_SPRUT_SD/Turret_SD_L",
+   "mesh": "Turret_SD-POLY_REDUCED",
+   "active": true,
+   "verts": 5013,
+   "tris": 3959,
+   "bones": [
+    "LantennaSD",
+    "RantennaSD",
+    "eject",
+    "recoil_0_0",
+    "turret_0",
+    "weapon_0_1"
+   ],
+   "min": [
+    -1.341,
+    1.73,
+    -1.568
+   ],
+   "max": [
+    1.341,
+    4.189,
+    6.423
+   ]
+  }
+ ],
+ "skipped": []
+}

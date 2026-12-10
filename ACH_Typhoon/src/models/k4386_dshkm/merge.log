@@ -1,0 +1,39 @@
+LODs: res 0 | res 1 | res 2 | res 3 | res 4 | View Pilot | Shadow 10000 | Shadow 10010 | Geometry | Geometry PhysX | Memory | LandContact | HitPoints | Fire Geometry | Shadow 11000 | Shadow 11010
+res 0: basket -252 faces (24 islands)
+res 0: hatch hole r 0.53: -374 faces (364 in lid/fittings islands, 10 split), +3232 triangles
+res 0: +3868 points, +3840 faces
+res 0: + RHS DShKM (res 1) gun/cradle 3008, tripod head 340, dropped 988 faces
+res 1: basket -352 faces (66 islands)
+res 1: hatch hole r 0.53: -150 faces (140 in lid/fittings islands, 10 split), +1562 triangles
+res 1: +3868 points, +3840 faces
+res 1: + RHS DShKM (res 1) gun/cradle 3008, tripod head 340, dropped 988 faces
+res 2: basket -272 faces (80 islands)
+res 2: hatch hole r 0.53: -94 faces (84 in lid/fittings islands, 10 split), +1559 triangles
+res 2: +1540 points, +1334 faces
+res 2: + RHS DShKM (res 2) gun/cradle 1080, tripod head 73, dropped 261 faces
+res 3: basket -178 faces (45 islands)
+res 3: hatch hole r 0.53: -38 faces (28 in lid/fittings islands, 10 split), +735 triangles
+res 3: +730 points, +565 faces
+res 3: + RHS DShKM (res 3) gun/cradle 294, tripod head 25, dropped 94 faces
+res 4: basket -91 faces (30 islands)
+res 4: hatch hole r 0.53: -9 faces (0 in lid/fittings islands, 9 split), +325 triangles
+res 4: +626 points, +485 faces
+res 4: + RHS DShKM (res 4) gun/cradle 53, tripod head 3, dropped 37 faces
+View Pilot: basket -1972 faces (298 islands)
+View Pilot: hatch hole r 0.53: -32 faces (0 in lid/fittings islands, 24 split), +1589 triangles
+View Pilot: +1540 points, +1334 faces
+View Pilot: + RHS DShKM (res 1) gun/cradle 3008, tripod head 340, dropped 988 faces
+Geometry: +19 closed hulls
+Geometry mass 7012.4 -> 7574.4 kg
+Geometry PhysX: dropped empty component01
+Fire Geometry: dropped empty component200
+Geometry PhysX: +2 closed hulls
+Fire Geometry: +26 closed hulls
+Shadow 10000: +19 closed hulls
+Shadow 10010: +17 closed hulls
+Shadow 11000: +17 closed hulls
+Shadow 11010: +17 closed hulls
+Memory: -22 BM-30-D points
+Memory: axis_turret (2 points) -> x 0.003, z -0.934
+Memory: + axis_gun, konec hlavne, usti hlavne, gunnerview, nabojnicestart, nabojniceend, zasleh_axis
+HitPoints: -0 old turret points, +24 turret, +7 gun

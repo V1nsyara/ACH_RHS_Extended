@@ -1,0 +1,12140 @@
+{
+ "ver": 73,
+ "resolutions": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  1100,
+  10000,
+  10010,
+  9999999827968,
+  39999999311872,
+  999999986991104,
+  1999999973982208,
+  5000000136282112,
+  6999999976046592,
+  11000,
+  11010
+ ],
+ "skeletonName": "MMM_KamAZ_4386_unarmed_skeleton",
+ "isDiscrete": 1,
+ "bones": [
+  {
+   "name": "drivewheel",
+   "parent": ""
+  },
+  {
+   "name": "pedall",
+   "parent": ""
+  },
+  {
+   "name": "pedalr",
+   "parent": ""
+  },
+  {
+   "name": "handler",
+   "parent": ""
+  },
+  {
+   "name": "mph",
+   "parent": ""
+  },
+  {
+   "name": "rpm",
+   "parent": ""
+  },
+  {
+   "name": "fuel",
+   "parent": ""
+  },
+  {
+   "name": "temp",
+   "parent": ""
+  },
+  {
+   "name": "oil",
+   "parent": ""
+  },
+  {
+   "name": "oil2",
+   "parent": ""
+  },
+  {
+   "name": "oil3",
+   "parent": ""
+  },
+  {
+   "name": "acc",
+   "parent": ""
+  },
+  {
+   "name": "damagehide",
+   "parent": ""
+  },
+  {
+   "name": "glass1",
+   "parent": "damagehide"
+  },
+  {
+   "name": "glass4",
+   "parent": "damagehide"
+  },
+  {
+   "name": "glass5",
+   "parent": "damagehide"
+  },
+  {
+   "name": "lights",
+   "parent": ""
+  },
+  {
+   "name": "reverse_light",
+   "parent": "lights"
+  },
+  {
+   "name": "longlights",
+   "parent": "lights"
+  },
+  {
+   "name": "shortlights",
+   "parent": "lights"
+  },
+  {
+   "name": "cabin_light",
+   "parent": ""
+  },
+  {
+   "name": "door_1_1",
+   "parent": ""
+  },
+  {
+   "name": "glass2",
+   "parent": "door_1_1"
+  },
+  {
+   "name": "door_1_1_damage",
+   "parent": "door_1_1"
+  },
+  {
+   "name": "door_1_2",
+   "parent": ""
+  },
+  {
+   "name": "glass3",
+   "parent": "door_1_2"
+  },
+  {
+   "name": "door_1_2_damage",
+   "parent": "door_1_2"
+  },
+  {
+   "name": "door_2_1",
+   "parent": ""
+  },
+  {
+   "name": "glass6",
+   "parent": "door_2_1"
+  },
+  {
+   "name": "hatch_left",
+   "parent": ""
+  },
+  {
+   "name": "hatch_right",
+   "parent": ""
+  },
+  {
+   "name": "otocvez",
+   "parent": ""
+  },
+  {
+   "name": "otochlaven",
+   "parent": "otocvez"
+  },
+  {
+   "name": "damagehlaven",
+   "parent": "otochlaven"
+  },
+  {
+   "name": "recoil",
+   "parent": "otochlaven"
+  },
+  {
+   "name": "zasleh",
+   "parent": "otochlaven"
+  },
+  {
+   "name": "zasleh_1",
+   "parent": "otochlaven"
+  },
+  {
+   "name": "damagevez",
+   "parent": "otocvez"
+  },
+  {
+   "name": "damageturret",
+   "parent": "otocvez"
+  },
+  {
+   "name": "mainsight",
+   "parent": "damageturret"
+  },
+  {
+   "name": "smokecap1",
+   "parent": "otocvez"
+  },
+  {
+   "name": "smokecap2",
+   "parent": "otocvez"
+  },
+  {
+   "name": "smokecap3",
+   "parent": "otocvez"
+  },
+  {
+   "name": "smokecap4",
+   "parent": "otocvez"
+  },
+  {
+   "name": "smokecap5",
+   "parent": "otocvez"
+  },
+  {
+   "name": "smokecap6",
+   "parent": "otocvez"
+  },
+  {
+   "name": "wheel_1_1_damper_land",
+   "parent": ""
+  },
+  {
+   "name": "wheel_1_1_damper",
+   "parent": "wheel_1_1_damper_land"
+  },
+  {
+   "name": "wheel_1_1_steering",
+   "parent": "wheel_1_1_damper"
+  },
+  {
+   "name": "wheel_1_1",
+   "parent": "wheel_1_1_steering"
+  },
+  {
+   "name": "wheel_1_1_unhide",
+   "parent": "wheel_1_1"
+  },
+  {
+   "name": "wheel_1_1_hide",
+   "parent": "wheel_1_1"
+  },
+  {
+   "name": "wheel_1_2_damper_land",
+   "parent": ""
+  },
+  {
+   "name": "wheel_1_2_damper",
+   "parent": "wheel_1_2_damper_land"
+  },
+  {
+   "name": "wheel_1_2_steering",
+   "parent": "wheel_1_2_damper"
+  },
+  {
+   "name": "wheel_1_2",
+   "parent": "wheel_1_2_steering"
+  },
+  {
+   "name": "wheel_1_2_unhide",
+   "parent": "wheel_1_2"
+  },
+  {
+   "name": "wheel_1_2_hide",
+   "parent": "wheel_1_2"
+  },
+  {
+   "name": "wheel_2_1_damper_land",
+   "parent": ""
+  },
+  {
+   "name": "wheel_2_1_damper",
+   "parent": "wheel_2_1_damper_land"
+  },
+  {
+   "name": "wheel_2_1_steering",
+   "parent": "wheel_2_1_damper"
+  },
+  {
+   "name": "wheel_2_1",
+   "parent": "wheel_2_1_steering"
+  },
+  {
+   "name": "wheel_2_1_unhide",
+   "parent": "wheel_2_1"
+  },
+  {
+   "name": "wheel_2_1_hide",
+   "parent": "wheel_2_1"
+  },
+  {
+   "name": "wheel_2_2_damper_land",
+   "parent": ""
+  },
+  {
+   "name": "wheel_2_2_damper",
+   "parent": "wheel_2_2_damper_land"
+  },
+  {
+   "name": "wheel_2_2_steering",
+   "parent": "wheel_2_2_damper"
+  },
+  {
+   "name": "wheel_2_2",
+   "parent": "wheel_2_2_steering"
+  },
+  {
+   "name": "wheel_2_2_unhide",
+   "parent": "wheel_2_2"
+  },
+  {
+   "name": "wheel_2_2_hide",
+   "parent": "wheel_2_2"
+  },
+  {
+   "name": "turret_control_x",
+   "parent": ""
+  },
+  {
+   "name": "turret_control_y",
+   "parent": "turret_control_x"
+  },
+  {
+   "name": "ispip",
+   "parent": ""
+  },
+  {
+   "name": "mfd_driver_hide",
+   "parent": ""
+  },
+  {
+   "name": "mfd_driver_fuel",
+   "parent": "mfd_driver_hide"
+  },
+  {
+   "name": "mfd_driver_speed",
+   "parent": "mfd_driver_hide"
+  },
+  {
+   "name": "mfd_driver_water",
+   "parent": "mfd_driver_hide"
+  },
+  {
+   "name": "mfd_driver_rpm",
+   "parent": "mfd_driver_hide"
+  },
+  {
+   "name": "mfd_driver_hull_dir",
+   "parent": "mfd_driver_hide"
+  },
+  {
+   "name": "mfd_driver_main_gun",
+   "parent": "mfd_driver_hide"
+  },
+  {
+   "name": "mfd_dmg_engine",
+   "parent": "mfd_driver_hide"
+  },
+  {
+   "name": "mfd_dmg_fuel",
+   "parent": "mfd_driver_hide"
+  },
+  {
+   "name": "mfd_dmg_wheels",
+   "parent": "mfd_driver_hide"
+  },
+  {
+   "name": "mfd_dmg_tur_hull",
+   "parent": ""
+  },
+  {
+   "name": "mfd_dmg_tur_engine",
+   "parent": ""
+  },
+  {
+   "name": "mfd_dmg_tur_fuel",
+   "parent": ""
+  },
+  {
+   "name": "mfd_dmg_tur_turret",
+   "parent": ""
+  },
+  {
+   "name": "mfd_pip_off_driver",
+   "parent": ""
+  },
+  {
+   "name": "mfd_pip_off_gunner",
+   "parent": ""
+  }
+ ],
+ "anims": [
+  {
+   "type": "hide",
+   "name": "damagehide",
+   "source": "damage",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 1,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "hitglass1",
+   "source": "hitglass1",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.9999899864196777,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "hitglass2",
+   "source": "hitglass2",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.9999899864196777,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "hitglass3",
+   "source": "hitglass3",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.9999899864196777,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "hitglass4",
+   "source": "hitglass4",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.9999899864196777,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "hitglass5",
+   "source": "hitglass5",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.9999899864196777,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "hitglass6",
+   "source": "hitglass6",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.9999899864196777,
+   "unhideValue": -1
+  },
+  {
+   "type": "rotationX",
+   "name": "wheel_1_1",
+   "source": "wheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": -6.283185005187988
+  },
+  {
+   "type": "rotationX",
+   "name": "wheel_2_1",
+   "source": "wheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": -6.283185005187988
+  },
+  {
+   "type": "rotationX",
+   "name": "wheel_1_2",
+   "source": "wheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": -6.283185005187988
+  },
+  {
+   "type": "rotationX",
+   "name": "wheel_2_2",
+   "source": "wheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": -6.283185005187988
+  },
+  {
+   "type": "translation",
+   "name": "wheel_1_1_damage",
+   "source": "hitlfwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0,
+   "offset1": 0.18000000715255737
+  },
+  {
+   "type": "translation",
+   "name": "wheel_1_2_damage",
+   "source": "hitlbwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0,
+   "offset1": 0.18000000715255737
+  },
+  {
+   "type": "translation",
+   "name": "wheel_2_1_damage",
+   "source": "hitrfwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0,
+   "offset1": 0.18000000715255737
+  },
+  {
+   "type": "translation",
+   "name": "wheel_2_2_damage",
+   "source": "hitrbwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0,
+   "offset1": 0.18000000715255737
+  },
+  {
+   "type": "translation",
+   "name": "wheel_1_1_damper_damage_backanim",
+   "source": "hitlfwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0,
+   "offset1": -0.18000000715255737
+  },
+  {
+   "type": "translation",
+   "name": "wheel_1_2_damper_damage_backanim",
+   "source": "hitlbwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0,
+   "offset1": -0.18000000715255737
+  },
+  {
+   "type": "translation",
+   "name": "wheel_2_1_damper_damage_backanim",
+   "source": "hitrfwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0,
+   "offset1": -0.18000000715255737
+  },
+  {
+   "type": "translation",
+   "name": "wheel_2_2_damper_damage_backanim",
+   "source": "hitrbwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0,
+   "offset1": -0.18000000715255737
+  },
+  {
+   "type": "translation",
+   "name": "wheel_1_1_damper",
+   "source": "damper",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0.5,
+   "offset1": -0.5
+  },
+  {
+   "type": "translation",
+   "name": "wheel_2_1_damper",
+   "source": "damper",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0.5,
+   "offset1": -0.5
+  },
+  {
+   "type": "translation",
+   "name": "wheel_1_2_damper",
+   "source": "damper",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0.5,
+   "offset1": -0.5
+  },
+  {
+   "type": "translation",
+   "name": "wheel_2_2_damper",
+   "source": "damper",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0.5,
+   "offset1": -0.5
+  },
+  {
+   "type": "hide",
+   "name": "wheel_1_1_destruct",
+   "source": "hitlfwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": 0.9998999834060669
+  },
+  {
+   "type": "hide",
+   "name": "wheel_1_2_destruct",
+   "source": "hitlbwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": 0.9998999834060669
+  },
+  {
+   "type": "hide",
+   "name": "wheel_2_1_destruct",
+   "source": "hitrfwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": 0.9998999834060669
+  },
+  {
+   "type": "hide",
+   "name": "wheel_2_2_destruct",
+   "source": "hitrbwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": 0.9998999834060669
+  },
+  {
+   "type": "hide",
+   "name": "wheel_1_1_destruct_unhide",
+   "source": "hitlfwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.9998999834060669,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "wheel_1_2_destruct_unhide",
+   "source": "hitlbwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.9998999834060669,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "wheel_2_1_destruct_unhide",
+   "source": "hitrfwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.9998999834060669,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "wheel_2_2_destruct_unhide",
+   "source": "hitrbwheel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.9998999834060669,
+   "unhideValue": -1
+  },
+  {
+   "type": "rotation",
+   "name": "drivingwheel",
+   "source": "drivingwheel",
+   "f": [
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": -1.0471980571746826,
+   "angle1": 1.0471980571746826
+  },
+  {
+   "type": "rotation",
+   "name": "steering_1_1",
+   "source": "drivingwheel",
+   "f": [
+    -1.570796012878418,
+    1.570796012878418,
+    -1.570796012878418,
+    1.570796012878418
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": -1.0471980571746826,
+   "angle1": 1.0471980571746826
+  },
+  {
+   "type": "rotation",
+   "name": "steering_2_1",
+   "source": "drivingwheel",
+   "f": [
+    -1.570796012878418,
+    1.570796012878418,
+    -1.570796012878418,
+    1.570796012878418
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": -1.0471980571746826,
+   "angle1": 1.0471980571746826
+  },
+  {
+   "type": "rotationY",
+   "name": "mainturret",
+   "source": "mainturret",
+   "f": [
+    -6.283185005187988,
+    6.283185005187988,
+    -6.283185005187988,
+    6.283185005187988
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": -6.283185005187988,
+   "angle1": 6.283185005187988
+  },
+  {
+   "type": "rotationX",
+   "name": "maingun",
+   "source": "maingun",
+   "f": [
+    -6.283185005187988,
+    6.283185005187988,
+    -6.283185005187988,
+    6.283185005187988
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": -6.283185005187988,
+   "angle1": 6.283185005187988
+  },
+  {
+   "type": "translation",
+   "name": "2a42recoil",
+   "source": "recoil_source_2a42",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "offset0": 0,
+   "offset1": -1
+  },
+  {
+   "type": "rotation",
+   "name": "zasleh_rot",
+   "source": "muzzle_rot",
+   "f": [
+    0,
+    5,
+    0,
+    5
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": -3.1415929794311523,
+   "angle1": 3.1415929794311523
+  },
+  {
+   "type": "rotation",
+   "name": "zasleh_1_rot",
+   "source": "muzzlemg_rot",
+   "f": [
+    0,
+    0.23999999463558197,
+    0,
+    0.23999999463558197
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": -3.1415929794311523,
+   "angle1": 3.1415929794311523
+  },
+  {
+   "type": "hide",
+   "name": "zasleh_hide",
+   "source": "muzzle_hide",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "zasleh_1_hide",
+   "source": "muzzlemg_hide",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": -1
+  },
+  {
+   "type": "rotation",
+   "name": "frontdoorl",
+   "source": "door_lf",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": -1.570796012878418
+  },
+  {
+   "type": "rotation",
+   "name": "frontdoorr",
+   "source": "door_rf",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": 1.570796012878418
+  },
+  {
+   "type": "rotation",
+   "name": "backdoorl",
+   "source": "door_rear",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": -1.2566368579864502
+  },
+  {
+   "type": "rotation",
+   "name": "hatch_left",
+   "source": "hatch_left_door",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": 3.0717790126800537
+  },
+  {
+   "type": "rotation",
+   "name": "hatch_right",
+   "source": "hatch_right_door",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": 3.0717790126800537
+  },
+  {
+   "type": "hide",
+   "name": "mainsight_destruct",
+   "source": "hitmainsight",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.9998999834060669,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "reverse_light",
+   "source": "gear",
+   "f": [
+    -1,
+    0,
+    -1,
+    0
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.20000000298023224,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "lights_hide",
+   "source": "lights_hide",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.009999999776482582,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "cabinlights_hide",
+   "source": "cabinlights_hide",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0.009999999776482582,
+   "unhideValue": -1
+  },
+  {
+   "type": "rotation",
+   "name": "indicatorspeed_mfd_driver",
+   "source": "speed",
+   "f": [
+    0,
+    51,
+    0,
+    51
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": -5.759586811065674
+  },
+  {
+   "type": "rotation",
+   "name": "indicatorrpm_mfd_driver",
+   "source": "rpm",
+   "f": [
+    0,
+    2300,
+    0,
+    2300
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": -2.6179940700531006
+  },
+  {
+   "type": "rotation",
+   "name": "indicatortempwater_mfd_driver",
+   "source": "enginetemp",
+   "f": [
+    0,
+    0.5,
+    0,
+    0.5
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": 2.0943949222564697
+  },
+  {
+   "type": "rotation",
+   "name": "indicatorfuel_mfd_driver",
+   "source": "fuel",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 0,
+   "angle1": 3.1415929794311523
+  },
+  {
+   "type": "rotation",
+   "name": "indicator_hull_direction_mfd_driver",
+   "source": "direction",
+   "f": [
+    -6.283185005187988,
+    6.283185005187988,
+    -6.283185005187988,
+    6.283185005187988
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 6.283185005187988,
+   "angle1": -6.283185005187988
+  },
+  {
+   "type": "rotation",
+   "name": "indicator_main_turret_mfd_driver",
+   "source": "mainturret",
+   "f": [
+    -6.283185005187988,
+    6.283185005187988,
+    -6.283185005187988,
+    6.283185005187988
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "angle0": 6.283185005187988,
+   "angle1": -6.283185005187988
+  },
+  {
+   "type": "hide",
+   "name": "indicator_turret_damage_engine",
+   "source": "hitengine_src",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "indicator_turret_damage_fuel",
+   "source": "hitfuel_src",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "indicator_turret_damage_hull",
+   "source": "hithull_src",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "indicator_turret_damage_turret",
+   "source": "hitturret_src",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "hide_mfd_and_pip_screen_gunner",
+   "source": "ispip",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 1,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "indicator_damage_engine",
+   "source": "hitengine_src",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "indicator_damage_fuel",
+   "source": "hitfuel_src",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": -1
+  },
+  {
+   "type": "hide",
+   "name": "indicator_damage_track",
+   "source": "damagewheels",
+   "f": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "period": 0,
+   "initPhase": 0,
+   "address": "clamp",
+   "hideValue": 0,
+   "unhideValue": -1
+  }
+ ],
+ "bones2anims": [
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [
+    11,
+    15
+   ],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [
+    12,
+    16
+   ],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [
+    13,
+    17
+   ],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [
+    14,
+    18
+   ],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [],
+   [
+    2
+   ],
+   [],
+   [],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [
+    11,
+    15
+   ],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [
+    12,
+    16
+   ],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [
+    13,
+    17
+   ],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [
+    14,
+    18
+   ],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [],
+   [
+    2
+   ],
+   [],
+   [],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [],
+   [
+    2
+   ],
+   [],
+   [],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [],
+   [
+    2
+   ],
+   [],
+   [],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ],
+  [
+   [
+    31
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    48
+   ],
+   [
+    47
+   ],
+   [],
+   [],
+   [
+    49
+   ],
+   [
+    41
+   ],
+   [
+    2
+   ],
+   [],
+   [
+    42
+   ],
+   [
+    3
+   ],
+   [],
+   [
+    43
+   ],
+   [
+    6
+   ],
+   [
+    44
+   ],
+   [
+    45
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ],
+   [],
+   [
+    36
+   ],
+   [
+    37,
+    39
+   ],
+   [
+    38,
+    40
+   ],
+   [],
+   [],
+   [
+    46
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    19
+   ],
+   [],
+   [
+    32
+   ],
+   [
+    7
+   ],
+   [
+    23
+   ],
+   [
+    27
+   ],
+   [
+    21
+   ],
+   [],
+   [],
+   [
+    9
+   ],
+   [
+    24
+   ],
+   [
+    28
+   ],
+   [
+    20
+   ],
+   [],
+   [
+    33
+   ],
+   [
+    8
+   ],
+   [
+    25
+   ],
+   [
+    29
+   ],
+   [
+    22
+   ],
+   [],
+   [],
+   [
+    10
+   ],
+   [
+    26
+   ],
+   [
+    30
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    53
+   ],
+   [
+    50
+   ],
+   [
+    52
+   ],
+   [
+    51
+   ],
+   [
+    54
+   ],
+   [
+    55
+   ],
+   [
+    61
+   ],
+   [
+    62
+   ],
+   [
+    63
+   ],
+   [
+    58
+   ],
+   [
+    56
+   ],
+   [
+    57
+   ],
+   [
+    59
+   ],
+   [],
+   [
+    60
+   ]
+  ]
+ ],
+ "anims2bones": [
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 47,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 53,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 59,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 65,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 47,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 53,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 59,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 65,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 47,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 53,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 59,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 65,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 47,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 53,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 59,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 65,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ],
+  [
+   {
+    "bone": 12
+   },
+   {
+    "bone": 13
+   },
+   {
+    "bone": 22
+   },
+   {
+    "bone": 25
+   },
+   {
+    "bone": 14
+   },
+   {
+    "bone": 15
+   },
+   {
+    "bone": 28
+   },
+   {
+    "bone": 49,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354358196258545,
+     -2.7231431007385254
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 61,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354383230209351,
+     -2.723144292831421
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 55,
+    "axisPos": [
+     0.9201666116714478,
+     0.6354250311851501,
+     0.9932841062545776
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 67,
+    "axisPos": [
+     -1.0022878646850586,
+     0.6354247331619263,
+     0.9932838678359985
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": -1
+   },
+   {
+    "bone": 46,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 58,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 52,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 64,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     0,
+     -0.29876863956451416,
+     0.0024747848510742188
+    ]
+   },
+   {
+    "bone": 50
+   },
+   {
+    "bone": 56
+   },
+   {
+    "bone": 62
+   },
+   {
+    "bone": 68
+   },
+   {
+    "bone": 51
+   },
+   {
+    "bone": 57
+   },
+   {
+    "bone": 63
+   },
+   {
+    "bone": 69
+   },
+   {
+    "bone": 0,
+    "axisPos": [
+     0.6368881464004517,
+     1.428943395614624,
+     -1.869767427444458
+    ],
+    "axisDir": [
+     0,
+     0.8319122195243835,
+     0.5549073815345764
+    ]
+   },
+   {
+    "bone": 48,
+    "axisPos": [
+     0.9287446737289429,
+     0.6574955582618713,
+     -2.7229807376861572
+    ],
+    "axisDir": [
+     0,
+     0.9999420642852783,
+     0.010762377642095089
+    ]
+   },
+   {
+    "bone": 60,
+    "axisPos": [
+     -0.8017265200614929,
+     0.6574955582618713,
+     -2.722640037536621
+    ],
+    "axisDir": [
+     0,
+     0.9999999403953552,
+     0
+    ]
+   },
+   {
+    "bone": 31,
+    "axisPos": [
+     0.003307740204036236,
+     2.3867599964141846,
+     -0.6196779012680054
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 32,
+    "axisPos": [
+     -0.006410449743270874,
+     2.6498193740844727,
+     -1.1839097738265991
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 34,
+    "axisPos": [
+     0,
+     0,
+     0
+    ],
+    "axisDir": [
+     -0.0019981861114501953,
+     0,
+     -0.20016860961914062
+    ]
+   },
+   {
+    "bone": 35,
+    "axisPos": [
+     -0.012381553649902344,
+     2.6800827980041504,
+     -1.6132347583770752
+    ],
+    "axisDir": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": 36,
+    "axisPos": [
+     -0.16643795371055603,
+     2.6672463417053223,
+     -1.4687753915786743
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 35
+   },
+   {
+    "bone": 36
+   },
+   {
+    "bone": 21,
+    "axisPos": [
+     1.1807146072387695,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 24,
+    "axisPos": [
+     -1.1740751266479492,
+     1.721803903579712,
+     -1.8546777963638306
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -0.00009929625230142847
+    ]
+   },
+   {
+    "bone": 27,
+    "axisPos": [
+     0.4924132525920868,
+     2.2054977416992188,
+     0.9742319583892822
+    ],
+    "axisDir": [
+     0,
+     -1,
+     -5.099344662085059e-7
+    ]
+   },
+   {
+    "bone": 29,
+    "axisPos": [
+     0.7261963486671448,
+     2.4070487022399902,
+     0.3971579074859619
+    ],
+    "axisDir": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "bone": 30,
+    "axisPos": [
+     -0.7215829491615295,
+     2.407050132751465,
+     0.7024730443954468
+    ],
+    "axisDir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "bone": 39
+   },
+   {
+    "bone": 17
+   },
+   {
+    "bone": 16
+   },
+   {
+    "bone": 20
+   },
+   {
+    "bone": 75,
+    "axisPos": [
+     0.5881233811378479,
+     1.689076542854309,
+     -1.8403316736221313
+    ],
+    "axisDir": [
+     0,
+     -0.3302859365940094,
+     -0.9438809752464294
+    ]
+   },
+   {
+    "bone": 77,
+    "axisPos": [
+     0.5874270796775818,
+     1.623718023300171,
+     -1.8174821138381958
+    ],
+    "axisDir": [
+     0,
+     -0.3302384614944458,
+     -0.943897545337677
+    ]
+   },
+   {
+    "bone": 76,
+    "axisPos": [
+     0.5458356142044067,
+     1.6658133268356323,
+     -1.8330307006835938
+    ],
+    "axisDir": [
+     0,
+     0.32949724793434143,
+     0.9441565871238708
+    ]
+   },
+   {
+    "bone": 74,
+    "axisPos": [
+     0.6332302689552307,
+     1.6656460762023926,
+     -1.8330484628677368
+    ],
+    "axisDir": [
+     0,
+     0.3301141858100891,
+     0.9439409971237183
+    ]
+   },
+   {
+    "bone": 78,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 79,
+    "axisPos": [
+     0.49397552013397217,
+     1.6447523832321167,
+     -1.825590968132019
+    ],
+    "axisDir": [
+     0,
+     0.3300569951534271,
+     0.9439610242843628
+    ]
+   },
+   {
+    "bone": 84
+   },
+   {
+    "bone": 85
+   },
+   {
+    "bone": 83
+   },
+   {
+    "bone": 86
+   },
+   {
+    "bone": 88
+   },
+   {
+    "bone": 80
+   },
+   {
+    "bone": 81
+   },
+   {
+    "bone": 82
+   }
+  ]
+ ],
+ "end": 30897
+}

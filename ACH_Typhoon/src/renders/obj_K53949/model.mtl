@@ -1,0 +1,15 @@
+newmtl ACH_Typhoon_K53949_body_co
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Typhoon/src/models/k53949/tex/ACH_Typhoon_K53949_body_co.png
+
+newmtl ACH_Typhoon_K53949_chassis_co
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Typhoon/src/models/k53949/tex/ACH_Typhoon_K53949_chassis_co.png
+
+newmtl ACH_Typhoon_K53949_glass_ca
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Typhoon/src/models/k53949/tex/ACH_Typhoon_K53949_glass_ca.png
+
+newmtl ACH_Typhoon_K53949_wheel_co
+Kd 0.45 0.45 0.43
+map_Kd T:/Arma3/141/Для ACH Uniforms/ACH_Typhoon/src/models/k53949/tex/ACH_Typhoon_K53949_wheel_co.png

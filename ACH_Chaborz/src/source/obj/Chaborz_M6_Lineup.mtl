@@ -1,0 +1,73 @@
+newmtl AGS
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.5 0.5 0.5
+Ns 100
+illum 2
+map_Kd textures/AGS_BaseColor.png
+map_Bump -bm 1 textures/AGS_Normal.png
+map_Pm textures/AGS_Metallic.png
+map_Pr textures/AGS_Roughness.png
+
+newmtl GHG
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.5 0.5 0.5
+Ns 100
+illum 2
+map_Kd textures/GHG_BaseColor.png
+map_Bump -bm 1 textures/GHG_Normal.png
+map_Pm textures/GHG_Metallic.png
+map_Pr textures/GHG_Roughness.png
+
+newmtl Kord
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.5 0.5 0.5
+Ns 100
+illum 2
+map_Kd textures/Kord_BaseColor.png
+map_Bump -bm 1 textures/Kord_Normal.png
+map_Pm textures/Kord_Metallic.png
+map_Pr textures/Kord_Roughness.png
+
+newmtl Kornet
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.5 0.5 0.5
+Ns 100
+illum 2
+map_Kd textures/Kornet_BaseColor.png
+map_Bump -bm 1 textures/Kornet_Normal.png
+map_Pm textures/Kornet_Metallic.png
+map_Pr textures/Kornet_Roughness.png
+
+newmtl PKP
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.5 0.5 0.5
+Ns 100
+illum 2
+map_Kd textures/PKP_BaseColor.png
+map_Bump -bm 1 textures/PKP_Normal.png
+map_Pm textures/PKP_Metallic.png
+map_Pr textures/PKP_Roughness.png
+
+newmtl RU_Chaborz
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.5 0.5 0.5
+Ns 100
+illum 2
+map_Kd textures/RU_Chaborz_Standard_BaseColor.png
+map_Bump -bm 1 textures/RU_Chaborz_Normal.png
+map_Pm textures/RU_Chaborz_Metallic.png
+map_Pr textures/RU_Chaborz_Roughness.png
+map_d textures/RU_Chaborz_Standard_BaseColor.png
+
+newmtl RU_Chaborz_Glass
+Kd 0.06 0.08 0.08
+Ks 0.5 0.5 0.5
+Ns 250
+d 0.65
+illum 4

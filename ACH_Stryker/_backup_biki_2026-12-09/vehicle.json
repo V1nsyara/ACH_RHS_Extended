@@ -1,0 +1,14 @@
+{
+  "name": "ACH_Stryker",
+  "base": "rhs",
+  "faceOrder": {
+    "reference": {
+      "ACH_Stryker_M1128_M2.p3d": "rhsusf\\addons\\rhsusf_stryker\\rhsusf_m1126_m2.p3d",
+      "ACH_Stryker_M1129.p3d": "rhsusf\\addons\\rhsusf_stryker\\rhsusf_m1126_m2.p3d"
+    },
+    "interior": "stryker_interior",
+    "own": "ach_st_|ach_m1129|m240"
+  },
+  "noGameData": ["src/source"],
+  "install": "T:\\Arma3\\Готовая сборка для AB\\ACH 141 Pack"
+}

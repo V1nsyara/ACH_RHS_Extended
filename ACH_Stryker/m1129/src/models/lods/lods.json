@@ -1,0 +1,80 @@
+{
+ "mortar_lod2": {
+  "parts": 136,
+  "triangles": 4814,
+  "bones": {
+   "mortar_base": 682,
+   "otocvez": 1582,
+   "otochlaven": 894,
+   "recoil": 444,
+   "strut_low": 134,
+   "strut_up": 152,
+   "hatch_l": 328,
+   "hinge_base": 172,
+   "hatch_r": 426
+  }
+ },
+ "mortar_lod3": {
+  "parts": 11,
+  "triangles": 702,
+  "bones": {
+   "mortar_base": 228,
+   "otocvez": 200,
+   "otochlaven": 68,
+   "recoil": 146,
+   "hatch_l": 30,
+   "hatch_r": 30
+  }
+ },
+ "roof_lod2": {
+  "parts": 40,
+  "triangles": 1740,
+  "bones": {
+   "mg_rail": 376,
+   "mg_turret": 332,
+   "mg_gun": 96,
+   "smoke": 936
+  }
+ },
+ "roof_lod3": {
+  "parts": 12,
+  "triangles": 326,
+  "bones": {
+   "mg_turret": 58,
+   "mg_gun": 12,
+   "smoke": 256
+  }
+ },
+ "stowage_lod2": {
+  "parts": 34,
+  "triangles": 2328,
+  "bones": {
+   "stow": 2328
+  }
+ },
+ "shadow": {
+  "parts": 71,
+  "triangles": 2842,
+  "bones": {
+   "mortar_base": 216,
+   "otocvez": 632,
+   "otochlaven": 408,
+   "recoil": 222,
+   "strut_low": 44,
+   "strut_up": 44,
+   "hatch_l": 76,
+   "hatch_r": 76,
+   "mg_rail": 124,
+   "mg_turret": 340,
+   "mg_gun": 12,
+   "smoke": 576,
+   "stow": 72
+  },
+  "skipped": [],
+  "by_source": {
+   "mortar": 1718,
+   "roof": 1052,
+   "stowage": 72
+  }
+ }
+}

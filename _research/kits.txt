@@ -1,0 +1,231 @@
+a10.p3d | A-10A | ERA 0 | 
+ags_static | AGS-30 (6P17) | ERA 0 | 
+ah1z | AH-1Z | ERA 0 | 
+ah64d | AH-64D | ERA 0 | 
+an2.p3d | RHS_AN2 | ERA 0 | 
+blx_m1117 | M1117 ASV | ERA 0 | DUKE_Hide
+bm21.p3d | rhsgref_cdf_reg_BM21 | ERA 0 | 
+bmk_t.p3d | BMK Tug | ERA 0 | 
+bmp1.p3d | rhsgref_cdf_bmp1 | ERA 0 | wood_1_unhide
+bmp1d.p3d | rhsgref_cdf_bmp1d | ERA 0 | wood_1_unhide
+bmp1k.p3d | rhsgref_cdf_bmp1k | ERA 0 | wood_1_unhide
+bmp1p.p3d | rhsgref_cdf_bmp1p | ERA 0 | wood_1_unhide
+bmp2_2.p3d | rhsgref_cdf_bmp2 | ERA 0 | wood_1_unhide
+bmp2.p3d | rhsgref_cdf_bmp2e | ERA 0 | wood_1_unhide
+bmp2d.p3d | rhsgref_cdf_bmp2d | ERA 0 | wood_1_unhide
+bmp2k.p3d | rhsgref_cdf_bmp2k | ERA 0 | wood_1_unhide
+bmp3_early | rhs_bmp3_msv | ERA 0 | 
+bmp3_late | rhs_bmp3_late_msv | ERA 0 | 
+bmp3m | rhs_bmp3m_msv | ERA 0 | 
+bmp3m_era | rhs_bmp3mera_msv | ERA 0 | 
+brdm2_atgm.p3d | BRDM-2 (9P148) | ERA 0 | 
+brdm2_hq.p3d | BRDM-2UM | ERA 0 | 
+brdm2.p3d | BRDM-2 | ERA 0 | 
+brm1k.p3d | rhs_brm1k_vdv | ERA 0 | wood_1_unhide
+c130j.p3d | C-130J | ERA 0 | 
+cgrcat1a2 | rhsusf_CGRCAT1A2_usmc_d | ERA 0 | DUKE_Hide
+cgrcat1a2_m2 | rhsusf_CGRCAT1A2_M2_usmc_d | ERA 0 | DUKE_Hide
+ch_47f | CH-47F | ERA 0 | 
+d30 | rhsgref_cdf_reg_d30_at | ERA 0 | 
+dshkm_mg | rhsgref_cdf_DSHKM | ERA 0 | 
+dshkm_mg2 | DSHkM Minitripod | ERA 0 | 
+fim92_static | FIM-92F (DMS) | ERA 0 | 
+igla_aa_pod | rhsgref_cdf_Igla_AA_pod | ERA 0 | 
+ka52.p3d | Ka-52 | ERA 0 | 
+kord | rhs_KORD_MSV | ERA 0 | 
+kord_6u16sp | rhs_KORD_high_MSV | ERA 0 | 
+kornet.p3d | rhs_Kornet_9M133_2_msv | ERA 0 | 
+m1078a1p2 | rhsusf_M1078A1P2_WD_fmtv_usarmy | ERA 0 | 
+m1078a1p2_b | rhsusf_M1078A1P2_B_WD_fmtv_usarmy | ERA 0 | 
+m1078a1p2_b_cp | rhsusf_M1078A1P2_B_WD_CP_fmtv_usarmy | ERA 0 | 
+m1078a1p2_b_m2 | rhsusf_M1078A1P2_B_M2_WD_fmtv_usarmy | ERA 0 | hide_ogpknet,hide_ogpkbust
+m1078a1r_sov_m2 | rhsusf_M1078A1R_SOV_M2_D_fmtv_socom | ERA 0 | 
+m1083a1p2 | rhsusf_M1083A1P2_WD_fmtv_usarmy | ERA 0 | 
+m1083a1p2_b | rhsusf_M1083A1P2_B_WD_fmtv_usarmy | ERA 0 | 
+m1083a1p2_b_m2 | rhsusf_M1083A1P2_B_M2_WD_fmtv_usarmy | ERA 0 | hide_ogpknet,hide_ogpkbust
+m1084a1p2 | rhsusf_M1084A1P2_WD_fmtv_usarmy | ERA 0 | 
+m1084a1p2_b | rhsusf_M1084A1P2_B_WD_fmtv_usarmy | ERA 0 | 
+m1084a1p2_b_m2 | rhsusf_M1084A1P2_B_M2_WD_fmtv_usarmy | ERA 0 | hide_ogpknet,hide_ogpkbust
+m1084a1r_sov_m2 | rhsusf_M1084A1R_SOV_M2_D_fmtv_socom | ERA 0 | 
+m1085a1p2_b_mash | rhsusf_M1085A1P2_B_WD_Medical_fmtv_usarmy | ERA 0 | 
+m113a3_m2 | rhsusf_m113_usarmy | ERA 0 | Hide_Turret_Armor_Front,Hide_Turret_Armor_Side,Hide_side_skirt,Hide_rubber_ski,Hide_rear_straps
+m113a3_m2_90s | M113A3 (M2/Early) | ERA 0 | Hide_side_skirt,Hide_rubber_ski,Hide_rear_straps
+m113a3_m240 | rhsusf_m113_usarmy_M240 | ERA 0 | Hide_side_skirt,Hide_rubber_ski,Hide_rear_straps
+m113a3_medical | rhsusf_m113_usarmy_medical | ERA 0 | Hide_side_skirt,Hide_rubber_ski,Hide_rear_straps
+m113a3_mk19 | rhsusf_m113_usarmy_MK19 | ERA 0 | Hide_side_skirt,Hide_rubber_ski,Hide_rear_straps
+m113a3_mk19_90s | M113A3 (Mk19/Early) | ERA 0 | Hide_side_skirt,Hide_rubber_ski,Hide_rear_straps
+m113a3_supply | rhsusf_m113_usarmy_supply | ERA 0 | Hide_side_skirt,Hide_rubber_ski,Hide_rear_straps
+m113a3_unarmed | rhsusf_m113_usarmy_unarmed | ERA 0 | Hide_side_skirt,Hide_rubber_ski,Hide_rear_straps
+m119 | RHS_M119_D | ERA 0 | 
+m1220 | rhsusf_M1220_usarmy_d | ERA 0 | DUKE_Hide
+m1220_m153_m2 | rhsusf_M1220_M153_M2_usarmy_d | ERA 0 | DUKE_Hide
+m1220_m153_mk19 | rhsusf_M1220_M153_MK19_usarmy_wd | ERA 0 | DUKE_Hide
+m1220_m2 | rhsusf_M1220_M2_usarmy_d | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust
+m1220_mk19 | rhsusf_M1220_MK19_usarmy_wd | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust
+m1230_m2 | rhsusf_M1230_M2_usarmy_d | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust,LWPK_hide
+m1230_mk19 | rhsusf_M1230_MK19_usarmy_wd | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust,LWPK_hide
+m1230a1 | rhsusf_M1230a1_usarmy_d | ERA 0 | DUKE_Hide
+m1232_d | rhsusf_M1232_usarmy_d | ERA 0 | DUKE_Hide
+m1232_m2 | rhsusf_M1232_M2_usarmy_d | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust
+m1237_m2 | rhsusf_M1237_M2_usarmy_d | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust
+m1238a1 | rhsusf_M1238A1_socom_d | ERA 0 | DUKE_Hide,hide_towbar
+m1238a1_m2 | rhsusf_M1238A1_M2_socom_d | ERA 0 | DUKE_Hide,hide_towbar
+m1238a1_mk19 | rhsusf_M1238A1_Mk19_socom_d | ERA 0 | DUKE_Hide,hide_towbar
+m1239 | rhsusf_M1239_socom_d | ERA 0 | DUKE_Hide
+m1239_m2 | rhsusf_M1239_M2_socom_d | ERA 0 | DUKE_Hide
+m1239_m2_deploy | rhsusf_M1239_M2_Deploy_socom_d | ERA 0 | DUKE_Hide
+m1239_mk19 | rhsusf_M1239_MK19_socom_d | ERA 0 | DUKE_Hide
+m1239_mk19_deploy | rhsusf_M1239_MK19_Deploy_socom_d | ERA 0 | DUKE_Hide
+m1240a1 | rhsusf_m1240a1_usarmy_d | ERA 0 | DUKE_Hide
+m1240a1_m2 | rhsusf_m1240a1_m2_usarmy_d | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust
+m1240a1_m2_uik | rhsusf_m1240a1_m2_uik_usarmy_d | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust,hide_qnet,hide_qnetwindow,hide_towBar
+m1240a1_m240 | rhsusf_m1240a1_m240_usarmy_d | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust
+m1240a1_m240_uik | rhsusf_m1240a1_m240_uik_usarmy_d | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust,hide_qnet,hide_qnetwindow,hide_towBar
+m1240a1_m2crows | rhsusf_m1240a1_m2crows_usarmy_d | ERA 0 | DUKE_Hide,hide_towBar,hide_qnet,hide_qnetwindow
+m1240a1_mk19 | rhsusf_m1240a1_mk19_usarmy_d | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust
+m1240a1_mk19_uik | rhsusf_m1240a1_mk19_uik_usarmy_d | ERA 0 | DUKE_Hide,hide_ogpknet,hide_ogpkbust,hide_qnet,hide_qnetwindow,hide_towBar
+m1240a1_mk19crows | rhsusf_m1240a1_mk19crows_usarmy_d | ERA 0 | DUKE_Hide,hide_towBar,hide_qnet,hide_qnetwindow
+m1245_m2crows | rhsusf_m1245_m2crows_socom_d | ERA 0 | DUKE_Hide,hide_boomerang
+m1245_mk19crows | rhsusf_m1245_mk19crows_socom_d | ERA 0 | DUKE_Hide,hide_boomerang
+m142 | M142 HIMARS | ERA 0 | 
+m1a1aim | rhsusf_m1a1aimwd_usarmy | ERA 0 | 
+m1a1aim_tuski | rhsusf_m1a1aim_tuski_wd | ERA 34 | 
+m1a1fep | rhsusf_m1a1fep_d | ERA 0 | DUKE_Hide
+m1a1hc | rhsusf_m1a1hc_wd | ERA 0 | 
+m1a2v1 | rhsusf_m1a2sep1d_usarmy | ERA 0 | 
+m1a2v1_tuski | rhsusf_m1a2sep1tuskid_usarmy | ERA 34 | 
+m1a2v2 | rhsusf_m1a2sep2d_usarmy | ERA 0 | DUKE_Hide
+m2_mg | M2HB (M3 AA) | ERA 0 | 
+m2_mg2 | M2HB (M3) | ERA 0 | 
+m2a2 | M2A2ODS | ERA 0 | 
+m2a2_era | M2A2ODS (BUSK I) | ERA 45 | 
+m2a3 | M2A3 | ERA 0 | 
+m2a3_era | M2A3 (BUSK I) | ERA 45 | DUKE_Hide
+m977a4_wd | rhsusf_M977A4_usarmy_wd | ERA 0 | 
+melb.p3d | OH-6M | ERA 0 | 
+metis.p3d | rhssaf_army_metis_9k115 | ERA 0 | 
+mi_171 | RHS_Mi8AMTSh_vvs | ERA 0 | HIDE_front_armor
+mi_8amt | rhsgref_cdf_reg_Mi8amt | ERA 0 | 
+mi_8mt | RHS_Mi8mt_vvs | ERA 0 | 
+mi_8mtv_3 | RHS_Mi8MTV3_vvs | ERA 0 | HIDE_front_armor
+mi_8t | rhssaf_airforce_ht40 | ERA 0 | antennas_switch,hide_antennas,hide_antenna_aft
+mi24_p | Mi-24P | ERA 0 | 
+mi24_v | Mi-24V | ERA 0 | 
+mi24_vt | RHS_Mi24Vt_vvs | ERA 0 | 
+mig29s.p3d | rhsgref_cdf_mig29s | ERA 0 | 
+mig29sm.p3d | L-18 (101/CAP) | ERA 0 | 
+mk19_stat | Mk19 (M3) | ERA 0 | 
+mkvsoc.p3d | Mk.V SOC | ERA 0 | 
+pchela1t.p3d | Pchela-1T | ERA 0 | 
+podnos_2b14_82mm | rhsgref_nat_2b14 | ERA 0 | 
+rhs_2s1 | rhsgref_cdf_2s1 | ERA 0 | hide_shields_hull,hide_shields_turret,hide_backframe
+rhs_2s3 | rhs_2s3_tv | ERA 0 | 
+rhs_bmd_4.p3d | rhs_bmd4_vdv | ERA 0 | 
+rhs_bmd1.p3d | rhs_bmd1 | ERA 0 | wood_1_unhide,wood_2_unhide,antena2_hide
+rhs_bmd1p.p3d | rhs_bmd1p | ERA 0 | wood_1_unhide,wood_2_unhide,antena2_hide
+rhs_bmd1pk.p3d | rhs_bmd1pk | ERA 0 | wood_1_unhide,wood_2_unhide
+rhs_bmd1rock.p3d | rhs_bmd1r | ERA 0 | wood_1_unhide,wood_2_unhide,antena2_hide
+rhs_bmd2.p3d | rhs_bmd2 | ERA 0 | wood_1_unhide,wood_2_unhide,antena2_hide
+rhs_bmd2m.p3d | rhs_bmd2m | ERA 0 | wood_1_unhide,wood_2_unhide,antena2_hide
+rhs_btr60.p3d | rhs_btr60_vmf | ERA 0 | 
+rhs_btr70.p3d | rhs_btr70_vmf | ERA 0 | 
+rhs_btr80.p3d | rhsgref_cdf_btr80 | ERA 0 | 
+rhs_canoe.p3d | Poseidon II | ERA 0 | 
+rhs_gaz66_ammo.p3d | rhs_gaz66_ammo_vmf | ERA 0 | 
+rhs_gaz66_ap2.p3d | rhs_gaz66_ap2_vmf | ERA 0 | 
+rhs_gaz66_r142.p3d | rhs_gaz66_r142_vmf | ERA 0 | 
+rhs_gaz66_repair.p3d | rhs_gaz66_repair_vmf | ERA 0 | 
+rhs_gaz66_zu23.p3d | rhs_gaz66_zu23_vmf | ERA 0 | 
+rhs_gaz66.p3d | rhs_gaz66_vmf | ERA 0 | 
+rhs_kamaz5350 | KamAZ-5350 | ERA 0 | 
+rhs_kraz255b1 | KrAZ-255B1 (Flatbed) | ERA 0 | 
+rhs_l159.p3d | rhs_l159_CDF | ERA 0 | 
+rhs_l39.p3d | rhs_l39_cdf | ERA 0 | 
+rhs_mi28 | rhs_mi28n_vvs | ERA 0 | 
+rhs_mortar_m252.p3d | rhsgref_cdf_reg_M252 | ERA 0 | 
+rhs_mrzr4 | MRZR 4 | ERA 0 | cage_fold
+rhs_nsv_tripod | NSV (6T7) | ERA 0 | 
+rhs_p37_turret.p3d | rhs_p37_turret_vpvo | ERA 0 | 
+rhs_prv13_turret.p3d | rhs_prv13_turret_vpvo | ERA 0 | 
+rhs_pts | rhs_pts_vmf | ERA 0 | 
+rhs_sprut | rhs_sprut_vdv | ERA 0 | 
+rhs_t14 | T-14 | ERA 37 | Hide_Skirts,Hide_Turret_Armor,Hide_Slat
+rhs_t15 | T-15 | ERA 37 | Hide_Skirts,Hide_Turret_Armor,Hide_Slat
+rhs_t72b_a | rhs_t72ba_tv | ERA 0 | hide_com_shield,hide_sideskirts
+rhs_t72b_b | rhs_t72bb_tv | ERA 37 | hide_com_shield,hide_sideskirts
+rhs_t72b_c | rhs_t72bc_tv | ERA 32 | hide_com_shield,hide_sideskirts
+rhs_t72b_d | rhs_t72bd_tv | ERA 32 | hide_sideskirts
+rhs_t72b_e | rhs_t72be_tv | ERA 60 | hide_sideskirts,hide_hull_slats
+rhs_t80u.p3d | rhsgref_cdf_t80u_tv | ERA 35 | 
+rhs_t80uk.p3d | T-80UK | ERA 36 | 
+rhs_t90 | rhs_t90_tv | ERA 32 | hide_sideskirts
+rhs_t90a | rhs_t90a_tv | ERA 32 | hide_sideskirts
+rhs_t90am | rhs_t90am_tv | ERA 62 | hide_sideskirts,hide_hull_slats,hide_log
+rhs_t90sa_a | rhs_t90saa_tv | ERA 32 | hide_sideskirts
+rhs_t90sa_b | rhs_t90sab_tv | ERA 50 | hide_sideskirts,hide_hull_slats,hide_log
+rhs_t90sm | rhs_t90sm_tv | ERA 62 | hide_sideskirts,hide_hull_slats,hide_log
+rhs_tigr | rhs_tigr_vdv | ERA 0 | 
+rhs_tigr_sts | rhs_tigr_sts_vdv | ERA 0 | 
+rhs_tigrm | rhs_tigr_m_vdv | ERA 0 | 
+rhs_tu95ms | RHS_TU95MS_vvs_old | ERA 0 | 
+rhs_zil131 | ZiL-131 | ERA 0 | 
+rhs_zsu | rhsgref_cdf_zsu234 | ERA 0 | 
+rhs_zu23 | ZU-23-2 | ERA 0 | 
+rhssaf_m1151_pkm_saf | rhssaf_m1151_olive_pkm | ERA 0 | dwf_kit_Hide,snorkel_lower,Antennas_Hide
+rhsusf_ch53_e.p3d | CH-53E | ERA 0 | 
+rhsusf_f22 | F-22A | ERA 0 | 
+rhsusf_m1025 | M1025A1 (Unarmed) | ERA 0 | hide_snorkel,hide_Antenna
+rhsusf_m1025_m2 | M1025A1 (M2) | ERA 0 | hide_snorkel,hide_Antenna
+rhsusf_m1025_mk19 | M1025A1 (Mk19) | ERA 0 | hide_snorkel,hide_Antenna
+rhsusf_m109a6 | rhsusf_m109_usarmy | ERA 0 | 
+rhsusf_m1126_m2.p3d | M1126 (M2) | ERA 0 | Hide_Antenna_1,Hide_Antenna_2,Hide_Antenna_3,Hide_DEK,Hide_DUKE,Hide_GPS,Hide_PioKit,Hide_StgBar,Hide_Towbar
+rhsusf_m1126_mk19 | M1126 (Mk19) | ERA 0 | Hide_Antenna_1,Hide_Antenna_2,Hide_Antenna_3,Hide_DEK,Hide_DUKE,Hide_GPS,Hide_PioKit,Hide_StgBar,Hide_Towbar
+rhsusf_m1127_m2.p3d | M1127 (M2/LRAS3) | ERA 0 | Hide_Antenna_1,Hide_Antenna_2,Hide_Antenna_3,Hide_DEK,Hide_GPS,Hide_PioKit,Hide_StgBar,Hide_Towbar
+rhsusf_m1132_m2.p3d | M1132 (SMP/M2) | ERA 0 | Hide_Antenna_1,Hide_Antenna_2,Hide_Antenna_3,Hide_DEK,Hide_DUKE,Hide_GPS,Hide_PioKit,Hide_StgBar,Hide_Towbar
+rhsusf_m1134.p3d | M1134 | ERA 0 | Hide_Antenna_1,Hide_Antenna_2,Hide_Antenna_3,Hide_DEK,Hide_GPS,Hide_PioKit,Hide_StgBar,Hide_Towbar
+rhsusf_m1151 | rhssaf_m1151_olive | ERA 0 | DUKE_Hide,dwf_kit_Hide,snorkel_lower,Antennas_Hide
+rhsusf_m1151_m2_lras3_v1 | rhsusf_m1151_m2_lras3_v1_usarmy_d | ERA 0 | dwf_kit_Hide,snorkel_lower,Antennas_Hide
+rhsusf_m1151_m2_v1 | rhsusf_m1151_m2_v1_usarmy_d | ERA 0 | dwf_kit_Hide,snorkel_lower,Antennas_Hide
+rhsusf_m1151_m2_v2 | rhsusf_m1151_m2_v2_usarmy_d | ERA 0 | dwf_kit_Hide,snorkel_lower,Antennas_Hide,hide_ogpknet,hide_ogpkbust
+rhsusf_m1151_m2_v3 | rhsusf_m1151_m2_v3_usmc_d | ERA 0 | Antennas_Hide
+rhsusf_m1151_m240_v1 | rhsusf_m1151_m240_v1_usarmy_d | ERA 0 | dwf_kit_Hide,snorkel_lower,Antennas_Hide
+rhsusf_m1151_m240_v2 | rhsusf_m1151_m240_v2_usarmy_d | ERA 0 | dwf_kit_Hide,snorkel_lower,Antennas_Hide,hide_ogpknet,hide_ogpkbust
+rhsusf_m1151_m240_v3 | rhsusf_m1151_m240_v3_usmc_d | ERA 0 | Antennas_Hide
+rhsusf_m1151_m2crows | rhsusf_m1151_m2crows_usarmy_d | ERA 0 | DUKE_Hide,dwf_kit_Hide,snorkel_lower,Antennas_Hide
+rhsusf_m1151_mk19_v1 | rhsusf_m1151_mk19_v1_usarmy_d | ERA 0 | dwf_kit_Hide,snorkel_lower,Antennas_Hide
+rhsusf_m1151_mk19_v2 | rhsusf_m1151_mk19_v2_usarmy_d | ERA 0 | dwf_kit_Hide,snorkel_lower,Antennas_Hide,hide_ogpknet,hide_ogpkbust
+rhsusf_m1151_mk19_v3 | rhsusf_m1151_mk19_v3_usmc_d | ERA 0 | Antennas_Hide
+rhsusf_m1151_mk19crows | rhsusf_m1151_mk19crows_usarmy_d | ERA 0 | DUKE_Hide,dwf_kit_Hide,snorkel_lower,Antennas_Hide
+rhsusf_m1152 | rhssaf_m1152_olive | ERA 0 | dwf_kit_Hide,snorkel_lower,Antennas_Hide
+rhsusf_m1152_sicps | rhsusf_m1152_sicps_usarmy_d | ERA 0 | dwf_kit_Hide,snorkel_lower,Antennas_Hide
+rhsusf_m1165_asv_m240 | rhsusf_m1165_asv_m240_usaf_d | ERA 0 | dwf_kit_Hide,snorkel_lower,Antennas_Hide,hide_ogpknet,hide_ogpkbust
+rhsusf_m1165a1_gmv_m134d_m240 | rhsusf_m1165a1_gmv_m134d_m240_socom_d | ERA 0 | Antennas_Hide,sagr_hide
+rhsusf_m1165a1_gmv_m2_m240 | rhsusf_m1165a1_gmv_m2_m240_socom_d | ERA 0 | Antennas_Hide,sagr_hide
+rhsusf_m1165a1_gmv_mk19_m240 | rhsusf_m1165a1_gmv_mk19_m240_socom_d | ERA 0 | Antennas_Hide,sagr_hide
+rhsusf_m998_2dr | M1097A2 (2D/Open) | ERA 0 | hide_snorkel,hide_Antenna
+rhsusf_m998_4dr | M998A1 (4D/Open) | ERA 0 | hide_snorkel,hide_Antenna
+spg9.p3d | rhsgref_cdf_SPG9 | ERA 0 | 
+ss21veh.p3d | rhs_9k79 | ERA 0 | 
+su25 | rhsgref_cdf_su25 | ERA 0 | 
+super_tucano.p3d | A-29 Super Tucano | ERA 0 | 
+superhind.p3d | rhsgref_mi24g_CAS | ERA 0 | 
+t50 | RHS_T50_vvs_generic | ERA 0 | antenna_hide
+t80b1.p3d | rhs_t80b | ERA 0 | sideskirt_unhide,fbskirt_unhide,ftskirt_unhide,log_unhide,snorkel_unhide
+t80bv.p3d | rhsgref_cdf_t80bv_tv | ERA 28 | sideskirt_unhide,fbskirt_unhide,ftskirt_unhide,log_unhide,snorkel_unhide
+tow_static | RHS_TOW_TriPod_D | ERA 0 | 
+uaz_ags.p3d | UAZ-3151 (AGS-30) | ERA 0 | 
+uaz_mg.p3d | UAZ-3151 (DShKM) | ERA 0 | 
+uaz_open.p3d | rhsgref_cdf_reg_uaz_open | ERA 0 | 
+uaz_spg9.p3d | UAZ-3151 (SPG-9) | ERA 0 | 
+uaz.p3d | rhsgref_cdf_reg_uaz | ERA 0 | 
+uh1h.p3d | UH-1H | ERA 0 | 
+uh1y.p3d | UH-1Y (MG) | ERA 0 | 
+uh60m_esss.p3d | UH-60M (Unarmed) | ERA 0 | 
+uh60m_mev.p3d | UH-60M MEV (ESSS) | ERA 0 | 
+uh60m.p3d | UH-60M | ERA 0 | 
+ural_open.p3d | rhsgref_nat_ural_open | ERA 0 | 
+ural_open2.p3d | RHS_Ural_Open_MSV_01 | ERA 0 | 
+ural_refuel.p3d | RHS_Ural_Fuel_MSV_01 | ERA 0 | 
+ural_repair.p3d | RHS_Ural_Repair_MSV_01 | ERA 0 | 
+ural_zu23.p3d | rhsgref_cdf_ural_Zu23 | ERA 0 | 
+ural.p3d | rhsgref_cdf_ural | ERA 0 | 

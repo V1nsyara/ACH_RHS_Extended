@@ -1,0 +1,11 @@
+{
+ "proc": "#(argb,8,8,3)color(0.956863,0.992157,1,0.01,ca)",
+ "rhsusf_m1126_parts_co": "rhsusf\\addons\\rhsusf_stryker\\data\\rhsusf_m1126_parts_co.paa",
+ "rhsusf_m1126_hull_co": "rhsusf\\addons\\rhsusf_stryker\\data\\rhsusf_m1126_hull_co.paa",
+ "crows_co": "rhsusf\\addons\\rhsusf_caiman\\data\\crows_co.paa",
+ "commkit_co": "rhsusf\\addons\\rhsusf_commskit\\data\\commkit_co.paa",
+ "stryker_interior1_co": "rhsusf\\addons\\rhsusf_stryker\\data\\a2data\\stryker_interior1_co.paa",
+ "stryker_interior2_co": "rhsusf\\addons\\rhsusf_stryker\\data\\a2data\\stryker_interior2_co.paa",
+ "picturemap_ca": "a3\\map_altis\\data\\picturemap_ca.paa",
+ "rhsusf_bft_screen_co": "rhsusf\\addons\\rhsusf_stryker\\data\\rhsusf_bft_screen_co.paa"
+}

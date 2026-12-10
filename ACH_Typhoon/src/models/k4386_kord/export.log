@@ -1,0 +1,25 @@
+T:\Arma3\141\Для ACH Uniforms\ACH_Typhoon\src\blender\kord_export.py:63: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
+T:\Arma3\141\Для ACH Uniforms\ACH_Typhoon\src\blender\kord_export.py:185: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('ach_typhoon_kord'); m.use_nodes = True
+T:\Arma3\141\Для ACH Uniforms\ACH_Typhoon\src\blender\kord_export.py:188: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  g = bpy.data.materials.new('kord_glass'); g.use_nodes = True
+Warning: No mesh data to join
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: File exported successfully
+EXPORT OK {'0': (3908, 3888), '2': (1608, 1408), '3': (802, 641), '4': (690, 549)} colors {'green': [[0.15421536564826965, 0.15841802954673767, 0.12848393619060516], [0.14779755473136902, 0.15141203999519348, 0.12035378813743591]], 'green_dirt': [[0.15457366406917572, 0.15575550496578217, 0.1257929652929306], [0.13961926102638245, 0.14077770709991455, 0.1107039749622345]], 'tan': [[0.31725671887397766, 0.27392908930778503, 0.22211089730262756], [0.3059435784816742, 0.2627527713775635, 0.21145519614219666]], 'tan_dirt': [[0.3098984956741333, 0.2667660117149353, 0.21624566614627838], [0.28160360455513, 0.2423029989004135, 0.1927797645330429]]}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+Writing to T:/Arma3/141/Для ACH Uniforms/ACH_Typhoon/src/models/k4386_kord/turret\obj\kord.obj
+OBJ export of 'kord.obj' took 6.03 ms
+
+Blender quit

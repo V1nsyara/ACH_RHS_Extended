@@ -1,0 +1,493 @@
+{
+ "closed": {
+  "bodies": 155,
+  "triangles": 15270,
+  "open": []
+ },
+ "hull": [],
+ "rule": {
+  "otocvez": {
+   "y_min": 2.161,
+   "part": "lock_post",
+   "elev": -8
+  },
+  "ad_barrels": {
+   "y_min": 2.207,
+   "part": "muzzle_0",
+   "elev": -8
+  },
+  "ad_link": {
+   "y_min": 2.304,
+   "part": "sight_r",
+   "elev": -8
+  },
+  "otochlaven": {
+   "y_min": 2.206,
+   "part": "hy_pod",
+   "elev": 65
+  },
+  "radius_max": 1.769
+ },
+ "inside_hull": {
+  "floor_g": {
+   "through_m": 0.084,
+   "az": 25,
+   "at": [
+    0.896,
+    0.922,
+    -0.671
+   ],
+   "elev": -8
+  },
+  "lip_g": {
+   "through_m": 0.084,
+   "az": 25,
+   "at": [
+    0.896,
+    0.944,
+    -0.671
+   ],
+   "elev": -8
+  },
+  "strut_g_0": {
+   "through_m": 0.068,
+   "az": 325,
+   "at": [
+    0.88,
+    0.942,
+    -0.633
+   ],
+   "elev": -8
+  },
+  "strut_g_1": {
+   "through_m": 0.074,
+   "az": 25,
+   "at": [
+    0.886,
+    0.942,
+    -0.672
+   ],
+   "elev": -8
+  },
+  "seat_g": {
+   "through_m": 0.018,
+   "az": 320,
+   "at": [
+    0.83,
+    1.122,
+    -0.572
+   ],
+   "elev": -8
+  },
+  "floor_c": {
+   "through_m": 0.084,
+   "az": 185,
+   "at": [
+    0.896,
+    0.922,
+    -0.674
+   ],
+   "elev": -8
+  },
+  "lip_c": {
+   "through_m": 0.084,
+   "az": 185,
+   "at": [
+    0.896,
+    0.944,
+    -0.674
+   ],
+   "elev": -8
+  },
+  "strut_c_0": {
+   "through_m": 0.067,
+   "az": 200,
+   "at": [
+    0.879,
+    0.942,
+    -0.673
+   ],
+   "elev": -8
+  },
+  "strut_c_1": {
+   "through_m": 0.07,
+   "az": 140,
+   "at": [
+    0.882,
+    0.942,
+    -0.645
+   ],
+   "elev": -8
+  },
+  "seat_c": {
+   "through_m": 0.053,
+   "az": 190,
+   "at": [
+    0.865,
+    1.122,
+    -0.574
+   ],
+   "elev": -8
+  },
+  "panel_c": {
+   "through_m": 0.014,
+   "az": 145,
+   "at": [
+    0.978,
+    1.88,
+    -0.745
+   ],
+   "elev": -8
+  }
+ },
+ "inside_hull_rib_trimmed": {
+  "panel_c": {
+   "through_m": 0.014,
+   "az": 145,
+   "at": [
+    0.978,
+    1.88,
+    -0.745
+   ],
+   "elev": -8
+  }
+ },
+ "self": [],
+ "hatch": [],
+ "gaps": {
+  "lid_gunner_to_st_pod": 0.052,
+  "lid_gunner_to_hy_pod": 0.05
+ },
+ "crew": [
+  {
+   "pose": "aim",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "sight_r",
+   "verts_inside": 1,
+   "depth_m": 0.012,
+   "cut_tris": 66,
+   "elev": "65"
+  },
+  {
+   "pose": "aim",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "sight_r",
+   "verts_inside": 1,
+   "depth_m": 0.012,
+   "cut_tris": 66,
+   "elev": "65"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "hy_pod",
+   "verts_inside": 1,
+   "depth_m": 0.002,
+   "cut_tris": 10,
+   "elev": "-8"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "lid_gunner",
+   "verts_inside": 4,
+   "depth_m": 0.009,
+   "cut_tris": 66,
+   "elev": "0"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "lid_gunner",
+   "verts_inside": 4,
+   "depth_m": 0.009,
+   "cut_tris": 66,
+   "elev": "0"
+  },
+  {
+   "pose": "aim",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "st_pod",
+   "verts_inside": 2,
+   "depth_m": 0.004,
+   "cut_tris": 12,
+   "elev": "-8..15"
+  },
+  {
+   "pose": "idle",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "coaming_right",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 6,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "lid_commander",
+   "verts_inside": 19,
+   "depth_m": 0.013,
+   "cut_tris": 61,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "coaming_right",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 6,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "lid_commander",
+   "verts_inside": 19,
+   "depth_m": 0.013,
+   "cut_tris": 61,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "coaming_left",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 6,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "lid_gunner",
+   "verts_inside": 4,
+   "depth_m": 0.01,
+   "cut_tris": 56,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "ring",
+   "verts_inside": 3,
+   "depth_m": 0.017,
+   "cut_tris": 38,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "coaming_left",
+   "verts_inside": 0,
+   "depth_m": 0.0,
+   "cut_tris": 6,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "lid_gunner",
+   "verts_inside": 4,
+   "depth_m": 0.01,
+   "cut_tris": 56,
+   "elev": "0"
+  },
+  {
+   "pose": "idle",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "ring",
+   "verts_inside": 3,
+   "depth_m": 0.017,
+   "cut_tris": 38,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "handle_c_0",
+   "verts_inside": 3,
+   "depth_m": 0.01,
+   "cut_tris": 40,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "handle_c_1",
+   "verts_inside": 3,
+   "depth_m": 0.011,
+   "cut_tris": 75,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "hydra",
+   "part": "seat_c",
+   "verts_inside": 4,
+   "depth_m": 0.013,
+   "cut_tris": 43,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "handle_c_0",
+   "verts_inside": 3,
+   "depth_m": 0.01,
+   "cut_tris": 40,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "handle_c_1",
+   "verts_inside": 3,
+   "depth_m": 0.011,
+   "cut_tris": 75,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "commander",
+   "variant": "stinger",
+   "part": "seat_c",
+   "verts_inside": 4,
+   "depth_m": 0.013,
+   "cut_tris": 43,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "handle_g_0",
+   "verts_inside": 3,
+   "depth_m": 0.01,
+   "cut_tris": 40,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "handle_g_1",
+   "verts_inside": 3,
+   "depth_m": 0.011,
+   "cut_tris": 75,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "hydra",
+   "part": "seat_g",
+   "verts_inside": 4,
+   "depth_m": 0.016,
+   "cut_tris": 35,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "handle_g_0",
+   "verts_inside": 3,
+   "depth_m": 0.01,
+   "cut_tris": 40,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "handle_g_1",
+   "verts_inside": 3,
+   "depth_m": 0.011,
+   "cut_tris": 75,
+   "elev": "0"
+  },
+  {
+   "pose": "in",
+   "role": "gunner",
+   "variant": "stinger",
+   "part": "seat_g",
+   "verts_inside": 4,
+   "depth_m": 0.016,
+   "cut_tris": 35,
+   "elev": "0"
+  }
+ ],
+ "head_top": {
+  "in|gunner": 2.02,
+  "in|commander": 2.02,
+  "idle|gunner": 3.235,
+  "idle|commander": 3.235,
+  "aim|gunner": 3.312,
+  "aim|commander": 3.312
+ },
+ "crew_walls": {
+  "in|gunner": {
+   "as_is": {
+    "through_m": 0.059,
+    "az": 0,
+    "at": [
+     0.871,
+     0.958,
+     -0.673
+    ]
+   },
+   "rib_trimmed": {
+    "through_m": 0.015,
+    "az": 320,
+    "at": [
+     0.827,
+     1.301,
+     -0.512
+    ]
+   }
+  },
+  "in|commander": {
+   "as_is": {
+    "through_m": 0.024,
+    "az": 180,
+    "at": [
+     0.836,
+     1.239,
+     -0.521
+    ]
+   },
+   "rib_trimmed": {
+    "through_m": 0.002,
+    "az": 175,
+    "at": [
+     0.814,
+     1.289,
+     -0.519
+    ]
+   }
+  }
+ }
+}

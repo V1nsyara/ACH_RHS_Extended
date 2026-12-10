@@ -1,0 +1,1088 @@
+{
+ "prefab": "Assets/Resources_moved/ModelPrefabs/US/US_stryker_mgs.prefab",
+ "nodes": [
+  {
+   "path": "US_stryker_mgs",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/SRAT",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/SRAT/001_skinned_SRAT",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/SRAT/001_skinned_SRAT",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/SRAT_Trophy",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/SRAT_Trophy/002_skinned_SRAT_Trophy",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/SRAT_Trophy/002_skinned_SRAT_Trophy",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/BaseArmor",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/BaseArmor/003_skinned_BaseArmor",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/BaseArmor/003_skinned_BaseArmor",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/000_skinned_Chassis",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/000_skinned_Chassis",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/Chassis/lod_1x1x1",
+   "active": true,
+   "pos": [
+    -0.0,
+    1.44,
+    -0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    7.12851
+   ],
+   "up": [
+    -0.0,
+    2.59462,
+    0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/body",
+   "active": true,
+   "pos": [
+    0.0,
+    1.2174,
+    0.38116
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/body/exhaust",
+   "active": true,
+   "pos": [
+    -1.2727,
+    2.1234,
+    1.35916
+   ],
+   "forward": [
+    -0.70711,
+    -0.70711,
+    -0.0
+   ],
+   "up": [
+    -0.70711,
+    0.70711,
+    0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/body/VFXPoint_OnSmokeAbility",
+   "active": true,
+   "pos": [
+    0.0,
+    4.76,
+    8.06
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/body/death",
+   "active": true,
+   "pos": [
+    -0.23,
+    -0.0,
+    -0.09034
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/body/dust_point_right",
+   "active": true,
+   "pos": [
+    -1.23,
+    -0.02,
+    -0.23
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/body/dust_point_left",
+   "active": true,
+   "pos": [
+    1.23,
+    -0.02,
+    -0.23
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/body/Lantenna",
+   "active": true,
+   "pos": [
+    1.01639,
+    3.57516,
+    -3.39538
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/body/Lspecial",
+   "active": true,
+   "pos": [
+    1.57464,
+    2.20908,
+    1.62733
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/body/Rantenna",
+   "active": true,
+   "pos": [
+    -1.02037,
+    3.57516,
+    -3.39538
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/body/Rspecial",
+   "active": true,
+   "pos": [
+    -1.57464,
+    2.20908,
+    1.62733
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/L001",
+   "active": true,
+   "pos": [
+    0.92737,
+    0.58506,
+    1.93929
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/L001/LR001",
+   "active": true,
+   "pos": [
+    1.31529,
+    0.58271,
+    1.95016
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/L002",
+   "active": true,
+   "pos": [
+    0.92737,
+    0.58506,
+    0.70966
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/L002/LR002",
+   "active": true,
+   "pos": [
+    1.31529,
+    0.58271,
+    0.72111
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/L003",
+   "active": true,
+   "pos": [
+    0.92737,
+    0.58506,
+    -0.68617
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/L003/LR003",
+   "active": true,
+   "pos": [
+    1.31529,
+    0.58271,
+    -0.68544
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/L004",
+   "active": true,
+   "pos": [
+    0.92737,
+    0.58506,
+    -1.90043
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/L004/LR004",
+   "active": true,
+   "pos": [
+    1.31529,
+    0.58271,
+    -1.89913
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/R001",
+   "active": true,
+   "pos": [
+    -0.89478,
+    0.58506,
+    1.93929
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/R001/RR001",
+   "active": true,
+   "pos": [
+    -1.32796,
+    0.58271,
+    1.95016
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/R002",
+   "active": true,
+   "pos": [
+    -0.89478,
+    0.58506,
+    0.70966
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/R002/RR002",
+   "active": true,
+   "pos": [
+    -1.32796,
+    0.58271,
+    0.72111
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/R003",
+   "active": true,
+   "pos": [
+    -0.8821,
+    0.58506,
+    -0.68617
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/R003/RR003",
+   "active": true,
+   "pos": [
+    -1.31529,
+    0.58271,
+    -0.68544
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/R004",
+   "active": true,
+   "pos": [
+    -0.8821,
+    0.58506,
+    -1.90043
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "US_stryker_mgs/root/R004/RR004",
+   "active": true,
+   "pos": [
+    -1.31529,
+    0.58271,
+    -1.89913
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "node": "US_stryker_mgs/Chassis",
+   "mesh": "Chassis",
+   "active": true,
+   "verts": 32461,
+   "tris": 25690,
+   "bones": [
+    "L001",
+    "L002",
+    "L003",
+    "L004",
+    "LR001",
+    "LR002",
+    "LR003",
+    "LR004",
+    "Lantenna",
+    "R001",
+    "R002",
+    "R003",
+    "R004",
+    "RR001",
+    "RR002",
+    "RR003",
+    "RR004",
+    "Rantenna",
+    "body"
+   ],
+   "min": [
+    -1.427,
+    0.007,
+    -3.525
+   ],
+   "max": [
+    1.414,
+    3.575,
+    3.555
+   ]
+  },
+  {
+   "node": "US_stryker_mgs/Chassis/SRAT",
+   "mesh": "Armor",
+   "active": false,
+   "verts": 10866,
+   "tris": 7758,
+   "bones": [
+    "body"
+   ],
+   "min": [
+    -1.718,
+    0.441,
+    -3.723
+   ],
+   "max": [
+    1.7,
+    2.366,
+    3.629
+   ]
+  },
+  {
+   "node": "US_stryker_mgs/Chassis/SRAT/001_skinned_SRAT",
+   "mesh": "02_Armor",
+   "active": false,
+   "verts": 4523,
+   "tris": 3103,
+   "bones": [
+    "body"
+   ],
+   "min": [
+    -1.718,
+    0.441,
+    -3.723
+   ],
+   "max": [
+    1.7,
+    2.364,
+    3.629
+   ]
+  },
+  {
+   "node": "US_stryker_mgs/Chassis/SRAT/001_skinned_SRAT",
+   "mesh": "03_Armor",
+   "active": false,
+   "verts": 1181,
+   "tris": 776,
+   "bones": [
+    "body"
+   ],
+   "min": [
+    -1.718,
+    0.985,
+    -3.14
+   ],
+   "max": [
+    1.7,
+    2.358,
+    3.625
+   ]
+  },
+  {
+   "node": "US_stryker_mgs/Chassis/SRAT_Trophy",
+   "mesh": "Armor_Trophy",
+   "active": false,
+   "verts": 12048,
+   "tris": 8636,
+   "bones": [
+    "Lspecial",
+    "Rspecial",
+    "body"
+   ],
+   "min": [
+    -1.889,
+    0.441,
+    -3.723
+   ],
+   "max": [
+    1.889,
+    2.528,
+    3.629
+   ]
+  },
+  {
+   "node": "US_stryker_mgs/Chassis/SRAT_Trophy/002_skinned_SRAT_Trophy",
+   "mesh": "02_Armor_Trophy",
+   "active": false,
+   "verts": 5013,
+   "tris": 3455,
+   "bones": [
+    "Lspecial",
+    "Rspecial",
+    "body"
+   ],
+   "min": [
+    -1.889,
+    0.441,
+    -3.72
+   ],
+   "max": [
+    1.889,
+    2.523,
+    3.629
+   ]
+  },
+  {
+   "node": "US_stryker_mgs/Chassis/SRAT_Trophy/002_skinned_SRAT_Trophy",
+   "mesh": "03_Armor_Trophy",
+   "active": false,
+   "verts": 1242,
+   "tris": 864,
+   "bones": [
+    "body"
+   ],
+   "min": [
+    -1.843,
+    0.985,
+    -3.14
+   ],
+   "max": [
+    1.889,
+    2.523,
+    3.625
+   ]
+  },
+  {
+   "node": "US_stryker_mgs/Chassis/BaseArmor",
+   "mesh": "BaseArmor",
+   "active": true,
+   "verts": 8039,
+   "tris": 7622,
+   "bones": [
+    "body"
+   ],
+   "min": [
+    -1.717,
+    0.869,
+    -3.062
+   ],
+   "max": [
+    1.508,
+    2.147,
+    3.578
+   ]
+  },
+  {
+   "node": "US_stryker_mgs/Chassis/BaseArmor/003_skinned_BaseArmor",
+   "mesh": "02_BaseArmor",
+   "active": true,
+   "verts": 3387,
+   "tris": 3048,
+   "bones": [
+    "body"
+   ],
+   "min": [
+    -1.717,
+    0.876,
+    -3.062
+   ],
+   "max": [
+    1.508,
+    2.147,
+    3.503
+   ]
+  },
+  {
+   "node": "US_stryker_mgs/Chassis/BaseArmor/003_skinned_BaseArmor",
+   "mesh": "03_BaseArmor",
+   "active": true,
+   "verts": 855,
+   "tris": 762,
+   "bones": [
+    "body"
+   ],
+   "min": [
+    -1.712,
+    1.223,
+    -3.045
+   ],
+   "max": [
+    1.508,
+    2.09,
+    3.448
+   ]
+  },
+  {
+   "node": "US_stryker_mgs/Chassis/000_skinned_Chassis",
+   "mesh": "02_Chassis",
+   "active": true,
+   "verts": 12483,
+   "tris": 10277,
+   "bones": [
+    "L001",
+    "L002",
+    "L003",
+    "L004",
+    "LR001",
+    "LR002",
+    "LR003",
+    "LR004",
+    "Lantenna",
+    "R001",
+    "R002",
+    "R003",
+    "R004",
+    "RR001",
+    "RR002",
+    "RR003",
+    "RR004",
+    "Rantenna",
+    "body"
+   ],
+   "min": [
+    -1.42,
+    0.007,
+    -3.522
+   ],
+   "max": [
+    1.407,
+    3.575,
+    3.555
+   ]
+  },
+  {
+   "node": "US_stryker_mgs/Chassis/000_skinned_Chassis",
+   "mesh": "03_Chassis",
+   "active": true,
+   "verts": 3461,
+   "tris": 2570,
+   "bones": [
+    "L001",
+    "L002",
+    "L003",
+    "L004",
+    "LR001",
+    "LR002",
+    "LR003",
+    "LR004",
+    "R001",
+    "R002",
+    "R003",
+    "R004",
+    "RR001",
+    "RR002",
+    "RR003",
+    "RR004",
+    "body"
+   ],
+   "min": [
+    -1.42,
+    0.041,
+    -4.575
+   ],
+   "max": [
+    1.406,
+    3.185,
+    3.548
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "node": "US_stryker_mgs/Chassis/lod_1x1x1",
+   "skipped": "external"
+  }
+ ]
+}

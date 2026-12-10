@@ -1,0 +1,617 @@
+{
+ "prefab": "Assets/Resources_moved/ModelPrefabs/RU/Turrets/RU_SprutSD/RU_SPRUT_SDM.prefab",
+ "nodes": [
+  {
+   "path": "RU_SPRUT_SDM",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/Armored",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/Armored_L",
+   "active": false,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/BaseArmor",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/BaseArmor_L",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/fire_y",
+   "active": true,
+   "pos": [
+    -0.569,
+    2.34,
+    -1.35893
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/death",
+   "active": true,
+   "pos": [
+    -0.0,
+    -0.02,
+    -0.08
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.8099,
+    -0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0",
+   "active": true,
+   "pos": [
+    0.0,
+    1.73023,
+    0.16519
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/shell_case_spawn",
+   "active": true,
+   "pos": [
+    -0.019,
+    2.07322,
+    -1.39581
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/VFX_Potint_TurretFly",
+   "active": true,
+   "pos": [
+    0.01,
+    1.83223,
+    0.12419
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/antennaSDM",
+   "active": true,
+   "pos": [
+    0.95619,
+    4.19271,
+    -0.93712
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/eject",
+   "active": true,
+   "pos": [
+    -0.18524,
+    1.99304,
+    -1.41624
+   ],
+   "forward": [
+    0.00016,
+    -0.19115,
+    0.98156
+   ],
+   "up": [
+    -0.00013,
+    0.98156,
+    0.19115
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/ScopeSDM",
+   "active": true,
+   "pos": [
+    -0.96408,
+    2.62188,
+    -1.39063
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/turret_0_0",
+   "active": true,
+   "pos": [
+    0.40222,
+    2.61626,
+    -1.34865
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/turret_0_0/weapon_0",
+   "active": true,
+   "pos": [
+    0.31367,
+    2.97269,
+    -1.47146
+   ],
+   "forward": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/turret_0_0/weapon_0/shell_spawn_0",
+   "active": true,
+   "pos": [
+    0.40337,
+    3.00999,
+    -0.79226
+   ],
+   "forward": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/weapon_0_1",
+   "active": true,
+   "pos": [
+    -0.0,
+    2.03864,
+    1.25403
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/weapon_0_1/shell_spawn_1_0",
+   "active": true,
+   "pos": [
+    -0.3506,
+    2.03244,
+    1.41703
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/weapon_0_1/shell_spawn_0_0",
+   "active": true,
+   "pos": [
+    -0.011,
+    2.03365,
+    6.42203
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/weapon_0_1/fire_z",
+   "active": true,
+   "pos": [
+    -0.001,
+    2.01365,
+    6.41803
+   ],
+   "forward": [
+    -0.0,
+    -1e-05,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    1e-05
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/root/body/turret_0/weapon_0_1/recoil_0_0",
+   "active": true,
+   "pos": [
+    -0.0,
+    2.0227,
+    2.81581
+   ],
+   "forward": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/Turret_SDM",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  },
+  {
+   "path": "RU_SPRUT_SDM/Turret_SDM_L",
+   "active": true,
+   "pos": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    -0.0
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "node": "RU_SPRUT_SDM/Armored",
+   "mesh": "ArmoredSDM",
+   "active": false,
+   "verts": 3232,
+   "tris": 1880,
+   "bones": [
+    "turret_0"
+   ],
+   "min": [
+    -1.501,
+    1.804,
+    -1.193
+   ],
+   "max": [
+    1.501,
+    2.519,
+    1.44
+   ]
+  },
+  {
+   "node": "RU_SPRUT_SDM/Armored_L",
+   "mesh": "ArmoredSDM-POLY_REDUCED",
+   "active": false,
+   "verts": 1212,
+   "tris": 752,
+   "bones": [
+    "turret_0"
+   ],
+   "min": [
+    -1.501,
+    1.802,
+    -1.193
+   ],
+   "max": [
+    1.501,
+    2.514,
+    1.44
+   ]
+  },
+  {
+   "node": "RU_SPRUT_SDM/BaseArmor",
+   "mesh": "BaseArmor",
+   "active": true,
+   "verts": 140,
+   "tris": 192,
+   "bones": [
+    "turret_0"
+   ],
+   "min": [
+    -1.352,
+    1.952,
+    -0.927
+   ],
+   "max": [
+    1.352,
+    2.013,
+    -0.45
+   ]
+  },
+  {
+   "node": "RU_SPRUT_SDM/BaseArmor_L",
+   "mesh": "BaseArmor-POLY_REDUCED",
+   "active": true,
+   "verts": 69,
+   "tris": 76,
+   "bones": [
+    "turret_0"
+   ],
+   "min": [
+    -1.349,
+    1.95,
+    -0.926
+   ],
+   "max": [
+    1.349,
+    2.015,
+    -0.451
+   ]
+  },
+  {
+   "node": "RU_SPRUT_SDM/Turret_SDM",
+   "mesh": "Turret_SDM",
+   "active": true,
+   "verts": 11862,
+   "tris": 10091,
+   "bones": [
+    "ScopeSDM",
+    "antennaSDM",
+    "eject",
+    "recoil_0_0",
+    "turret_0",
+    "turret_0_0",
+    "weapon_0",
+    "weapon_0_1"
+   ],
+   "min": [
+    -1.341,
+    1.73,
+    -1.879
+   ],
+   "max": [
+    1.341,
+    4.194,
+    6.423
+   ]
+  },
+  {
+   "node": "RU_SPRUT_SDM/Turret_SDM_L",
+   "mesh": "Turret_SDM-POLY_REDUCED",
+   "active": true,
+   "verts": 5121,
+   "tris": 4036,
+   "bones": [
+    "ScopeSDM",
+    "antennaSDM",
+    "eject",
+    "recoil_0_0",
+    "turret_0",
+    "turret_0_0",
+    "weapon_0",
+    "weapon_0_1"
+   ],
+   "min": [
+    -1.341,
+    1.73,
+    -1.846
+   ],
+   "max": [
+    1.341,
+    4.04,
+    6.423
+   ]
+  }
+ ],
+ "skipped": []
+}

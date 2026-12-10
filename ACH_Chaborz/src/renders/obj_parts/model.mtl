@@ -1,0 +1,11 @@
+newmtl dshkm_co
+Kd 0.45 0.45 0.43
+map_Kd renders/tex_rhs/dshkm_co.png
+
+newmtl tripod_dshk_co
+Kd 0.45 0.45 0.43
+map_Kd renders/tex_rhs/tripod_dshk_co.png
+
+newmtl pecheneg_co
+Kd 0.45 0.45 0.43
+map_Kd renders/tex_rhs/pecheneg_co.png

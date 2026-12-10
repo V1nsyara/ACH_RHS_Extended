@@ -1,0 +1,385 @@
+{
+ "coords": "замеры: X влево, Y вверх от земли, Z вперёд, метры; MLOD = (x, y, -z). yaw — курс лица от носа, влево положительный. Прокси и позы на круге — в походном положении (ствол назад, mainTurret 180°); в модели круг в покое развёрнут (src/tools/turret_home.js)",
+ "proxy_triangle": "прокси экипажа: короткий катет вдоль направления «+Z прокси» (у прокси без поворота — MLOD +Z, лицом вперёд); поворот прокси на yaw — вокруг вертикали",
+ "roles": {
+  "driver": {
+   "source": "RHS без изменений",
+   "proxy": [
+    0.438,
+    1.041,
+    1.741
+   ],
+   "yaw": 0,
+   "bone": "",
+   "actions": {
+    "in": "RHS_Stryker_M1126_Driver_in",
+    "out": "RHS_Stryker_M1126_Driver_out"
+   }
+  },
+  "gunner": {
+   "proxy": [
+    -0.64,
+    1.38,
+    -1.99
+   ],
+   "proxy_mlod": [
+    -0.64,
+    1.38,
+    1.99
+   ],
+   "yaw": 90,
+   "bone": "otocvez",
+   "config": {
+    "turret": "MainTurret (миномёт)",
+    "gunnerAction": "ACH_Stryker_M1129_Gunner_Out",
+    "gunnerInAction": "ACH_Stryker_M1129_Gunner_In",
+    "isPersonTurret": 0,
+    "gunnerLeftLegAnimName": "otocvez",
+    "gunnerRightLegAnimName": "otocvez",
+    "note": "башня наводчика: ровно одно орудие (ACE), elevationMode=3"
+   },
+   "states": [
+    {
+     "state": "ACH_Stryker_M1129_Gunner",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Gunner.rtm",
+     "kind": "live",
+     "dead": "ACH_Stryker_M1129_Gunner_Dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Gunner_In",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Gunner_In.rtm",
+     "kind": "live",
+     "dead": "ACH_Stryker_M1129_Gunner_In_Dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Gunner_Dead",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Gunner_Dead.rtm",
+     "kind": "dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Gunner_In_Dead",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Gunner_In_Dead.rtm",
+     "kind": "dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Gunner_TurnOut",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Gunner_TurnOut.rtm",
+     "kind": "transition",
+     "from": "ACH_Stryker_M1129_Gunner_In",
+     "to": "ACH_Stryker_M1129_Gunner",
+     "frames": 21,
+     "dead": "ACH_Stryker_M1129_Gunner_Dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Gunner_TurnIn",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Gunner_TurnIn.rtm",
+     "kind": "transition",
+     "from": "ACH_Stryker_M1129_Gunner",
+     "to": "ACH_Stryker_M1129_Gunner_In",
+     "frames": 21,
+     "dead": "ACH_Stryker_M1129_Gunner_In_Dead"
+    }
+   ],
+   "poses": {
+    "out": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Gunner.rtm"
+    },
+    "out_kia": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Gunner_Dead.rtm"
+    },
+    "in": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Gunner_In.rtm"
+    },
+    "in_kia": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Gunner_In_Dead.rtm"
+    }
+   }
+  },
+  "loader": {
+   "proxy": [
+    0.42,
+    2.103,
+    -2
+   ],
+   "proxy_mlod": [
+    0.42,
+    2.103,
+    2
+   ],
+   "yaw": -90,
+   "bone": "otocvez",
+   "config": {
+    "turret": "CargoTurret на кости круга",
+    "gunnerAction": "ACH_Stryker_M1129_Loader_Out",
+    "gunnerInAction": "ACH_Stryker_M1129_Loader_In",
+    "isPersonTurret": 0,
+    "gunnerLeftLegAnimName": "otocvez",
+    "gunnerRightLegAnimName": "otocvez",
+    "note": "личного оружия нет (2026-12-05): при isPersonTurret=1 движок сразу ставил ванильный полуприсед vehicle_turnout_2"
+   },
+   "states": [
+    {
+     "state": "ACH_Stryker_M1129_Loader",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Loader.rtm",
+     "kind": "live",
+     "dead": "ACH_Stryker_M1129_Loader_Dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Loader_In",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Loader_In.rtm",
+     "kind": "live",
+     "dead": "ACH_Stryker_M1129_Loader_In_Dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Loader_Dead",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Loader_Dead.rtm",
+     "kind": "dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Loader_In_Dead",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Loader_In_Dead.rtm",
+     "kind": "dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Loader_TurnOut",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Loader_TurnOut.rtm",
+     "kind": "transition",
+     "from": "ACH_Stryker_M1129_Loader_In",
+     "to": "ACH_Stryker_M1129_Loader",
+     "frames": 21,
+     "dead": "ACH_Stryker_M1129_Loader_Dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Loader_TurnIn",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Loader_TurnIn.rtm",
+     "kind": "transition",
+     "from": "ACH_Stryker_M1129_Loader",
+     "to": "ACH_Stryker_M1129_Loader_In",
+     "frames": 21,
+     "dead": "ACH_Stryker_M1129_Loader_In_Dead"
+    }
+   ],
+   "poses": {
+    "out": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Loader.rtm"
+    },
+    "out_kia": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Loader_Dead.rtm"
+    },
+    "in": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Loader_In.rtm"
+    },
+    "in_kia": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Loader_In_Dead.rtm"
+    }
+   }
+  },
+  "commander": {
+   "proxy": [
+    -0.47,
+    2.16,
+    -0.63
+   ],
+   "proxy_mlod": [
+    -0.47,
+    2.16,
+    0.63
+   ],
+   "yaw": 0,
+   "bone": "mg_turret",
+   "config": {
+    "turret": "турель M240B",
+    "gunnerAction": "ACH_Stryker_M1129_Cmdr_Out",
+    "gunnerInAction": "ACH_Stryker_M1129_Cmdr_In",
+    "isPersonTurret": 0,
+    "inGunnerMayFire": 0,
+    "gunnerLeftLegAnimName": "mg_turret",
+    "gunnerRightLegAnimName": "mg_turret",
+    "gunnerLeftHandAnimName": "mg_gun",
+    "gunnerRightHandAnimName": "mg_gun",
+    "note": "кисти ведутся IK за mg_gun при возвышении"
+   },
+   "states": [
+    {
+     "state": "ACH_Stryker_M1129_Cmdr",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cmdr.rtm",
+     "kind": "live",
+     "dead": "ACH_Stryker_M1129_Cmdr_Dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Cmdr_In",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cmdr_In.rtm",
+     "kind": "live",
+     "dead": "ACH_Stryker_M1129_Cmdr_In_Dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Cmdr_Dead",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cmdr_Dead.rtm",
+     "kind": "dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Cmdr_In_Dead",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cmdr_In_Dead.rtm",
+     "kind": "dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Cmdr_TurnOut",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cmdr_TurnOut.rtm",
+     "kind": "transition",
+     "from": "ACH_Stryker_M1129_Cmdr_In",
+     "to": "ACH_Stryker_M1129_Cmdr",
+     "frames": 21,
+     "dead": "ACH_Stryker_M1129_Cmdr_Dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Cmdr_TurnIn",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cmdr_TurnIn.rtm",
+     "kind": "transition",
+     "from": "ACH_Stryker_M1129_Cmdr",
+     "to": "ACH_Stryker_M1129_Cmdr_In",
+     "frames": 21,
+     "dead": "ACH_Stryker_M1129_Cmdr_In_Dead"
+    }
+   ],
+   "poses": {
+    "out": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cmdr.rtm"
+    },
+    "out_kia": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cmdr_Dead.rtm"
+    },
+    "in": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cmdr_In.rtm"
+    },
+    "in_kia": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cmdr_In_Dead.rtm"
+    }
+   }
+  },
+  "cargo5": {
+   "proxy": [
+    0.6,
+    1.921,
+    -0.631
+   ],
+   "proxy_mlod": [
+    0.6,
+    1.921,
+    0.631
+   ],
+   "yaw": -90,
+   "bone": "",
+   "rhs_proxy": "cargo01.001 (без изменений)",
+   "hatch": "Hatch_Front",
+   "in_shift_z": 0.19,
+   "config": {
+    "turret": "CargoTurret_01 (как RHS «Troop Commander»)",
+    "gunnerInAction": "ACH_Stryker_M1129_Cargo5_In",
+    "gunnerAction": "RHS_Stryker_M1126_TC_out",
+    "isPersonTurret": 2
+   },
+   "states": [
+    {
+     "state": "ACH_Stryker_M1129_Cargo5_In",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cargo5_In.rtm",
+     "kind": "live",
+     "dead": "ACH_Stryker_M1129_Cargo5_In_Dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Cargo5_In_Dead",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cargo5_In_Dead.rtm",
+     "kind": "dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Cargo5_TurnOut",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cargo5_TurnOut.rtm",
+     "kind": "transition",
+     "from": "ACH_Stryker_M1129_Cargo5_In",
+     "to": "vehicle_turnout_2_Idle",
+     "frames": 21,
+     "dead": "ACH_Stryker_M1129_Cargo5_In_Dead"
+    },
+    {
+     "state": "ACH_Stryker_M1129_Cargo5_TurnIn",
+     "file": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cargo5_TurnIn.rtm",
+     "kind": "transition",
+     "from": "vehicle_turnout_2_Idle",
+     "to": "ACH_Stryker_M1129_Cargo5_In",
+     "frames": 21,
+     "dead": "ACH_Stryker_M1129_Cargo5_In_Dead"
+    }
+   ],
+   "poses": {
+    "in": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cargo5_In.rtm"
+    },
+    "in_kia": {
+     "rtm": "ACH_Stryker\\anim\\ACH_Stryker_M1129_Cargo5_In_Dead.rtm"
+    }
+   }
+  }
+ },
+ "cfgmoves": {
+  "решение": "свои состояния в CfgMovesMaleSdr >> States одним фиксированным блоком; первым — неиспользуемое ACH_Stryker_M1129_Anchor (схема ACH_Chaborz)",
+  "states_order": [
+   "ACH_Stryker_M1129_Anchor",
+   "ACH_Stryker_M1129_Gunner",
+   "ACH_Stryker_M1129_Gunner_In",
+   "ACH_Stryker_M1129_Gunner_Dead",
+   "ACH_Stryker_M1129_Gunner_In_Dead",
+   "ACH_Stryker_M1129_Gunner_TurnOut",
+   "ACH_Stryker_M1129_Gunner_TurnIn",
+   "ACH_Stryker_M1129_Loader",
+   "ACH_Stryker_M1129_Loader_In",
+   "ACH_Stryker_M1129_Loader_Dead",
+   "ACH_Stryker_M1129_Loader_In_Dead",
+   "ACH_Stryker_M1129_Loader_TurnOut",
+   "ACH_Stryker_M1129_Loader_TurnIn",
+   "ACH_Stryker_M1129_Cmdr",
+   "ACH_Stryker_M1129_Cmdr_In",
+   "ACH_Stryker_M1129_Cmdr_Dead",
+   "ACH_Stryker_M1129_Cmdr_In_Dead",
+   "ACH_Stryker_M1129_Cmdr_TurnOut",
+   "ACH_Stryker_M1129_Cmdr_TurnIn",
+   "ACH_Stryker_M1129_Cargo5_In",
+   "ACH_Stryker_M1129_Cargo5_In_Dead",
+   "ACH_Stryker_M1129_Cargo5_TurnOut",
+   "ACH_Stryker_M1129_Cargo5_TurnIn"
+  ],
+  "ManActions": {
+   "ACH_Stryker_M1129_Gunner": "ACH_Stryker_M1129_Gunner",
+   "ACH_Stryker_M1129_Gunner_In": "ACH_Stryker_M1129_Gunner_In",
+   "ACH_Stryker_M1129_Gunner_Out": "ACH_Stryker_M1129_Gunner_TurnOut",
+   "ACH_Stryker_M1129_Loader": "ACH_Stryker_M1129_Loader",
+   "ACH_Stryker_M1129_Loader_In": "ACH_Stryker_M1129_Loader_In",
+   "ACH_Stryker_M1129_Loader_Out": "ACH_Stryker_M1129_Loader_TurnOut",
+   "ACH_Stryker_M1129_Cmdr": "ACH_Stryker_M1129_Cmdr",
+   "ACH_Stryker_M1129_Cmdr_In": "ACH_Stryker_M1129_Cmdr_In",
+   "ACH_Stryker_M1129_Cmdr_Out": "ACH_Stryker_M1129_Cmdr_TurnOut",
+   "ACH_Stryker_M1129_Cargo5_In": "ACH_Stryker_M1129_Cargo5_In"
+  },
+  "Actions": {
+   "ACH_Stryker_M1129_{Gunner,Loader,Cmdr}_In_actions: CargoActions": "действия сидячих поз: ACH_Stryker_M1129_<роль>_Out -> ACH_Stryker_M1129_<роль>_TurnOut",
+   "ACH_Stryker_M1129_{Gunner,Loader,Cmdr}_actions: CargoActions": "действия своих поз «снаружи»: ACH_Stryker_M1129_<роль>_In -> ACH_Stryker_M1129_<роль>_TurnIn",
+   "ACH_Stryker_M1129_Cargo5_In_actions: CargoActions": {
+    "RHS_Stryker_M1126_TC_out": "ACH_Stryker_M1129_Cargo5_TurnOut"
+   },
+   "FFV_BaseActions": {
+    "ACH_Stryker_M1129_Cargo5_In": "ACH_Stryker_M1129_Cargo5_TurnIn"
+   }
+  },
+  "сделано_на_этапе_7": "config.cpp и functions/fn_watch.sqf: gunnerAction — действие ..._Out (идёт через переход ..._TurnOut), позы по створкам, возврат и запор круга, M240B в 0° при командире внутри",
+  "проверить_в_игре": [
+   "getIn-действия и позы по умолчанию (створки открыты — стоя)",
+   "запрет огня и возврат круга назад при закрытых створках (позы In верны только в исходном положении круга)",
+   "кронштейн M240B в курсе 0° при командире внутри",
+   "состояния чужих модов после добавления своих (RHS в люках, ACH_Typhoon, ACH_Chaborz, ACH_Stryker)"
+  ]
+ },
+ "ограничения_для_этапа_7": [
+  "Позы In наводчика и заряжающего верны только при круге в исходном положении (ствол назад): при закрытых створках башню вернуть и запереть",
+  "Створки закрывать после того, как расчёт сел: стоящего заряжающего створки задевают при раскрытии 0…63°",
+  "M240B влево ограничить +63°, пока пятый номер высунут (принято на этапе 6 по настоящему месту его прокси: стоящий задет с +66°; в изготовке голова с +60°, предплечье с +48°); при закрытом его люке остаётся +90°",
+  "Командир внутри — кронштейн M240B в курсе 0°"
+ ]
+}

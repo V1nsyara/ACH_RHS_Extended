@@ -1,0 +1,7963 @@
+{
+ "size": 4096,
+ "class": {
+  "mortar_base|pedestal": "paint",
+  "mortar_base|race_ring": "paint",
+  "mortar_base|pedestal_flange": "paint",
+  "mortar_base|bolt_flange_00": "paint",
+  "mortar_base|bolt_washer_flange_00": "paint",
+  "mortar_base|bolt_flange_01": "paint",
+  "mortar_base|bolt_washer_flange_01": "paint",
+  "mortar_base|bolt_flange_02": "paint",
+  "mortar_base|bolt_washer_flange_02": "paint",
+  "mortar_base|bolt_flange_03": "paint",
+  "mortar_base|bolt_washer_flange_03": "paint",
+  "mortar_base|bolt_flange_04": "paint",
+  "mortar_base|bolt_washer_flange_04": "paint",
+  "mortar_base|bolt_flange_05": "paint",
+  "mortar_base|bolt_washer_flange_05": "paint",
+  "mortar_base|bolt_flange_06": "paint",
+  "mortar_base|bolt_washer_flange_06": "paint",
+  "mortar_base|bolt_flange_07": "paint",
+  "mortar_base|bolt_washer_flange_07": "paint",
+  "mortar_base|bolt_flange_08": "paint",
+  "mortar_base|bolt_washer_flange_08": "paint",
+  "mortar_base|bolt_flange_09": "paint",
+  "mortar_base|bolt_washer_flange_09": "paint",
+  "mortar_base|bolt_flange_10": "paint",
+  "mortar_base|bolt_washer_flange_10": "paint",
+  "mortar_base|bolt_flange_11": "paint",
+  "mortar_base|bolt_washer_flange_11": "paint",
+  "mortar_base|bolt_flange_12": "paint",
+  "mortar_base|bolt_washer_flange_12": "paint",
+  "mortar_base|bolt_flange_13": "paint",
+  "mortar_base|bolt_washer_flange_13": "paint",
+  "mortar_base|bolt_flange_14": "paint",
+  "mortar_base|bolt_washer_flange_14": "paint",
+  "mortar_base|bolt_flange_15": "paint",
+  "mortar_base|bolt_washer_flange_15": "paint",
+  "mortar_base|bolt_flange_16": "paint",
+  "mortar_base|bolt_washer_flange_16": "paint",
+  "mortar_base|bolt_flange_17": "paint",
+  "mortar_base|bolt_washer_flange_17": "paint",
+  "mortar_base|bolt_flange_18": "paint",
+  "mortar_base|bolt_washer_flange_18": "paint",
+  "mortar_base|bolt_flange_19": "paint",
+  "mortar_base|bolt_washer_flange_19": "paint",
+  "mortar_base|bolt_race_00": "paint",
+  "mortar_base|bolt_race_01": "paint",
+  "mortar_base|bolt_race_02": "paint",
+  "mortar_base|bolt_race_03": "paint",
+  "mortar_base|bolt_race_04": "paint",
+  "mortar_base|bolt_race_05": "paint",
+  "mortar_base|bolt_race_06": "paint",
+  "mortar_base|bolt_race_07": "paint",
+  "mortar_base|bolt_race_08": "paint",
+  "mortar_base|bolt_race_09": "paint",
+  "mortar_base|bolt_race_10": "paint",
+  "mortar_base|bolt_race_11": "paint",
+  "mortar_base|bolt_race_12": "paint",
+  "mortar_base|bolt_race_13": "paint",
+  "mortar_base|bolt_race_14": "paint",
+  "mortar_base|bolt_race_15": "paint",
+  "mortar_base|bolt_race_16": "paint",
+  "mortar_base|bolt_race_17": "paint",
+  "mortar_base|bolt_race_18": "paint",
+  "mortar_base|bolt_race_19": "paint",
+  "mortar_base|bolt_race_20": "paint",
+  "mortar_base|bolt_race_21": "paint",
+  "mortar_base|bolt_race_22": "paint",
+  "mortar_base|bolt_race_23": "paint",
+  "mortar_base|bolt_race_24": "paint",
+  "mortar_base|bolt_race_25": "paint",
+  "mortar_base|bolt_race_26": "paint",
+  "mortar_base|bolt_race_27": "paint",
+  "otocvez|disc": "paint",
+  "otocvez|disc_hub": "paint",
+  "otocvez|cheek_l": "paint",
+  "otocvez|cheek_r": "paint",
+  "otocvez|trunnion_l": "paint",
+  "otocvez|trunnion_r": "paint",
+  "otocvez|cheek_tie_front": "paint",
+  "otocvez|cheek_tie_rear": "paint",
+  "otocvez|strut_axle": "paint",
+  "otocvez|strut_ear-8": "paint",
+  "otocvez|strut_ear+3": "paint",
+  "otocvez|gear_arm": "paint",
+  "otocvez|gear_box": "paint",
+  "otocvez|wheel_top_shaft": "paint",
+  "otocvez|wheel_top": "paint",
+  "otocvez|wheel_top_spoke_bar0": "paint",
+  "otocvez|wheel_top_spoke_bar1": "paint",
+  "otocvez|wheel_top_hub": "paint",
+  "otocvez|wheel_side_shaft": "paint",
+  "otocvez|wheel_side": "paint",
+  "otocvez|wheel_side_spoke_bar0": "paint",
+  "otocvez|wheel_side_spoke_bar1": "paint",
+  "otocvez|wheel_side_hub": "paint",
+  "otocvez|step_deck": "paint",
+  "otocvez|step_box": "paint",
+  "otocvez|step_post205": "paint",
+  "otocvez|step_post229": "paint",
+  "otocvez|step_post_in": "paint",
+  "otocvez|step_tail": "paint",
+  "otocvez|step_tail_arm": "paint",
+  "otocvez|canister": "paint",
+  "otocvez|canister_cap": "black",
+  "otocvez|bolt_disc_00": "paint",
+  "otocvez|bolt_disc_13": "paint",
+  "otocvez|bolt_disc_14": "paint",
+  "otocvez|bolt_disc_15": "paint",
+  "otocvez|bolt_disc_16": "paint",
+  "otocvez|bolt_disc_17": "paint",
+  "otocvez|bolt_disc_18": "paint",
+  "otocvez|bolt_disc_19": "paint",
+  "otocvez|bolt_disc_20": "paint",
+  "otocvez|bolt_disc_21": "paint",
+  "otocvez|bolt_disc_22": "paint",
+  "otocvez|bolt_disc_23": "paint",
+  "otocvez|bolt_disc_24": "paint",
+  "otocvez|bolt_disc_25": "paint",
+  "otocvez|bolt_disc_26": "paint",
+  "otocvez|bolt_disc_27": "paint",
+  "otocvez|bolt_disc_28": "paint",
+  "otocvez|bolt_disc_29": "paint",
+  "otocvez|bolt_disc_30": "paint",
+  "otocvez|bolt_disc_31": "paint",
+  "otocvez|bolt_disc_32": "paint",
+  "otocvez|bolt_disc_33": "paint",
+  "otocvez|bolt_disc_inner_05": "paint",
+  "otocvez|bolt_disc_inner_07": "paint",
+  "otocvez|bolt_disc_inner_08": "paint",
+  "otocvez|bolt_disc_inner_09": "paint",
+  "otocvez|bolt_disc_inner_10": "paint",
+  "otocvez|bolt_disc_inner_11": "paint",
+  "otocvez|bolt_disc_inner_12": "paint",
+  "otocvez|bolt_hub_00": "paint",
+  "otocvez|bolt_hub_01": "paint",
+  "otocvez|bolt_hub_02": "paint",
+  "otocvez|bolt_hub_03": "paint",
+  "otocvez|bolt_hub_04": "paint",
+  "otocvez|bolt_hub_05": "paint",
+  "otocvez|bolt_cheek_l0": "paint",
+  "otocvez|bolt_cheek_l1": "paint",
+  "otocvez|bolt_cheek_l2": "paint",
+  "otocvez|bolt_cheek_l3": "paint",
+  "otocvez|bolt_cheek_l4": "paint",
+  "otocvez|bolt_cheek_l5": "paint",
+  "otocvez|bolt_cheek_l6": "paint",
+  "otocvez|bolt_cheek_l7": "paint",
+  "otocvez|bolt_cheek_l8": "paint",
+  "otocvez|cheek_foot_l": "paint",
+  "otocvez|bolt_cheek_r0": "paint",
+  "otocvez|bolt_cheek_r1": "paint",
+  "otocvez|bolt_cheek_r2": "paint",
+  "otocvez|bolt_cheek_r3": "paint",
+  "otocvez|bolt_cheek_r4": "paint",
+  "otocvez|bolt_cheek_r5": "paint",
+  "otocvez|bolt_cheek_r6": "paint",
+  "otocvez|bolt_cheek_r7": "paint",
+  "otocvez|bolt_cheek_r8": "paint",
+  "otocvez|cheek_foot_r": "paint",
+  "otocvez|bolt_trun_l_00": "paint",
+  "otocvez|bolt_trun_l_01": "paint",
+  "otocvez|bolt_trun_l_02": "paint",
+  "otocvez|bolt_trun_l_03": "paint",
+  "otocvez|bolt_trun_l_04": "paint",
+  "otocvez|bolt_trun_l_05": "paint",
+  "otocvez|bolt_trun_r_00": "paint",
+  "otocvez|bolt_trun_r_01": "paint",
+  "otocvez|bolt_trun_r_02": "paint",
+  "otocvez|bolt_trun_r_03": "paint",
+  "otocvez|bolt_trun_r_04": "paint",
+  "otocvez|bolt_trun_r_05": "paint",
+  "otocvez|trun_nut_l": "paint",
+  "otocvez|trun_pin_l": "paint",
+  "otocvez|bolt_tie_front0": "paint",
+  "otocvez|bolt_washer_tie_front0": "paint",
+  "otocvez|bolt_tie_front_b0": "paint",
+  "otocvez|bolt_washer_tie_front_b0": "paint",
+  "otocvez|bolt_tie_rear0": "paint",
+  "otocvez|bolt_tie_front1": "paint",
+  "otocvez|bolt_washer_tie_front1": "paint",
+  "otocvez|bolt_tie_front_b1": "paint",
+  "otocvez|bolt_washer_tie_front_b1": "paint",
+  "otocvez|bolt_tie_rear1": "paint",
+  "otocvez|axle_nut0": "paint",
+  "otocvez|axle_nut1": "paint",
+  "otocvez|gear_cover": "paint",
+  "otocvez|bolt_gear_cover0": "paint",
+  "otocvez|bolt_gear_cover1": "paint",
+  "otocvez|bolt_gear_cover2": "paint",
+  "otocvez|bolt_gear_cover3": "paint",
+  "otocvez|gear_boss": "paint",
+  "otocvez|gear_neck": "paint",
+  "otocvez|gear_bearing": "paint",
+  "otocvez|gear_shaft_front": "steel",
+  "otocvez|gear_lock_bar_0": "paint",
+  "otocvez|gear_lock_ball": "black",
+  "otocvez|bolt_gear_arm0": "paint",
+  "otocvez|bolt_gear_arm1": "paint",
+  "otocvez|bolt_gear_arm2": "paint",
+  "otocvez|gear_arm_rib": "paint",
+  "otocvez|wheel_top_nut": "paint",
+  "otocvez|wheel_top_knob_pin": "steel",
+  "otocvez|wheel_top_knob_grip": "black",
+  "otocvez|wheel_side_boss": "paint",
+  "otocvez|wheel_side_nut": "paint",
+  "otocvez|wheel_side_knob_pin": "steel",
+  "otocvez|wheel_side_knob_grip": "black",
+  "otocvez|bolt_deck0": "paint",
+  "otocvez|bolt_deck1": "paint",
+  "otocvez|bolt_deck2": "paint",
+  "otocvez|bolt_deck3": "paint",
+  "otocvez|bolt_deck4": "paint",
+  "otocvez|bolt_deck5": "paint",
+  "otocvez|deck_tread_bar0": "tread",
+  "otocvez|deck_tread_bar1": "tread",
+  "otocvez|deck_tread_bar2": "tread",
+  "otocvez|deck_tread_bar3": "tread",
+  "otocvez|deck_tread_bar4": "tread",
+  "otocvez|deck_tread_bar5": "tread",
+  "otocvez|deck_tread_bar6": "tread",
+  "otocvez|bolt_stepbox_00": "paint",
+  "otocvez|bolt_stepbox_01": "paint",
+  "otocvez|bolt_stepbox_10": "paint",
+  "otocvez|bolt_stepbox_11": "paint",
+  "otocvez|stepbox_lid": "paint",
+  "otocvez|bolt_stepbox_lid0": "paint",
+  "otocvez|bolt_stepbox_lid1": "paint",
+  "otocvez|bolt_stepbox_lid2": "paint",
+  "otocvez|bolt_stepbox_lid3": "paint",
+  "otocvez|stepbox_handle_0": "paint",
+  "otocvez|stepbox_handle_1": "paint",
+  "otocvez|stepbox_handle_2": "paint",
+  "otocvez|canister_strap": "paint",
+  "otocvez|canister_latch": "paint",
+  "otocvez|canister_handle_0": "paint",
+  "otocvez|canister_handle_1": "paint",
+  "otocvez|canister_handle_2": "paint",
+  "otochlaven|breech": "gun",
+  "otochlaven|breech_plate": "gun",
+  "otochlaven|breech_top": "gun",
+  "otochlaven|breech_cheek_rear": "gun",
+  "otochlaven|breech_cheek_front": "gun",
+  "otochlaven|breech_box": "gun",
+  "otochlaven|cradle_block": "paint",
+  "otochlaven|cradle_sleeve": "paint",
+  "otochlaven|buffer_cross": "paint",
+  "otochlaven|buffer_cap0": "paint",
+  "otochlaven|buffer_ear0": "paint",
+  "otochlaven|buffer_cap1": "paint",
+  "otochlaven|buffer_ear1": "paint",
+  "otochlaven|recoil_cyl0": "paint",
+  "otochlaven|recoil_rod_tube0": "steel",
+  "otochlaven|recoil_cyl1": "paint",
+  "otochlaven|recoil_rod_tube1": "steel",
+  "otochlaven|sight_post": "gun",
+  "otochlaven|sight_head": "gun",
+  "otochlaven|sight_eye_tube": "gun",
+  "otochlaven|sight_lens_tube": "gun",
+  "otochlaven|sight_cable": "black",
+  "otochlaven|strut_lug": "paint",
+  "otochlaven|strut_pin": "steel",
+  "otochlaven|strut_lug_arm": "paint",
+  "otochlaven|bolt_breech_plate0": "gun",
+  "otochlaven|bolt_washer_breech_plate0": "gun",
+  "otochlaven|bolt_breech_plate1": "gun",
+  "otochlaven|bolt_washer_breech_plate1": "gun",
+  "otochlaven|bolt_breech_plate2": "gun",
+  "otochlaven|bolt_washer_breech_plate2": "gun",
+  "otochlaven|bolt_breech_plate3": "gun",
+  "otochlaven|bolt_washer_breech_plate3": "gun",
+  "otochlaven|breech_cap": "gun",
+  "otochlaven|breech_cap_ring": "gun",
+  "otochlaven|breech_pin": "gun",
+  "otochlaven|breech_selector": "gun",
+  "otochlaven|bolt_box_rear0": "gun",
+  "otochlaven|bolt_box_rear1": "gun",
+  "otochlaven|bolt_box_rear2": "gun",
+  "otochlaven|bolt_box_rear3": "gun",
+  "otochlaven|box_lid": "gun",
+  "otochlaven|bolt_box_lid0": "gun",
+  "otochlaven|bolt_box_lid1": "gun",
+  "otochlaven|bolt_box_lid2": "gun",
+  "otochlaven|bolt_box_lid3": "gun",
+  "otochlaven|box_hinge": "gun",
+  "otochlaven|bolt_breech_side0_0": "gun",
+  "otochlaven|bolt_breech_side0_1": "gun",
+  "otochlaven|bolt_breech_side0_2": "gun",
+  "otochlaven|bolt_breech_side2_0": "gun",
+  "otochlaven|bolt_breech_side2_1": "gun",
+  "otochlaven|bolt_breech_side2_2": "gun",
+  "otochlaven|bolt_block0": "paint",
+  "otochlaven|bolt_washer_block0": "paint",
+  "otochlaven|bolt_block1": "paint",
+  "otochlaven|bolt_washer_block1": "paint",
+  "otochlaven|bolt_block2": "paint",
+  "otochlaven|bolt_washer_block2": "paint",
+  "otochlaven|bolt_block3": "paint",
+  "otochlaven|bolt_washer_block3": "paint",
+  "otochlaven|sleeve_band": "paint",
+  "otochlaven|sleeve_flange": "paint",
+  "otochlaven|bolt_sleeve_end0": "paint",
+  "otochlaven|bolt_sleeve_end2": "paint",
+  "otochlaven|bolt_sleeve_end4": "paint",
+  "otochlaven|bolt_sleeve_end5": "paint",
+  "otochlaven|bolt_sleeve_end6": "paint",
+  "otochlaven|bolt_sleeve_end7": "paint",
+  "otochlaven|bolt_sleeve_end8": "paint",
+  "otochlaven|bolt_sleeve_end9": "paint",
+  "otochlaven|sleeve_clamp": "paint",
+  "otochlaven|bolt_sleeve_clamp": "paint",
+  "otochlaven|bolt_buffer0_0": "paint",
+  "otochlaven|bolt_buffer0_1": "paint",
+  "otochlaven|bolt_buffer0_2": "paint",
+  "otochlaven|bolt_buffer0_3": "paint",
+  "otochlaven|bolt_buffer0_4": "paint",
+  "otochlaven|buffer_hub0": "paint",
+  "otochlaven|bolt_buffer2_0": "paint",
+  "otochlaven|bolt_buffer2_1": "paint",
+  "otochlaven|bolt_buffer2_2": "paint",
+  "otochlaven|bolt_buffer2_3": "paint",
+  "otochlaven|bolt_buffer2_4": "paint",
+  "otochlaven|buffer_hub2": "paint",
+  "otochlaven|buffer_plug": "paint",
+  "otochlaven|recoil_gland0": "paint",
+  "otochlaven|recoil_nut0": "paint",
+  "otochlaven|recoil_gland1": "paint",
+  "otochlaven|recoil_nut1": "paint",
+  "otochlaven|sight_dovetail": "gun",
+  "otochlaven|sight_dovetail_top": "gun",
+  "otochlaven|bolt_dovetail0": "gun",
+  "otochlaven|bolt_dovetail1": "gun",
+  "otochlaven|bolt_dovetail2": "gun",
+  "otochlaven|bolt_dovetail3": "gun",
+  "otochlaven|sight_clamp_bar_0": "gun",
+  "otochlaven|sight_clamp_ball": "black",
+  "otochlaven|sight_post_collar": "gun",
+  "otochlaven|sight_frame_a": "gun",
+  "otochlaven|sight_frame_b": "gun",
+  "otochlaven|sight_frame_c": "gun",
+  "otochlaven|sight_frame_d": "gun",
+  "otochlaven|glass_sight_screen": "screen",
+  "otochlaven|sight_button0": "black",
+  "otochlaven|sight_button1": "black",
+  "otochlaven|sight_button2": "black",
+  "otochlaven|bolt_sight_face0": "gun",
+  "otochlaven|bolt_sight_face1": "gun",
+  "otochlaven|bolt_sight_face2": "gun",
+  "otochlaven|bolt_sight_face3": "gun",
+  "otochlaven|sight_vial": "gun",
+  "otochlaven|glass_vial": "vial",
+  "otochlaven|sight_diopter_grip": "black",
+  "otochlaven|sight_diopter_lip_a": "black",
+  "otochlaven|sight_diopter_lip_b": "black",
+  "otochlaven|sight_eyecup": "black",
+  "otochlaven|glass_eyepiece": "glass",
+  "otochlaven|sight_lens_ring": "gun",
+  "otochlaven|sight_hood_tube": "gun",
+  "otochlaven|glass_objective": "glass",
+  "otochlaven|sight_knob_az_grip": "black",
+  "otochlaven|sight_knob_az_lip_a": "black",
+  "otochlaven|sight_knob_az_lip_b": "black",
+  "otochlaven|sight_knob_az_cap": "black",
+  "otochlaven|sight_knob_el_grip": "black",
+  "otochlaven|sight_knob_el_lip_a": "black",
+  "otochlaven|sight_knob_el_lip_b": "black",
+  "otochlaven|sight_knob_el_cap": "black",
+  "otochlaven|sight_knob_small_grip": "black",
+  "otochlaven|sight_knob_small_lip_a": "black",
+  "otochlaven|sight_knob_small_lip_b": "black",
+  "otochlaven|sight_lamp": "gun",
+  "otochlaven|glass_lamp": "lamp",
+  "otochlaven|sight_wire_0": "black",
+  "otochlaven|sight_wire_1": "black",
+  "otochlaven|sight_wire_2": "black",
+  "otochlaven|sight_wire_3": "black",
+  "otochlaven|sight_plug": "black",
+  "recoil|barrel_collar": "gun",
+  "recoil|barrel_tube": "gun",
+  "recoil|barrel_band": "gun",
+  "recoil|muzzle_bell": "gun",
+  "recoil|bolt_collar0": "gun",
+  "recoil|bolt_collar1": "gun",
+  "recoil|bolt_collar2": "gun",
+  "recoil|bolt_collar3": "gun",
+  "recoil|bolt_collar4": "gun",
+  "recoil|bolt_collar5": "gun",
+  "recoil|bolt_collar6": "gun",
+  "recoil|bolt_collar7": "gun",
+  "recoil|collar_groove0": "gun",
+  "recoil|collar_groove1": "gun",
+  "recoil|band_ear_a": "gun",
+  "recoil|band_ear_b": "gun",
+  "recoil|band_screw": "gun",
+  "strut_low|strut_foot": "paint",
+  "strut_low|strut_cylinder": "paint",
+  "strut_low|strut_gland": "paint",
+  "strut_up|strut_rod": "steel",
+  "strut_up|strut_collar": "paint",
+  "strut_up|strut_fork_link0": "paint",
+  "strut_up|strut_fork_link1": "paint",
+  "strut_up|strut_fork_base": "paint",
+  "strut_up|strut_thread0": "steel",
+  "strut_up|strut_thread1": "steel",
+  "strut_up|strut_thread2": "steel",
+  "strut_up|strut_thread3": "steel",
+  "strut_up|strut_thread4": "steel",
+  "strut_up|strut_thread5": "steel",
+  "strut_up|strut_thread6": "steel",
+  "strut_low|strut_band": "paint",
+  "strut_low|strut_lock_bar_0": "paint",
+  "strut_low|strut_lock_ball": "black",
+  "strut_up|strut_eye_pin": "steel",
+  "hatch_l|panel_l": "paint",
+  "hatch_l|rib_long_l": "paint",
+  "hatch_l|rib_cross0_l": "paint",
+  "hatch_l|rib_cross1_l": "paint",
+  "hatch_l|lip_l": "paint",
+  "hatch_l|handle0_l_0": "paint",
+  "hatch_l|handle0_l_1": "paint",
+  "hatch_l|handle0_l_2": "paint",
+  "hatch_l|handle1_l_0": "paint",
+  "hatch_l|handle1_l_1": "paint",
+  "hatch_l|handle1_l_2": "paint",
+  "hatch_l|hinge_tube0_l": "paint",
+  "hatch_l|hinge_leaf0_l": "paint",
+  "hinge_base|bracket00_l": "paint",
+  "hinge_base|bracket01_l": "paint",
+  "hatch_l|hinge_tube1_l": "paint",
+  "hatch_l|hinge_leaf1_l": "paint",
+  "hinge_base|bracket10_l": "paint",
+  "hinge_base|bracket11_l": "paint",
+  "hatch_l|hinge_tube2_l": "paint",
+  "hatch_l|hinge_leaf2_l": "paint",
+  "hinge_base|bracket20_l": "paint",
+  "hinge_base|bracket21_l": "paint",
+  "hinge_base|hinge_rod_l": "paint",
+  "hatch_l|under_rim_free_l": "paint",
+  "hatch_l|under_rim_hinge_l": "paint",
+  "hatch_l|under_rim_front_l": "paint",
+  "hatch_l|under_rim_rear_l": "paint",
+  "hatch_l|bolt_under_rim0_l": "paint",
+  "hatch_l|bolt_under_rim1_l": "paint",
+  "hatch_l|bolt_under_rim2_l": "paint",
+  "hatch_l|bolt_under_rim3_l": "paint",
+  "hatch_l|bolt_under_rim4_l": "paint",
+  "hatch_l|bolt_under_rim5_l": "paint",
+  "hatch_l|bolt_under_rim6_l": "paint",
+  "hatch_l|bolt_under_rim7_l": "paint",
+  "hatch_l|bolt_under_rim8_l": "paint",
+  "hatch_l|bolt_under_rim9_l": "paint",
+  "hatch_l|bolt_under_rim10_l": "paint",
+  "hatch_l|bolt_under_rim11_l": "paint",
+  "hatch_l|bolt_under_rim_end0_l": "paint",
+  "hatch_l|bolt_under_rim_end1_l": "paint",
+  "hatch_l|bolt_under_rim_end2_l": "paint",
+  "hatch_l|bolt_under_rim_end3_l": "paint",
+  "hatch_l|bolt_under_rim_end4_l": "paint",
+  "hatch_l|bolt_under_rim_end5_l": "paint",
+  "hatch_l|under_rib0_l": "paint",
+  "hatch_l|under_rib1_l": "paint",
+  "hatch_l|under_rib2_l": "paint",
+  "hatch_l|under_lock_rod_l": "paint",
+  "hatch_l|under_lock_guide0_l": "paint",
+  "hatch_l|bolt_under_guide00_l": "paint",
+  "hatch_l|bolt_under_guide01_l": "paint",
+  "hatch_l|under_lock_guide1_l": "paint",
+  "hatch_l|bolt_under_guide10_l": "paint",
+  "hatch_l|bolt_under_guide11_l": "paint",
+  "hatch_l|under_lock_disc_l": "paint",
+  "hatch_l|under_lock_hub_l": "paint",
+  "hatch_l|under_handle0_l_0": "paint",
+  "hatch_l|under_handle0_l_1": "paint",
+  "hatch_l|under_handle0_l_2": "paint",
+  "hatch_l|under_boss00_l": "paint",
+  "hatch_l|under_boss01_l": "paint",
+  "hatch_l|under_handle1_l_0": "paint",
+  "hatch_l|under_handle1_l_1": "paint",
+  "hatch_l|under_handle1_l_2": "paint",
+  "hatch_l|under_boss10_l": "paint",
+  "hatch_l|under_boss11_l": "paint",
+  "hatch_l|under_latch0_l": "paint",
+  "hatch_l|under_latch_pin0_l": "paint",
+  "hatch_l|bolt_under_latch0_l": "paint",
+  "hatch_l|under_latch1_l": "paint",
+  "hatch_l|under_latch_pin1_l": "paint",
+  "hatch_l|bolt_under_latch1_l": "paint",
+  "hatch_l|under_plate_long_l": "paint",
+  "hatch_l|under_plate_leg_l": "paint",
+  "hatch_l|under_grab_bar_l_0": "paint",
+  "hatch_l|under_grab_bar_l_1": "paint",
+  "hatch_l|under_grab_bar_l_2": "paint",
+  "hatch_l|under_fork0_bar_l_0": "paint",
+  "hatch_l|under_fork1_bar_l_0": "paint",
+  "hatch_l|bolt_under_bracket0_l": "paint",
+  "hatch_l|bolt_under_bracket1_l": "paint",
+  "hatch_l|bolt_under_bracket2_l": "paint",
+  "hatch_l|bolt_under_bracket3_l": "paint",
+  "hatch_l|bolt_under_bracket4_l": "paint",
+  "hatch_l|bolt_under_bracket5_l": "paint",
+  "hatch_l|end_pin_l": "paint",
+  "hatch_l|end_pin_cap_l": "paint",
+  "hatch_l|bolt_leaf00_l": "paint",
+  "hatch_l|bolt_washer_leaf00_l": "paint",
+  "hatch_l|bolt_leaf01_l": "paint",
+  "hatch_l|bolt_washer_leaf01_l": "paint",
+  "hinge_base|bolt_bracket00_l": "paint",
+  "hinge_base|bolt_bracket01_l": "paint",
+  "hatch_l|bolt_leaf10_l": "paint",
+  "hatch_l|bolt_washer_leaf10_l": "paint",
+  "hatch_l|bolt_leaf11_l": "paint",
+  "hatch_l|bolt_washer_leaf11_l": "paint",
+  "hinge_base|bolt_bracket10_l": "paint",
+  "hinge_base|bolt_bracket11_l": "paint",
+  "hatch_l|bolt_leaf20_l": "paint",
+  "hatch_l|bolt_washer_leaf20_l": "paint",
+  "hatch_l|bolt_leaf21_l": "paint",
+  "hatch_l|bolt_washer_leaf21_l": "paint",
+  "hinge_base|bolt_bracket20_l": "paint",
+  "hinge_base|bolt_bracket21_l": "paint",
+  "hatch_l|bolt_top0_l": "paint",
+  "hatch_l|bolt_top1_l": "paint",
+  "hatch_l|bolt_top2_l": "paint",
+  "hatch_l|bolt_top3_l": "paint",
+  "hatch_l|bolt_top4_l": "paint",
+  "hatch_l|bolt_top5_l": "paint",
+  "hatch_l|bolt_top6_l": "paint",
+  "hatch_l|bolt_top7_l": "paint",
+  "hatch_l|bolt_top8_l": "paint",
+  "hatch_l|bolt_top9_l": "paint",
+  "hatch_r|panel_r": "paint",
+  "hatch_r|rib_long_r": "paint",
+  "hatch_r|rib_cross0_r": "paint",
+  "hatch_r|rib_cross1_r": "paint",
+  "hatch_r|lip_r": "paint",
+  "hatch_r|handle0_r_0": "paint",
+  "hatch_r|handle0_r_1": "paint",
+  "hatch_r|handle0_r_2": "paint",
+  "hatch_r|handle1_r_0": "paint",
+  "hatch_r|handle1_r_1": "paint",
+  "hatch_r|handle1_r_2": "paint",
+  "hatch_r|hinge_tube0_r": "paint",
+  "hatch_r|hinge_leaf0_r": "paint",
+  "hinge_base|bracket00_r": "paint",
+  "hinge_base|bracket01_r": "paint",
+  "hatch_r|hinge_tube1_r": "paint",
+  "hatch_r|hinge_leaf1_r": "paint",
+  "hinge_base|bracket10_r": "paint",
+  "hinge_base|bracket11_r": "paint",
+  "hatch_r|hinge_tube2_r": "paint",
+  "hatch_r|hinge_leaf2_r": "paint",
+  "hinge_base|bracket20_r": "paint",
+  "hinge_base|bracket21_r": "paint",
+  "hinge_base|hinge_rod_r": "paint",
+  "hatch_r|under_rim_free_r": "paint",
+  "hatch_r|under_rim_hinge_r": "paint",
+  "hatch_r|under_rim_front_r": "paint",
+  "hatch_r|under_rim_rear_r": "paint",
+  "hatch_r|bolt_under_rim0_r": "paint",
+  "hatch_r|bolt_under_rim1_r": "paint",
+  "hatch_r|bolt_under_rim2_r": "paint",
+  "hatch_r|bolt_under_rim3_r": "paint",
+  "hatch_r|bolt_under_rim4_r": "paint",
+  "hatch_r|bolt_under_rim5_r": "paint",
+  "hatch_r|bolt_under_rim6_r": "paint",
+  "hatch_r|bolt_under_rim7_r": "paint",
+  "hatch_r|bolt_under_rim8_r": "paint",
+  "hatch_r|bolt_under_rim9_r": "paint",
+  "hatch_r|bolt_under_rim10_r": "paint",
+  "hatch_r|bolt_under_rim11_r": "paint",
+  "hatch_r|bolt_under_rim_end0_r": "paint",
+  "hatch_r|bolt_under_rim_end1_r": "paint",
+  "hatch_r|bolt_under_rim_end2_r": "paint",
+  "hatch_r|bolt_under_rim_end3_r": "paint",
+  "hatch_r|bolt_under_rim_end4_r": "paint",
+  "hatch_r|bolt_under_rim_end5_r": "paint",
+  "hatch_r|under_rib0_r": "paint",
+  "hatch_r|under_rib1_r": "paint",
+  "hatch_r|under_rib2_r": "paint",
+  "hatch_r|under_lock_rod_r": "paint",
+  "hatch_r|under_lock_guide0_r": "paint",
+  "hatch_r|bolt_under_guide00_r": "paint",
+  "hatch_r|bolt_under_guide01_r": "paint",
+  "hatch_r|under_lock_guide1_r": "paint",
+  "hatch_r|bolt_under_guide10_r": "paint",
+  "hatch_r|bolt_under_guide11_r": "paint",
+  "hatch_r|under_lock_disc_r": "paint",
+  "hatch_r|under_lock_hub_r": "paint",
+  "hatch_r|under_handle0_r_0": "paint",
+  "hatch_r|under_handle0_r_1": "paint",
+  "hatch_r|under_handle0_r_2": "paint",
+  "hatch_r|under_boss00_r": "paint",
+  "hatch_r|under_boss01_r": "paint",
+  "hatch_r|under_handle1_r_0": "paint",
+  "hatch_r|under_handle1_r_1": "paint",
+  "hatch_r|under_handle1_r_2": "paint",
+  "hatch_r|under_boss10_r": "paint",
+  "hatch_r|under_boss11_r": "paint",
+  "hatch_r|under_latch0_r": "paint",
+  "hatch_r|under_latch_pin0_r": "paint",
+  "hatch_r|bolt_under_latch0_r": "paint",
+  "hatch_r|under_latch1_r": "paint",
+  "hatch_r|under_latch_pin1_r": "paint",
+  "hatch_r|bolt_under_latch1_r": "paint",
+  "hatch_r|under_plate_r": "paint",
+  "hatch_r|under_grab0_bar_r_0": "paint",
+  "hatch_r|under_grab0_bar_r_1": "paint",
+  "hatch_r|under_grab0_bar_r_2": "paint",
+  "hatch_r|under_grab1_bar_r_0": "paint",
+  "hatch_r|under_grab1_bar_r_1": "paint",
+  "hatch_r|under_grab1_bar_r_2": "paint",
+  "hatch_r|bolt_under_plate0_r": "paint",
+  "hatch_r|bolt_under_plate1_r": "paint",
+  "hatch_r|bolt_under_plate2_r": "paint",
+  "hatch_r|bolt_under_plate3_r": "paint",
+  "hatch_r|bolt_under_plate4_r": "paint",
+  "hatch_r|bolt_under_plate5_r": "paint",
+  "hatch_r|under_cover_r": "paint",
+  "hatch_r|bolt_under_cover_r_00": "paint",
+  "hatch_r|bolt_under_cover_r_01": "paint",
+  "hatch_r|bolt_under_cover_r_02": "paint",
+  "hatch_r|bolt_under_cover_r_03": "paint",
+  "hatch_r|bolt_under_cover_r_04": "paint",
+  "hatch_r|bolt_under_cover_r_05": "paint",
+  "hatch_r|end_pin_r": "paint",
+  "hatch_r|end_pin_cap_r": "paint",
+  "hatch_r|bolt_leaf00_r": "paint",
+  "hatch_r|bolt_washer_leaf00_r": "paint",
+  "hatch_r|bolt_leaf01_r": "paint",
+  "hatch_r|bolt_washer_leaf01_r": "paint",
+  "hinge_base|bolt_bracket00_r": "paint",
+  "hinge_base|bolt_bracket01_r": "paint",
+  "hatch_r|bolt_leaf10_r": "paint",
+  "hatch_r|bolt_washer_leaf10_r": "paint",
+  "hatch_r|bolt_leaf11_r": "paint",
+  "hatch_r|bolt_washer_leaf11_r": "paint",
+  "hinge_base|bolt_bracket10_r": "paint",
+  "hinge_base|bolt_bracket11_r": "paint",
+  "hatch_r|bolt_leaf20_r": "paint",
+  "hatch_r|bolt_washer_leaf20_r": "paint",
+  "hatch_r|bolt_leaf21_r": "paint",
+  "hatch_r|bolt_washer_leaf21_r": "paint",
+  "hinge_base|bolt_bracket20_r": "paint",
+  "hinge_base|bolt_bracket21_r": "paint",
+  "hatch_r|bolt_top0_r": "paint",
+  "hatch_r|bolt_top1_r": "paint",
+  "hatch_r|bolt_top2_r": "paint",
+  "hatch_r|bolt_top3_r": "paint",
+  "hatch_r|bolt_top4_r": "paint",
+  "hatch_r|bolt_top5_r": "paint",
+  "hatch_r|bolt_top6_r": "paint",
+  "hatch_r|bolt_top7_r": "paint",
+  "hatch_r|bolt_top8_r": "paint",
+  "hatch_r|bolt_top9_r": "paint",
+  "stowed|st_disc": "paint",
+  "stowed|st_disc_hub": "paint",
+  "stowed|st_cheek_l": "paint",
+  "stowed|st_cheek_r": "paint",
+  "stowed|st_trunnion_l": "paint",
+  "stowed|st_trunnion_r": "paint",
+  "stowed|st_cheek_tie_front": "paint",
+  "stowed|st_cheek_tie_rear": "paint",
+  "stowed|st_strut_axle": "paint",
+  "stowed|st_strut_ear-8": "paint",
+  "stowed|st_strut_ear+3": "paint",
+  "stowed|st_gear_arm": "paint",
+  "stowed|st_gear_box": "paint",
+  "stowed|st_wheel_top_shaft": "paint",
+  "stowed|st_wheel_top": "paint",
+  "stowed|st_wheel_top_spoke_bar0": "paint",
+  "stowed|st_wheel_top_spoke_bar1": "paint",
+  "stowed|st_wheel_top_hub": "paint",
+  "stowed|st_wheel_side_shaft": "paint",
+  "stowed|st_wheel_side": "paint",
+  "stowed|st_wheel_side_spoke_bar0": "paint",
+  "stowed|st_wheel_side_spoke_bar1": "paint",
+  "stowed|st_wheel_side_hub": "paint",
+  "stowed|st_step_deck": "paint",
+  "stowed|st_step_box": "paint",
+  "stowed|st_step_post205": "paint",
+  "stowed|st_step_post229": "paint",
+  "stowed|st_step_post_in": "paint",
+  "stowed|st_step_tail": "paint",
+  "stowed|st_step_tail_arm": "paint",
+  "stowed|st_canister": "paint",
+  "stowed|st_canister_cap": "black",
+  "stowed|st_cheek_foot_l": "paint",
+  "stowed|st_cheek_foot_r": "paint",
+  "stowed|st_trun_nut_l": "paint",
+  "stowed|st_gear_cover": "paint",
+  "stowed|st_gear_boss": "paint",
+  "stowed|st_gear_neck": "paint",
+  "stowed|st_gear_bearing": "paint",
+  "stowed|st_gear_arm_rib": "paint",
+  "stowed|st_wheel_side_boss": "paint",
+  "stowed|st_stepbox_lid": "paint",
+  "stowed|st_canister_strap": "paint",
+  "stowed|st_canister_latch": "paint",
+  "stowed|st_breech": "gun",
+  "stowed|st_breech_plate": "gun",
+  "stowed|st_breech_top": "gun",
+  "stowed|st_breech_cheek_rear": "gun",
+  "stowed|st_breech_cheek_front": "gun",
+  "stowed|st_breech_box": "gun",
+  "stowed|st_cradle_block": "paint",
+  "stowed|st_cradle_sleeve": "paint",
+  "stowed|st_buffer_cross": "paint",
+  "stowed|st_buffer_cap0": "paint",
+  "stowed|st_buffer_ear0": "paint",
+  "stowed|st_buffer_cap1": "paint",
+  "stowed|st_buffer_ear1": "paint",
+  "stowed|st_recoil_cyl0": "paint",
+  "stowed|st_recoil_rod_tube0": "steel",
+  "stowed|st_recoil_cyl1": "paint",
+  "stowed|st_recoil_rod_tube1": "steel",
+  "stowed|st_sight_post": "gun",
+  "stowed|st_sight_head": "gun",
+  "stowed|st_sight_eye_tube": "gun",
+  "stowed|st_sight_lens_tube": "gun",
+  "stowed|st_sight_cable": "black",
+  "stowed|st_strut_lug": "paint",
+  "stowed|st_strut_pin": "steel",
+  "stowed|st_strut_lug_arm": "paint",
+  "stowed|st_breech_cap": "gun",
+  "stowed|st_breech_cap_ring": "gun",
+  "stowed|st_breech_selector": "gun",
+  "stowed|st_box_lid": "gun",
+  "stowed|st_box_hinge": "gun",
+  "stowed|st_sleeve_band": "paint",
+  "stowed|st_sleeve_flange": "paint",
+  "stowed|st_sleeve_clamp": "paint",
+  "stowed|st_recoil_gland0": "paint",
+  "stowed|st_recoil_gland1": "paint",
+  "stowed|st_sight_dovetail": "gun",
+  "stowed|st_sight_dovetail_top": "gun",
+  "stowed|st_sight_post_collar": "gun",
+  "stowed|st_sight_frame_a": "gun",
+  "stowed|st_sight_frame_b": "gun",
+  "stowed|st_sight_frame_c": "gun",
+  "stowed|st_sight_frame_d": "gun",
+  "stowed|st_glass_sight_screen": "screen",
+  "stowed|st_sight_diopter_grip": "black",
+  "stowed|st_sight_diopter_lip_a": "black",
+  "stowed|st_sight_diopter_lip_b": "black",
+  "stowed|st_sight_eyecup": "black",
+  "stowed|st_glass_eyepiece": "glass",
+  "stowed|st_sight_lens_ring": "gun",
+  "stowed|st_sight_hood_tube": "gun",
+  "stowed|st_glass_objective": "glass",
+  "stowed|st_sight_knob_az_grip": "black",
+  "stowed|st_sight_knob_az_lip_a": "black",
+  "stowed|st_sight_knob_az_lip_b": "black",
+  "stowed|st_sight_knob_el_grip": "black",
+  "stowed|st_sight_knob_el_lip_a": "black",
+  "stowed|st_sight_knob_el_lip_b": "black",
+  "stowed|st_sight_knob_small_grip": "black",
+  "stowed|st_sight_knob_small_lip_a": "black",
+  "stowed|st_sight_knob_small_lip_b": "black",
+  "stowed|st_barrel_collar": "gun",
+  "stowed|st_barrel_tube": "gun",
+  "stowed|st_barrel_band": "gun",
+  "stowed|st_muzzle_bell": "gun",
+  "stowed|st_band_ear_a": "gun",
+  "stowed|st_band_ear_b": "gun",
+  "stowed|st_strut_foot": "paint",
+  "stowed|st_strut_cylinder": "paint",
+  "stowed|st_strut_gland": "paint",
+  "stowed|st_strut_rod": "steel",
+  "stowed|st_strut_collar": "paint",
+  "stowed|st_strut_fork_link0": "paint",
+  "stowed|st_strut_fork_link1": "paint",
+  "stowed|st_strut_fork_base": "paint",
+  "stowed|st_strut_band": "paint",
+  "mg_rail|ring_rail": "paint",
+  "mg_rail|ring_stop0": "paint",
+  "mg_rail|ring_stop1": "paint",
+  "mg_rail|bolt_rail0": "paint",
+  "mg_rail|bolt_rail1": "paint",
+  "mg_rail|bolt_rail2": "paint",
+  "mg_rail|bolt_rail3": "paint",
+  "mg_rail|bolt_rail4": "paint",
+  "mg_rail|bolt_rail5": "paint",
+  "mg_rail|bolt_rail6": "paint",
+  "mg_rail|bolt_rail7": "paint",
+  "mg_rail|bolt_rail8": "paint",
+  "mg_rail|bolt_rail9": "paint",
+  "mg_turret|shoe": "paint",
+  "mg_turret|shoe_lip": "paint",
+  "mg_turret|bolt_shoe00": "paint",
+  "mg_turret|bolt_shoe01": "paint",
+  "mg_turret|bolt_shoe10": "paint",
+  "mg_turret|bolt_shoe11": "paint",
+  "mg_turret|shoe_lock_bar_0": "paint",
+  "mg_turret|shoe_lock_ball": "black",
+  "mg_turret|mount_post": "paint",
+  "mg_turret|swing_base": "paint",
+  "mg_turret|swing_box": "paint",
+  "mg_turret|swing_cap": "paint",
+  "mg_turret|bolt_swing_cap0": "paint",
+  "mg_turret|bolt_swing_cap1": "paint",
+  "mg_turret|bolt_swing_cap2": "paint",
+  "mg_turret|bolt_swing_cap3": "paint",
+  "mg_turret|swing_pivot": "paint",
+  "mg_turret|swing_side_plate": "paint",
+  "mg_turret|bolt_swing_side0": "paint",
+  "mg_turret|bolt_swing_side1": "paint",
+  "mg_turret|bolt_swing_side2": "paint",
+  "mg_turret|bolt_swing_side3": "paint",
+  "mg_turret|clamp_rod": "steel",
+  "mg_turret|clamp_knob_grip": "black",
+  "mg_turret|clamp_knob_lip_a": "black",
+  "mg_turret|clamp_knob_lip_b": "black",
+  "mg_turret|swing_lever_bar_0": "paint",
+  "mg_turret|swing_lever_bar_1": "paint",
+  "mg_turret|swing_lever_ball": "black",
+  "mg_turret|mount_arm": "paint",
+  "mg_turret|arm_gusset": "paint",
+  "mg_turret|bolt_arm00": "paint",
+  "mg_turret|bolt_arm01": "paint",
+  "mg_turret|bolt_arm10": "paint",
+  "mg_turret|bolt_arm11": "paint",
+  "mg_turret|front_sleeve": "paint",
+  "mg_turret|front_cap": "paint",
+  "mg_turret|spindle": "steel",
+  "mg_turret|spindle_collar": "steel",
+  "mg_turret|sleeve_lock_bar_0": "paint",
+  "mg_turret|sleeve_lock_ball": "black",
+  "mg_turret|yoke_base": "paint",
+  "mg_turret|yoke_cheek0": "paint",
+  "mg_turret|yoke_cheek1": "paint",
+  "mg_turret|bolt_yoke0": "paint",
+  "mg_turret|bolt_yoke1": "paint",
+  "mg_turret|yoke_pin": "steel",
+  "mg_turret|yoke_pin_head": "steel",
+  "mg_turret|yoke_pin_lock": "steel",
+  "mg_gun|ammo_box": "paint",
+  "mg_gun|ammo_box_rim": "paint",
+  "mg_gun|ammo_box_lid": "paint",
+  "mg_gun|ammo_box_press0": "paint",
+  "mg_gun|ammo_box_press1": "paint",
+  "mg_gun|ammo_box_press2": "paint",
+  "mg_gun|ammo_box_latch": "paint",
+  "mg_gun|ammo_box_handle_0": "paint",
+  "mg_gun|ammo_box_handle_1": "paint",
+  "mg_gun|ammo_box_handle_2": "paint",
+  "mg_gun|ammo_tray": "paint",
+  "mg_gun|ammo_tray_side": "paint",
+  "mg_gun|bolt_tray0": "paint",
+  "mg_gun|bolt_tray1": "paint",
+  "smoke|launcher_base_l": "paint",
+  "smoke|bolt_launcher_l0": "paint",
+  "smoke|bolt_launcher_l1": "paint",
+  "smoke|bolt_launcher_l2": "paint",
+  "smoke|bolt_launcher_l3": "paint",
+  "smoke|bolt_launcher_l4": "paint",
+  "smoke|bolt_launcher_l5": "paint",
+  "smoke|launcher_junction_l": "paint",
+  "smoke|bolt_junction_l": "paint",
+  "smoke|launcher_base_r": "paint",
+  "smoke|bolt_launcher_r0": "paint",
+  "smoke|bolt_launcher_r1": "paint",
+  "smoke|bolt_launcher_r2": "paint",
+  "smoke|bolt_launcher_r3": "paint",
+  "smoke|bolt_launcher_r4": "paint",
+  "smoke|bolt_launcher_r5": "paint",
+  "smoke|launcher_junction_r": "paint",
+  "smoke|bolt_junction_r": "paint",
+  "smoke|mortar_tube_l0": "paint",
+  "smoke|launcher_breech_l0": "paint",
+  "smoke|launcher_contact_l0": "brass",
+  "smoke|launcher_lip_l0": "paint",
+  "smoke|launcher_clamp_l0": "paint",
+  "smoke|launcher_grenade_l0": "grenade",
+  "smoke|launcher_saddle_l0": "paint",
+  "smoke|launcher_shoe_l0": "paint",
+  "smoke|wire_l0_0": "black",
+  "smoke|wire_l0_1": "black",
+  "smoke|mortar_tube_l1": "paint",
+  "smoke|launcher_breech_l1": "paint",
+  "smoke|launcher_contact_l1": "brass",
+  "smoke|launcher_lip_l1": "paint",
+  "smoke|launcher_clamp_l1": "paint",
+  "smoke|launcher_grenade_l1": "grenade",
+  "smoke|launcher_saddle_l1": "paint",
+  "smoke|launcher_shoe_l1": "paint",
+  "smoke|wire_l1_0": "black",
+  "smoke|wire_l1_1": "black",
+  "smoke|mortar_tube_l2": "paint",
+  "smoke|launcher_breech_l2": "paint",
+  "smoke|launcher_contact_l2": "brass",
+  "smoke|launcher_lip_l2": "paint",
+  "smoke|launcher_clamp_l2": "paint",
+  "smoke|launcher_grenade_l2": "grenade",
+  "smoke|launcher_saddle_l2": "paint",
+  "smoke|launcher_shoe_l2": "paint",
+  "smoke|wire_l2_0": "black",
+  "smoke|wire_l2_1": "black",
+  "smoke|mortar_tube_l3": "paint",
+  "smoke|launcher_breech_l3": "paint",
+  "smoke|launcher_contact_l3": "brass",
+  "smoke|launcher_lip_l3": "paint",
+  "smoke|launcher_clamp_l3": "paint",
+  "smoke|launcher_grenade_l3": "grenade",
+  "smoke|launcher_saddle_l3": "paint",
+  "smoke|launcher_shoe_l3": "paint",
+  "smoke|wire_l3_0": "black",
+  "smoke|wire_l3_1": "black",
+  "smoke|mortar_tube_r0": "paint",
+  "smoke|launcher_breech_r0": "paint",
+  "smoke|launcher_contact_r0": "brass",
+  "smoke|launcher_lip_r0": "paint",
+  "smoke|launcher_clamp_r0": "paint",
+  "smoke|launcher_grenade_r0": "grenade",
+  "smoke|launcher_saddle_r0": "paint",
+  "smoke|launcher_shoe_r0": "paint",
+  "smoke|wire_r0_0": "black",
+  "smoke|wire_r0_1": "black",
+  "smoke|mortar_tube_r1": "paint",
+  "smoke|launcher_breech_r1": "paint",
+  "smoke|launcher_contact_r1": "brass",
+  "smoke|launcher_lip_r1": "paint",
+  "smoke|launcher_clamp_r1": "paint",
+  "smoke|launcher_grenade_r1": "grenade",
+  "smoke|launcher_saddle_r1": "paint",
+  "smoke|launcher_shoe_r1": "paint",
+  "smoke|wire_r1_0": "black",
+  "smoke|wire_r1_1": "black",
+  "smoke|mortar_tube_r2": "paint",
+  "smoke|launcher_breech_r2": "paint",
+  "smoke|launcher_contact_r2": "brass",
+  "smoke|launcher_lip_r2": "paint",
+  "smoke|launcher_clamp_r2": "paint",
+  "smoke|launcher_grenade_r2": "grenade",
+  "smoke|launcher_saddle_r2": "paint",
+  "smoke|launcher_shoe_r2": "paint",
+  "smoke|wire_r2_0": "black",
+  "smoke|wire_r2_1": "black",
+  "smoke|mortar_tube_r3": "paint",
+  "smoke|launcher_breech_r3": "paint",
+  "smoke|launcher_contact_r3": "brass",
+  "smoke|launcher_lip_r3": "paint",
+  "smoke|launcher_clamp_r3": "paint",
+  "smoke|launcher_grenade_r3": "grenade",
+  "smoke|launcher_saddle_r3": "paint",
+  "smoke|launcher_shoe_r3": "paint",
+  "smoke|wire_r3_0": "black",
+  "smoke|wire_r3_1": "black",
+  "smoke|launcher_brace_l_bar_0": "paint",
+  "smoke|launcher_brace_l_bar_1": "paint",
+  "smoke|launcher_brace_l_bar_2": "paint",
+  "smoke|launcher_brace_r_bar_0": "paint",
+  "smoke|launcher_brace_r_bar_1": "paint",
+  "smoke|launcher_brace_r_bar_2": "paint",
+  "stow|corner_base_l": "salon",
+  "stow|round_cl00_primer": "mine_primer",
+  "stow|round_cl00_boom": "mine_fin",
+  "stow|round_cl00_charge": "mine_charge",
+  "stow|round_cl00_fin0": "mine_fin",
+  "stow|round_cl00_fin1": "mine_fin",
+  "stow|round_cl00_fin2": "mine_fin",
+  "stow|round_cl00_fin3": "mine_fin",
+  "stow|round_cl00_fin4": "mine_fin",
+  "stow|round_cl00_fin5": "mine_fin",
+  "stow|round_cl00_fin6": "mine_fin",
+  "stow|round_cl00_fin7": "mine_fin",
+  "stow|round_cl00_body": "mine_body",
+  "stow|round_cl00_band": "mine_band",
+  "stow|round_cl00_fuze": "mine_fuze",
+  "stow|corner_socket_l00": "salon",
+  "stow|corner_clip_l00": "salon",
+  "stow|round_cl01_primer": "mine_primer",
+  "stow|round_cl01_boom": "mine_fin",
+  "stow|round_cl01_charge": "mine_charge",
+  "stow|round_cl01_fin0": "mine_fin",
+  "stow|round_cl01_fin1": "mine_fin",
+  "stow|round_cl01_fin2": "mine_fin",
+  "stow|round_cl01_fin3": "mine_fin",
+  "stow|round_cl01_fin4": "mine_fin",
+  "stow|round_cl01_fin5": "mine_fin",
+  "stow|round_cl01_fin6": "mine_fin",
+  "stow|round_cl01_fin7": "mine_fin",
+  "stow|round_cl01_body": "mine_body",
+  "stow|round_cl01_band": "mine_band",
+  "stow|round_cl01_fuze": "mine_fuze",
+  "stow|corner_socket_l01": "salon",
+  "stow|corner_clip_l01": "salon",
+  "stow|round_cl02_primer": "mine_primer",
+  "stow|round_cl02_boom": "mine_fin",
+  "stow|round_cl02_charge": "mine_charge",
+  "stow|round_cl02_fin0": "mine_fin",
+  "stow|round_cl02_fin1": "mine_fin",
+  "stow|round_cl02_fin2": "mine_fin",
+  "stow|round_cl02_fin3": "mine_fin",
+  "stow|round_cl02_fin4": "mine_fin",
+  "stow|round_cl02_fin5": "mine_fin",
+  "stow|round_cl02_fin6": "mine_fin",
+  "stow|round_cl02_fin7": "mine_fin",
+  "stow|round_cl02_body": "mine_body",
+  "stow|round_cl02_band": "mine_band",
+  "stow|round_cl02_fuze": "mine_fuze",
+  "stow|corner_socket_l02": "salon",
+  "stow|corner_clip_l02": "salon",
+  "stow|round_cl10_primer": "mine_primer",
+  "stow|round_cl10_boom": "mine_fin",
+  "stow|round_cl10_charge": "mine_charge",
+  "stow|round_cl10_fin0": "mine_fin",
+  "stow|round_cl10_fin1": "mine_fin",
+  "stow|round_cl10_fin2": "mine_fin",
+  "stow|round_cl10_fin3": "mine_fin",
+  "stow|round_cl10_fin4": "mine_fin",
+  "stow|round_cl10_fin5": "mine_fin",
+  "stow|round_cl10_fin6": "mine_fin",
+  "stow|round_cl10_fin7": "mine_fin",
+  "stow|round_cl10_body": "mine_body",
+  "stow|round_cl10_band": "mine_band",
+  "stow|round_cl10_fuze": "mine_fuze",
+  "stow|corner_socket_l10": "salon",
+  "stow|corner_clip_l10": "salon",
+  "stow|round_cl11_primer": "mine_primer",
+  "stow|round_cl11_boom": "mine_fin",
+  "stow|round_cl11_charge": "mine_charge",
+  "stow|round_cl11_fin0": "mine_fin",
+  "stow|round_cl11_fin1": "mine_fin",
+  "stow|round_cl11_fin2": "mine_fin",
+  "stow|round_cl11_fin3": "mine_fin",
+  "stow|round_cl11_fin4": "mine_fin",
+  "stow|round_cl11_fin5": "mine_fin",
+  "stow|round_cl11_fin6": "mine_fin",
+  "stow|round_cl11_fin7": "mine_fin",
+  "stow|round_cl11_body": "mine_body",
+  "stow|round_cl11_band": "mine_band",
+  "stow|round_cl11_fuze": "mine_fuze",
+  "stow|corner_socket_l11": "salon",
+  "stow|corner_clip_l11": "salon",
+  "stow|round_cl12_primer": "mine_primer",
+  "stow|round_cl12_boom": "mine_fin",
+  "stow|round_cl12_charge": "mine_charge",
+  "stow|round_cl12_fin0": "mine_fin",
+  "stow|round_cl12_fin1": "mine_fin",
+  "stow|round_cl12_fin2": "mine_fin",
+  "stow|round_cl12_fin3": "mine_fin",
+  "stow|round_cl12_fin4": "mine_fin",
+  "stow|round_cl12_fin5": "mine_fin",
+  "stow|round_cl12_fin6": "mine_fin",
+  "stow|round_cl12_fin7": "mine_fin",
+  "stow|round_cl12_body": "mine_body",
+  "stow|round_cl12_band": "mine_band",
+  "stow|round_cl12_fuze": "mine_fuze",
+  "stow|corner_socket_l12": "salon",
+  "stow|corner_clip_l12": "salon",
+  "stow|round_cl20_primer": "mine_primer",
+  "stow|round_cl20_boom": "mine_fin",
+  "stow|round_cl20_charge": "mine_charge",
+  "stow|round_cl20_fin0": "mine_fin",
+  "stow|round_cl20_fin1": "mine_fin",
+  "stow|round_cl20_fin2": "mine_fin",
+  "stow|round_cl20_fin3": "mine_fin",
+  "stow|round_cl20_fin4": "mine_fin",
+  "stow|round_cl20_fin5": "mine_fin",
+  "stow|round_cl20_fin6": "mine_fin",
+  "stow|round_cl20_fin7": "mine_fin",
+  "stow|round_cl20_body": "mine_body",
+  "stow|round_cl20_band": "mine_band",
+  "stow|round_cl20_fuze": "mine_fuze",
+  "stow|corner_socket_l20": "salon",
+  "stow|corner_clip_l20": "salon",
+  "stow|round_cl21_primer": "mine_primer",
+  "stow|round_cl21_boom": "mine_fin",
+  "stow|round_cl21_charge": "mine_charge",
+  "stow|round_cl21_fin0": "mine_fin",
+  "stow|round_cl21_fin1": "mine_fin",
+  "stow|round_cl21_fin2": "mine_fin",
+  "stow|round_cl21_fin3": "mine_fin",
+  "stow|round_cl21_fin4": "mine_fin",
+  "stow|round_cl21_fin5": "mine_fin",
+  "stow|round_cl21_fin6": "mine_fin",
+  "stow|round_cl21_fin7": "mine_fin",
+  "stow|round_cl21_body": "mine_body",
+  "stow|round_cl21_band": "mine_band",
+  "stow|round_cl21_fuze": "mine_fuze",
+  "stow|corner_socket_l21": "salon",
+  "stow|corner_clip_l21": "salon",
+  "stow|round_cl22_primer": "mine_primer",
+  "stow|round_cl22_boom": "mine_fin",
+  "stow|round_cl22_charge": "mine_charge",
+  "stow|round_cl22_fin0": "mine_fin",
+  "stow|round_cl22_fin1": "mine_fin",
+  "stow|round_cl22_fin2": "mine_fin",
+  "stow|round_cl22_fin3": "mine_fin",
+  "stow|round_cl22_fin4": "mine_fin",
+  "stow|round_cl22_fin5": "mine_fin",
+  "stow|round_cl22_fin6": "mine_fin",
+  "stow|round_cl22_fin7": "mine_fin",
+  "stow|round_cl22_body": "mine_body",
+  "stow|round_cl22_band": "mine_band",
+  "stow|round_cl22_fuze": "mine_fuze",
+  "stow|corner_socket_l22": "salon",
+  "stow|corner_clip_l22": "salon",
+  "stow|corner_post0_l": "salon",
+  "stow|bolt_corner_post0_l": "salon",
+  "stow|bolt_corner_foot0_l": "salon",
+  "stow|corner_post1_l": "salon",
+  "stow|bolt_corner_post1_l": "salon",
+  "stow|bolt_corner_foot1_l": "salon",
+  "stow|corner_post2_l": "salon",
+  "stow|bolt_corner_post2_l": "salon",
+  "stow|bolt_corner_foot2_l": "salon",
+  "stow|corner_post3_l": "salon",
+  "stow|bolt_corner_post3_l": "salon",
+  "stow|bolt_corner_foot3_l": "salon",
+  "stow|corner_side0_l": "salon",
+  "stow|corner_side1_l": "salon",
+  "stow|corner_end0_l": "salon",
+  "stow|corner_end1_l": "salon",
+  "stow|corner_wall0_l": "salon",
+  "stow|corner_wall1_l": "salon",
+  "stow|corner_buckle_l": "steel",
+  "stow|ammo_tube_l0": "salon",
+  "stow|ammo_collar_l0": "salon",
+  "stow|ammo_foot_l0": "salon",
+  "stow|ammo_cap_l0": "salon",
+  "stow|round_sl0_body": "mine_body",
+  "stow|round_sl0_fuze": "mine_fuze",
+  "stow|ammo_tube_l1": "salon",
+  "stow|ammo_collar_l1": "salon",
+  "stow|ammo_foot_l1": "salon",
+  "stow|ammo_cap_l1": "salon",
+  "stow|round_sl1_body": "mine_body",
+  "stow|round_sl1_fuze": "mine_fuze",
+  "stow|ammo_tube_l2": "salon",
+  "stow|ammo_collar_l2": "salon",
+  "stow|ammo_foot_l2": "salon",
+  "stow|ammo_cap_l2": "salon",
+  "stow|round_sl2_body": "mine_body",
+  "stow|round_sl2_fuze": "mine_fuze",
+  "stow|ammo_tube_l3": "salon",
+  "stow|ammo_collar_l3": "salon",
+  "stow|ammo_foot_l3": "salon",
+  "stow|ammo_cap_l3": "salon",
+  "stow|round_sl3_body": "mine_body",
+  "stow|round_sl3_fuze": "mine_fuze",
+  "stow|ammo_tube_l4": "salon",
+  "stow|ammo_collar_l4": "salon",
+  "stow|ammo_foot_l4": "salon",
+  "stow|ammo_cap_l4": "salon",
+  "stow|round_sl4_body": "mine_body",
+  "stow|round_sl4_fuze": "mine_fuze",
+  "stow|ammo_tube_l5": "salon",
+  "stow|ammo_collar_l5": "salon",
+  "stow|ammo_foot_l5": "salon",
+  "stow|ammo_cap_l5": "salon",
+  "stow|round_sl5_body": "mine_body",
+  "stow|round_sl5_fuze": "mine_fuze",
+  "stow|ammo_tube_l6": "salon",
+  "stow|ammo_collar_l6": "salon",
+  "stow|ammo_foot_l6": "salon",
+  "stow|ammo_cap_l6": "salon",
+  "stow|round_sl6_body": "mine_body",
+  "stow|round_sl6_fuze": "mine_fuze",
+  "stow|ammo_tube_l7": "salon",
+  "stow|ammo_collar_l7": "salon",
+  "stow|ammo_foot_l7": "salon",
+  "stow|ammo_cap_l7": "salon",
+  "stow|round_sl7_body": "mine_body",
+  "stow|round_sl7_fuze": "mine_fuze",
+  "stow|rack_slat00_l": "salon",
+  "stow|rack_slat01_l": "salon",
+  "stow|rack_slat02_l": "salon",
+  "stow|rack_post0_l": "salon",
+  "stow|rack_post_in0_l": "salon",
+  "stow|rack_top0_l": "salon",
+  "stow|rack_foot0_l": "salon",
+  "stow|bolt_rack00_l": "salon",
+  "stow|bolt_rack01_l": "salon",
+  "stow|bolt_rack02_l": "salon",
+  "stow|bolt_rack_top0_l": "salon",
+  "stow|rack_slat10_l": "salon",
+  "stow|rack_slat11_l": "salon",
+  "stow|rack_slat12_l": "salon",
+  "stow|rack_post1_l": "salon",
+  "stow|rack_post_in1_l": "salon",
+  "stow|rack_top1_l": "salon",
+  "stow|rack_foot1_l": "salon",
+  "stow|bolt_rack10_l": "salon",
+  "stow|bolt_rack11_l": "salon",
+  "stow|bolt_rack12_l": "salon",
+  "stow|bolt_rack_top1_l": "salon",
+  "stow|rack_tie0_l": "salon",
+  "stow|rack_tie1_l": "salon",
+  "stow|corner_base_r": "salon",
+  "stow|round_cr00_primer": "mine_primer",
+  "stow|round_cr00_boom": "mine_fin",
+  "stow|round_cr00_charge": "mine_charge",
+  "stow|round_cr00_fin0": "mine_fin",
+  "stow|round_cr00_fin1": "mine_fin",
+  "stow|round_cr00_fin2": "mine_fin",
+  "stow|round_cr00_fin3": "mine_fin",
+  "stow|round_cr00_fin4": "mine_fin",
+  "stow|round_cr00_fin5": "mine_fin",
+  "stow|round_cr00_fin6": "mine_fin",
+  "stow|round_cr00_fin7": "mine_fin",
+  "stow|round_cr00_body": "mine_body",
+  "stow|round_cr00_band": "mine_band",
+  "stow|round_cr00_fuze": "mine_fuze",
+  "stow|corner_socket_r00": "salon",
+  "stow|corner_clip_r00": "salon",
+  "stow|round_cr01_primer": "mine_primer",
+  "stow|round_cr01_boom": "mine_fin",
+  "stow|round_cr01_charge": "mine_charge",
+  "stow|round_cr01_fin0": "mine_fin",
+  "stow|round_cr01_fin1": "mine_fin",
+  "stow|round_cr01_fin2": "mine_fin",
+  "stow|round_cr01_fin3": "mine_fin",
+  "stow|round_cr01_fin4": "mine_fin",
+  "stow|round_cr01_fin5": "mine_fin",
+  "stow|round_cr01_fin6": "mine_fin",
+  "stow|round_cr01_fin7": "mine_fin",
+  "stow|round_cr01_body": "mine_body",
+  "stow|round_cr01_band": "mine_band",
+  "stow|round_cr01_fuze": "mine_fuze",
+  "stow|corner_socket_r01": "salon",
+  "stow|corner_clip_r01": "salon",
+  "stow|round_cr02_primer": "mine_primer",
+  "stow|round_cr02_boom": "mine_fin",
+  "stow|round_cr02_charge": "mine_charge",
+  "stow|round_cr02_fin0": "mine_fin",
+  "stow|round_cr02_fin1": "mine_fin",
+  "stow|round_cr02_fin2": "mine_fin",
+  "stow|round_cr02_fin3": "mine_fin",
+  "stow|round_cr02_fin4": "mine_fin",
+  "stow|round_cr02_fin5": "mine_fin",
+  "stow|round_cr02_fin6": "mine_fin",
+  "stow|round_cr02_fin7": "mine_fin",
+  "stow|round_cr02_body": "mine_body",
+  "stow|round_cr02_band": "mine_band",
+  "stow|round_cr02_fuze": "mine_fuze",
+  "stow|corner_socket_r02": "salon",
+  "stow|corner_clip_r02": "salon",
+  "stow|round_cr10_primer": "mine_primer",
+  "stow|round_cr10_boom": "mine_fin",
+  "stow|round_cr10_charge": "mine_charge",
+  "stow|round_cr10_fin0": "mine_fin",
+  "stow|round_cr10_fin1": "mine_fin",
+  "stow|round_cr10_fin2": "mine_fin",
+  "stow|round_cr10_fin3": "mine_fin",
+  "stow|round_cr10_fin4": "mine_fin",
+  "stow|round_cr10_fin5": "mine_fin",
+  "stow|round_cr10_fin6": "mine_fin",
+  "stow|round_cr10_fin7": "mine_fin",
+  "stow|round_cr10_body": "mine_body",
+  "stow|round_cr10_band": "mine_band",
+  "stow|round_cr10_fuze": "mine_fuze",
+  "stow|corner_socket_r10": "salon",
+  "stow|corner_clip_r10": "salon",
+  "stow|round_cr11_primer": "mine_primer",
+  "stow|round_cr11_boom": "mine_fin",
+  "stow|round_cr11_charge": "mine_charge",
+  "stow|round_cr11_fin0": "mine_fin",
+  "stow|round_cr11_fin1": "mine_fin",
+  "stow|round_cr11_fin2": "mine_fin",
+  "stow|round_cr11_fin3": "mine_fin",
+  "stow|round_cr11_fin4": "mine_fin",
+  "stow|round_cr11_fin5": "mine_fin",
+  "stow|round_cr11_fin6": "mine_fin",
+  "stow|round_cr11_fin7": "mine_fin",
+  "stow|round_cr11_body": "mine_body",
+  "stow|round_cr11_band": "mine_band",
+  "stow|round_cr11_fuze": "mine_fuze",
+  "stow|corner_socket_r11": "salon",
+  "stow|corner_clip_r11": "salon",
+  "stow|round_cr12_primer": "mine_primer",
+  "stow|round_cr12_boom": "mine_fin",
+  "stow|round_cr12_charge": "mine_charge",
+  "stow|round_cr12_fin0": "mine_fin",
+  "stow|round_cr12_fin1": "mine_fin",
+  "stow|round_cr12_fin2": "mine_fin",
+  "stow|round_cr12_fin3": "mine_fin",
+  "stow|round_cr12_fin4": "mine_fin",
+  "stow|round_cr12_fin5": "mine_fin",
+  "stow|round_cr12_fin6": "mine_fin",
+  "stow|round_cr12_fin7": "mine_fin",
+  "stow|round_cr12_body": "mine_body",
+  "stow|round_cr12_band": "mine_band",
+  "stow|round_cr12_fuze": "mine_fuze",
+  "stow|corner_socket_r12": "salon",
+  "stow|corner_clip_r12": "salon",
+  "stow|round_cr20_primer": "mine_primer",
+  "stow|round_cr20_boom": "mine_fin",
+  "stow|round_cr20_charge": "mine_charge",
+  "stow|round_cr20_fin0": "mine_fin",
+  "stow|round_cr20_fin1": "mine_fin",
+  "stow|round_cr20_fin2": "mine_fin",
+  "stow|round_cr20_fin3": "mine_fin",
+  "stow|round_cr20_fin4": "mine_fin",
+  "stow|round_cr20_fin5": "mine_fin",
+  "stow|round_cr20_fin6": "mine_fin",
+  "stow|round_cr20_fin7": "mine_fin",
+  "stow|round_cr20_body": "mine_body",
+  "stow|round_cr20_band": "mine_band",
+  "stow|round_cr20_fuze": "mine_fuze",
+  "stow|corner_socket_r20": "salon",
+  "stow|corner_clip_r20": "salon",
+  "stow|round_cr21_primer": "mine_primer",
+  "stow|round_cr21_boom": "mine_fin",
+  "stow|round_cr21_charge": "mine_charge",
+  "stow|round_cr21_fin0": "mine_fin",
+  "stow|round_cr21_fin1": "mine_fin",
+  "stow|round_cr21_fin2": "mine_fin",
+  "stow|round_cr21_fin3": "mine_fin",
+  "stow|round_cr21_fin4": "mine_fin",
+  "stow|round_cr21_fin5": "mine_fin",
+  "stow|round_cr21_fin6": "mine_fin",
+  "stow|round_cr21_fin7": "mine_fin",
+  "stow|round_cr21_body": "mine_body",
+  "stow|round_cr21_band": "mine_band",
+  "stow|round_cr21_fuze": "mine_fuze",
+  "stow|corner_socket_r21": "salon",
+  "stow|corner_clip_r21": "salon",
+  "stow|round_cr22_primer": "mine_primer",
+  "stow|round_cr22_boom": "mine_fin",
+  "stow|round_cr22_charge": "mine_charge",
+  "stow|round_cr22_fin0": "mine_fin",
+  "stow|round_cr22_fin1": "mine_fin",
+  "stow|round_cr22_fin2": "mine_fin",
+  "stow|round_cr22_fin3": "mine_fin",
+  "stow|round_cr22_fin4": "mine_fin",
+  "stow|round_cr22_fin5": "mine_fin",
+  "stow|round_cr22_fin6": "mine_fin",
+  "stow|round_cr22_fin7": "mine_fin",
+  "stow|round_cr22_body": "mine_body",
+  "stow|round_cr22_band": "mine_band",
+  "stow|round_cr22_fuze": "mine_fuze",
+  "stow|corner_socket_r22": "salon",
+  "stow|corner_clip_r22": "salon",
+  "stow|corner_post0_r": "salon",
+  "stow|bolt_corner_post0_r": "salon",
+  "stow|bolt_corner_foot0_r": "salon",
+  "stow|corner_post1_r": "salon",
+  "stow|bolt_corner_post1_r": "salon",
+  "stow|bolt_corner_foot1_r": "salon",
+  "stow|corner_post2_r": "salon",
+  "stow|bolt_corner_post2_r": "salon",
+  "stow|bolt_corner_foot2_r": "salon",
+  "stow|corner_post3_r": "salon",
+  "stow|bolt_corner_post3_r": "salon",
+  "stow|bolt_corner_foot3_r": "salon",
+  "stow|corner_side0_r": "salon",
+  "stow|corner_side1_r": "salon",
+  "stow|corner_end0_r": "salon",
+  "stow|corner_end1_r": "salon",
+  "stow|corner_wall0_r": "salon",
+  "stow|corner_wall1_r": "salon",
+  "stow|corner_buckle_r": "steel",
+  "stow|ammo_tube_r0": "salon",
+  "stow|ammo_collar_r0": "salon",
+  "stow|ammo_foot_r0": "salon",
+  "stow|ammo_cap_r0": "salon",
+  "stow|round_sr0_body": "mine_body",
+  "stow|round_sr0_fuze": "mine_fuze",
+  "stow|ammo_tube_r1": "salon",
+  "stow|ammo_collar_r1": "salon",
+  "stow|ammo_foot_r1": "salon",
+  "stow|ammo_cap_r1": "salon",
+  "stow|round_sr1_body": "mine_body",
+  "stow|round_sr1_fuze": "mine_fuze",
+  "stow|ammo_tube_r2": "salon",
+  "stow|ammo_collar_r2": "salon",
+  "stow|ammo_foot_r2": "salon",
+  "stow|ammo_cap_r2": "salon",
+  "stow|round_sr2_body": "mine_body",
+  "stow|round_sr2_fuze": "mine_fuze",
+  "stow|ammo_tube_r3": "salon",
+  "stow|ammo_collar_r3": "salon",
+  "stow|ammo_foot_r3": "salon",
+  "stow|ammo_cap_r3": "salon",
+  "stow|round_sr3_body": "mine_body",
+  "stow|round_sr3_fuze": "mine_fuze",
+  "stow|ammo_tube_r4": "salon",
+  "stow|ammo_collar_r4": "salon",
+  "stow|ammo_foot_r4": "salon",
+  "stow|ammo_cap_r4": "salon",
+  "stow|round_sr4_body": "mine_body",
+  "stow|round_sr4_fuze": "mine_fuze",
+  "stow|ammo_tube_r5": "salon",
+  "stow|ammo_collar_r5": "salon",
+  "stow|ammo_foot_r5": "salon",
+  "stow|ammo_cap_r5": "salon",
+  "stow|round_sr5_body": "mine_body",
+  "stow|round_sr5_fuze": "mine_fuze",
+  "stow|ammo_tube_r6": "salon",
+  "stow|ammo_collar_r6": "salon",
+  "stow|ammo_foot_r6": "salon",
+  "stow|ammo_cap_r6": "salon",
+  "stow|round_sr6_body": "mine_body",
+  "stow|round_sr6_fuze": "mine_fuze",
+  "stow|ammo_tube_r7": "salon",
+  "stow|ammo_collar_r7": "salon",
+  "stow|ammo_foot_r7": "salon",
+  "stow|ammo_cap_r7": "salon",
+  "stow|round_sr7_body": "mine_body",
+  "stow|round_sr7_fuze": "mine_fuze",
+  "stow|rack_slat00_r": "salon",
+  "stow|rack_slat01_r": "salon",
+  "stow|rack_slat02_r": "salon",
+  "stow|rack_post0_r": "salon",
+  "stow|rack_post_in0_r": "salon",
+  "stow|rack_top0_r": "salon",
+  "stow|rack_foot0_r": "salon",
+  "stow|bolt_rack00_r": "salon",
+  "stow|bolt_rack01_r": "salon",
+  "stow|bolt_rack02_r": "salon",
+  "stow|bolt_rack_top0_r": "salon",
+  "stow|rack_slat10_r": "salon",
+  "stow|rack_slat11_r": "salon",
+  "stow|rack_slat12_r": "salon",
+  "stow|rack_post1_r": "salon",
+  "stow|rack_post_in1_r": "salon",
+  "stow|rack_top1_r": "salon",
+  "stow|rack_foot1_r": "salon",
+  "stow|bolt_rack10_r": "salon",
+  "stow|bolt_rack11_r": "salon",
+  "stow|bolt_rack12_r": "salon",
+  "stow|bolt_rack_top1_r": "salon",
+  "stow|rack_tie0_r": "salon",
+  "stow|rack_tie1_r": "salon"
+ },
+ "density": 411.6605411181415,
+ "fill": 0.47033054320465373,
+ "area": 46.56339067606554,
+ "flat_uv": [],
+ "outside": 0,
+ "stowed_own": [
+  "st_sight_dovetail_top",
+  "st_strut_cylinder",
+  "st_strut_rod"
+ ],
+ "parts": [
+  [
+   "mortar",
+   "mortar_base|pedestal"
+  ],
+  [
+   "mortar",
+   "mortar_base|race_ring"
+  ],
+  [
+   "mortar",
+   "mortar_base|pedestal_flange"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_00"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_00"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_01"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_01"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_02"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_02"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_03"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_03"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_04"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_04"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_05"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_05"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_06"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_06"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_07"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_07"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_08"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_08"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_09"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_09"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_10"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_10"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_11"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_11"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_12"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_12"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_13"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_13"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_14"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_14"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_15"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_15"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_16"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_16"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_17"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_17"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_18"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_18"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_flange_19"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_washer_flange_19"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_00"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_01"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_02"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_03"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_04"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_05"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_06"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_07"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_08"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_09"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_10"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_11"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_12"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_13"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_14"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_15"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_16"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_17"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_18"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_19"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_20"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_21"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_22"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_23"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_24"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_25"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_26"
+  ],
+  [
+   "mortar",
+   "mortar_base|bolt_race_27"
+  ],
+  [
+   "mortar",
+   "otocvez|disc"
+  ],
+  [
+   "mortar",
+   "otocvez|disc_hub"
+  ],
+  [
+   "mortar",
+   "otocvez|cheek_l"
+  ],
+  [
+   "mortar",
+   "otocvez|cheek_r"
+  ],
+  [
+   "mortar",
+   "otocvez|trunnion_l"
+  ],
+  [
+   "mortar",
+   "otocvez|trunnion_r"
+  ],
+  [
+   "mortar",
+   "otocvez|cheek_tie_front"
+  ],
+  [
+   "mortar",
+   "otocvez|cheek_tie_rear"
+  ],
+  [
+   "mortar",
+   "otocvez|strut_axle"
+  ],
+  [
+   "mortar",
+   "otocvez|strut_ear-8"
+  ],
+  [
+   "mortar",
+   "otocvez|strut_ear+3"
+  ],
+  [
+   "mortar",
+   "otocvez|gear_arm"
+  ],
+  [
+   "mortar",
+   "otocvez|gear_box"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_top_shaft"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_top"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_top_spoke_bar0"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_top_spoke_bar1"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_top_hub"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_side_shaft"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_side"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_side_spoke_bar0"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_side_spoke_bar1"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_side_hub"
+  ],
+  [
+   "mortar",
+   "otocvez|step_deck"
+  ],
+  [
+   "mortar",
+   "otocvez|step_box"
+  ],
+  [
+   "mortar",
+   "otocvez|step_post205"
+  ],
+  [
+   "mortar",
+   "otocvez|step_post229"
+  ],
+  [
+   "mortar",
+   "otocvez|step_post_in"
+  ],
+  [
+   "mortar",
+   "otocvez|step_tail"
+  ],
+  [
+   "mortar",
+   "otocvez|step_tail_arm"
+  ],
+  [
+   "mortar",
+   "otocvez|canister"
+  ],
+  [
+   "mortar",
+   "otocvez|canister_cap"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_00"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_13"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_14"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_15"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_16"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_17"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_18"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_19"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_20"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_21"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_22"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_23"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_24"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_25"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_26"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_27"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_28"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_29"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_30"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_31"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_32"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_33"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_inner_05"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_inner_07"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_inner_08"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_inner_09"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_inner_10"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_inner_11"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_disc_inner_12"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_hub_00"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_hub_01"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_hub_02"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_hub_03"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_hub_04"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_hub_05"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_l0"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_l1"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_l2"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_l3"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_l4"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_l5"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_l6"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_l7"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_l8"
+  ],
+  [
+   "mortar",
+   "otocvez|cheek_foot_l"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_r0"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_r1"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_r2"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_r3"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_r4"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_r5"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_r6"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_r7"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_cheek_r8"
+  ],
+  [
+   "mortar",
+   "otocvez|cheek_foot_r"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_l_00"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_l_01"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_l_02"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_l_03"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_l_04"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_l_05"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_r_00"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_r_01"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_r_02"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_r_03"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_r_04"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_trun_r_05"
+  ],
+  [
+   "mortar",
+   "otocvez|trun_nut_l"
+  ],
+  [
+   "mortar",
+   "otocvez|trun_pin_l"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_tie_front0"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_washer_tie_front0"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_tie_front_b0"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_washer_tie_front_b0"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_tie_rear0"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_tie_front1"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_washer_tie_front1"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_tie_front_b1"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_washer_tie_front_b1"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_tie_rear1"
+  ],
+  [
+   "mortar",
+   "otocvez|axle_nut0"
+  ],
+  [
+   "mortar",
+   "otocvez|axle_nut1"
+  ],
+  [
+   "mortar",
+   "otocvez|gear_cover"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_gear_cover0"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_gear_cover1"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_gear_cover2"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_gear_cover3"
+  ],
+  [
+   "mortar",
+   "otocvez|gear_boss"
+  ],
+  [
+   "mortar",
+   "otocvez|gear_neck"
+  ],
+  [
+   "mortar",
+   "otocvez|gear_bearing"
+  ],
+  [
+   "mortar",
+   "otocvez|gear_shaft_front"
+  ],
+  [
+   "mortar",
+   "otocvez|gear_lock_bar_0"
+  ],
+  [
+   "mortar",
+   "otocvez|gear_lock_ball"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_gear_arm0"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_gear_arm1"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_gear_arm2"
+  ],
+  [
+   "mortar",
+   "otocvez|gear_arm_rib"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_top_nut"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_top_knob_pin"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_top_knob_grip"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_side_boss"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_side_nut"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_side_knob_pin"
+  ],
+  [
+   "mortar",
+   "otocvez|wheel_side_knob_grip"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_deck0"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_deck1"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_deck2"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_deck3"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_deck4"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_deck5"
+  ],
+  [
+   "mortar",
+   "otocvez|deck_tread_bar0"
+  ],
+  [
+   "mortar",
+   "otocvez|deck_tread_bar1"
+  ],
+  [
+   "mortar",
+   "otocvez|deck_tread_bar2"
+  ],
+  [
+   "mortar",
+   "otocvez|deck_tread_bar3"
+  ],
+  [
+   "mortar",
+   "otocvez|deck_tread_bar4"
+  ],
+  [
+   "mortar",
+   "otocvez|deck_tread_bar5"
+  ],
+  [
+   "mortar",
+   "otocvez|deck_tread_bar6"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_stepbox_00"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_stepbox_01"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_stepbox_10"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_stepbox_11"
+  ],
+  [
+   "mortar",
+   "otocvez|stepbox_lid"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_stepbox_lid0"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_stepbox_lid1"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_stepbox_lid2"
+  ],
+  [
+   "mortar",
+   "otocvez|bolt_stepbox_lid3"
+  ],
+  [
+   "mortar",
+   "otocvez|stepbox_handle_0"
+  ],
+  [
+   "mortar",
+   "otocvez|stepbox_handle_1"
+  ],
+  [
+   "mortar",
+   "otocvez|stepbox_handle_2"
+  ],
+  [
+   "mortar",
+   "otocvez|canister_strap"
+  ],
+  [
+   "mortar",
+   "otocvez|canister_latch"
+  ],
+  [
+   "mortar",
+   "otocvez|canister_handle_0"
+  ],
+  [
+   "mortar",
+   "otocvez|canister_handle_1"
+  ],
+  [
+   "mortar",
+   "otocvez|canister_handle_2"
+  ],
+  [
+   "mortar",
+   "otochlaven|breech"
+  ],
+  [
+   "mortar",
+   "otochlaven|breech_plate"
+  ],
+  [
+   "mortar",
+   "otochlaven|breech_top"
+  ],
+  [
+   "mortar",
+   "otochlaven|breech_cheek_rear"
+  ],
+  [
+   "mortar",
+   "otochlaven|breech_cheek_front"
+  ],
+  [
+   "mortar",
+   "otochlaven|breech_box"
+  ],
+  [
+   "mortar",
+   "otochlaven|cradle_block"
+  ],
+  [
+   "mortar",
+   "otochlaven|cradle_sleeve"
+  ],
+  [
+   "mortar",
+   "otochlaven|buffer_cross"
+  ],
+  [
+   "mortar",
+   "otochlaven|buffer_cap0"
+  ],
+  [
+   "mortar",
+   "otochlaven|buffer_ear0"
+  ],
+  [
+   "mortar",
+   "otochlaven|buffer_cap1"
+  ],
+  [
+   "mortar",
+   "otochlaven|buffer_ear1"
+  ],
+  [
+   "mortar",
+   "otochlaven|recoil_cyl0"
+  ],
+  [
+   "mortar",
+   "otochlaven|recoil_rod_tube0"
+  ],
+  [
+   "mortar",
+   "otochlaven|recoil_cyl1"
+  ],
+  [
+   "mortar",
+   "otochlaven|recoil_rod_tube1"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_post"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_head"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_eye_tube"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_lens_tube"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_cable"
+  ],
+  [
+   "mortar",
+   "otochlaven|strut_lug"
+  ],
+  [
+   "mortar",
+   "otochlaven|strut_pin"
+  ],
+  [
+   "mortar",
+   "otochlaven|strut_lug_arm"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_breech_plate0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_washer_breech_plate0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_breech_plate1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_washer_breech_plate1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_breech_plate2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_washer_breech_plate2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_breech_plate3"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_washer_breech_plate3"
+  ],
+  [
+   "mortar",
+   "otochlaven|breech_cap"
+  ],
+  [
+   "mortar",
+   "otochlaven|breech_cap_ring"
+  ],
+  [
+   "mortar",
+   "otochlaven|breech_pin"
+  ],
+  [
+   "mortar",
+   "otochlaven|breech_selector"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_box_rear0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_box_rear1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_box_rear2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_box_rear3"
+  ],
+  [
+   "mortar",
+   "otochlaven|box_lid"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_box_lid0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_box_lid1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_box_lid2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_box_lid3"
+  ],
+  [
+   "mortar",
+   "otochlaven|box_hinge"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_breech_side0_0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_breech_side0_1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_breech_side0_2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_breech_side2_0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_breech_side2_1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_breech_side2_2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_block0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_washer_block0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_block1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_washer_block1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_block2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_washer_block2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_block3"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_washer_block3"
+  ],
+  [
+   "mortar",
+   "otochlaven|sleeve_band"
+  ],
+  [
+   "mortar",
+   "otochlaven|sleeve_flange"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sleeve_end0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sleeve_end2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sleeve_end4"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sleeve_end5"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sleeve_end6"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sleeve_end7"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sleeve_end8"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sleeve_end9"
+  ],
+  [
+   "mortar",
+   "otochlaven|sleeve_clamp"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sleeve_clamp"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_buffer0_0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_buffer0_1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_buffer0_2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_buffer0_3"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_buffer0_4"
+  ],
+  [
+   "mortar",
+   "otochlaven|buffer_hub0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_buffer2_0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_buffer2_1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_buffer2_2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_buffer2_3"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_buffer2_4"
+  ],
+  [
+   "mortar",
+   "otochlaven|buffer_hub2"
+  ],
+  [
+   "mortar",
+   "otochlaven|buffer_plug"
+  ],
+  [
+   "mortar",
+   "otochlaven|recoil_gland0"
+  ],
+  [
+   "mortar",
+   "otochlaven|recoil_nut0"
+  ],
+  [
+   "mortar",
+   "otochlaven|recoil_gland1"
+  ],
+  [
+   "mortar",
+   "otochlaven|recoil_nut1"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_dovetail"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_dovetail_top"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_dovetail0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_dovetail1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_dovetail2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_dovetail3"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_clamp_bar_0"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_clamp_ball"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_post_collar"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_frame_a"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_frame_b"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_frame_c"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_frame_d"
+  ],
+  [
+   "mortar",
+   "otochlaven|glass_sight_screen"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_button0"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_button1"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_button2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sight_face0"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sight_face1"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sight_face2"
+  ],
+  [
+   "mortar",
+   "otochlaven|bolt_sight_face3"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_vial"
+  ],
+  [
+   "mortar",
+   "otochlaven|glass_vial"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_diopter_grip"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_diopter_lip_a"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_diopter_lip_b"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_eyecup"
+  ],
+  [
+   "mortar",
+   "otochlaven|glass_eyepiece"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_lens_ring"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_hood_tube"
+  ],
+  [
+   "mortar",
+   "otochlaven|glass_objective"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_knob_az_grip"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_knob_az_lip_a"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_knob_az_lip_b"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_knob_az_cap"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_knob_el_grip"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_knob_el_lip_a"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_knob_el_lip_b"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_knob_el_cap"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_knob_small_grip"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_knob_small_lip_a"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_knob_small_lip_b"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_lamp"
+  ],
+  [
+   "mortar",
+   "otochlaven|glass_lamp"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_wire_0"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_wire_1"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_wire_2"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_wire_3"
+  ],
+  [
+   "mortar",
+   "otochlaven|sight_plug"
+  ],
+  [
+   "mortar",
+   "recoil|barrel_collar"
+  ],
+  [
+   "mortar",
+   "recoil|barrel_tube"
+  ],
+  [
+   "mortar",
+   "recoil|barrel_band"
+  ],
+  [
+   "mortar",
+   "recoil|muzzle_bell"
+  ],
+  [
+   "mortar",
+   "recoil|bolt_collar0"
+  ],
+  [
+   "mortar",
+   "recoil|bolt_collar1"
+  ],
+  [
+   "mortar",
+   "recoil|bolt_collar2"
+  ],
+  [
+   "mortar",
+   "recoil|bolt_collar3"
+  ],
+  [
+   "mortar",
+   "recoil|bolt_collar4"
+  ],
+  [
+   "mortar",
+   "recoil|bolt_collar5"
+  ],
+  [
+   "mortar",
+   "recoil|bolt_collar6"
+  ],
+  [
+   "mortar",
+   "recoil|bolt_collar7"
+  ],
+  [
+   "mortar",
+   "recoil|collar_groove0"
+  ],
+  [
+   "mortar",
+   "recoil|collar_groove1"
+  ],
+  [
+   "mortar",
+   "recoil|band_ear_a"
+  ],
+  [
+   "mortar",
+   "recoil|band_ear_b"
+  ],
+  [
+   "mortar",
+   "recoil|band_screw"
+  ],
+  [
+   "mortar",
+   "strut_low|strut_foot"
+  ],
+  [
+   "mortar",
+   "strut_low|strut_cylinder"
+  ],
+  [
+   "mortar",
+   "strut_low|strut_gland"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_rod"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_collar"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_fork_link0"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_fork_link1"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_fork_base"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_thread0"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_thread1"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_thread2"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_thread3"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_thread4"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_thread5"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_thread6"
+  ],
+  [
+   "mortar",
+   "strut_low|strut_band"
+  ],
+  [
+   "mortar",
+   "strut_low|strut_lock_bar_0"
+  ],
+  [
+   "mortar",
+   "strut_low|strut_lock_ball"
+  ],
+  [
+   "mortar",
+   "strut_up|strut_eye_pin"
+  ],
+  [
+   "mortar",
+   "hatch_l|panel_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|rib_long_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|rib_cross0_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|rib_cross1_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|lip_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|handle0_l_0"
+  ],
+  [
+   "mortar",
+   "hatch_l|handle0_l_1"
+  ],
+  [
+   "mortar",
+   "hatch_l|handle0_l_2"
+  ],
+  [
+   "mortar",
+   "hatch_l|handle1_l_0"
+  ],
+  [
+   "mortar",
+   "hatch_l|handle1_l_1"
+  ],
+  [
+   "mortar",
+   "hatch_l|handle1_l_2"
+  ],
+  [
+   "mortar",
+   "hatch_l|hinge_tube0_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|hinge_leaf0_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket00_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket01_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|hinge_tube1_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|hinge_leaf1_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket10_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket11_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|hinge_tube2_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|hinge_leaf2_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket20_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket21_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|hinge_rod_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_rim_free_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_rim_hinge_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_rim_front_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_rim_rear_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim0_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim1_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim2_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim3_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim4_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim5_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim6_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim7_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim8_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim9_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim10_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim11_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim_end0_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim_end1_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim_end2_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim_end3_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim_end4_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_rim_end5_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_rib0_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_rib1_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_rib2_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_lock_rod_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_lock_guide0_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_guide00_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_guide01_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_lock_guide1_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_guide10_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_guide11_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_lock_disc_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_lock_hub_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_handle0_l_0"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_handle0_l_1"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_handle0_l_2"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_boss00_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_boss01_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_handle1_l_0"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_handle1_l_1"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_handle1_l_2"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_boss10_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_boss11_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_latch0_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_latch_pin0_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_latch0_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_latch1_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_latch_pin1_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_latch1_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_plate_long_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_plate_leg_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_grab_bar_l_0"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_grab_bar_l_1"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_grab_bar_l_2"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_fork0_bar_l_0"
+  ],
+  [
+   "mortar",
+   "hatch_l|under_fork1_bar_l_0"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_bracket0_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_bracket1_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_bracket2_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_bracket3_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_bracket4_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_under_bracket5_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|end_pin_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|end_pin_cap_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_leaf00_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_washer_leaf00_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_leaf01_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_washer_leaf01_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket00_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket01_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_leaf10_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_washer_leaf10_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_leaf11_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_washer_leaf11_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket10_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket11_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_leaf20_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_washer_leaf20_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_leaf21_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_washer_leaf21_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket20_l"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket21_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_top0_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_top1_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_top2_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_top3_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_top4_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_top5_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_top6_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_top7_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_top8_l"
+  ],
+  [
+   "mortar",
+   "hatch_l|bolt_top9_l"
+  ],
+  [
+   "mortar",
+   "hatch_r|panel_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|rib_long_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|rib_cross0_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|rib_cross1_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|lip_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|handle0_r_0"
+  ],
+  [
+   "mortar",
+   "hatch_r|handle0_r_1"
+  ],
+  [
+   "mortar",
+   "hatch_r|handle0_r_2"
+  ],
+  [
+   "mortar",
+   "hatch_r|handle1_r_0"
+  ],
+  [
+   "mortar",
+   "hatch_r|handle1_r_1"
+  ],
+  [
+   "mortar",
+   "hatch_r|handle1_r_2"
+  ],
+  [
+   "mortar",
+   "hatch_r|hinge_tube0_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|hinge_leaf0_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket00_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket01_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|hinge_tube1_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|hinge_leaf1_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket10_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket11_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|hinge_tube2_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|hinge_leaf2_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket20_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bracket21_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|hinge_rod_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_rim_free_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_rim_hinge_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_rim_front_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_rim_rear_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim0_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim1_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim2_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim3_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim4_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim5_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim6_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim7_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim8_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim9_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim10_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim11_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim_end0_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim_end1_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim_end2_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim_end3_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim_end4_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_rim_end5_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_rib0_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_rib1_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_rib2_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_lock_rod_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_lock_guide0_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_guide00_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_guide01_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_lock_guide1_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_guide10_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_guide11_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_lock_disc_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_lock_hub_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_handle0_r_0"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_handle0_r_1"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_handle0_r_2"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_boss00_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_boss01_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_handle1_r_0"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_handle1_r_1"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_handle1_r_2"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_boss10_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_boss11_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_latch0_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_latch_pin0_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_latch0_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_latch1_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_latch_pin1_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_latch1_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_plate_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_grab0_bar_r_0"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_grab0_bar_r_1"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_grab0_bar_r_2"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_grab1_bar_r_0"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_grab1_bar_r_1"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_grab1_bar_r_2"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_plate0_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_plate1_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_plate2_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_plate3_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_plate4_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_plate5_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|under_cover_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_cover_r_00"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_cover_r_01"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_cover_r_02"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_cover_r_03"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_cover_r_04"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_under_cover_r_05"
+  ],
+  [
+   "mortar",
+   "hatch_r|end_pin_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|end_pin_cap_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_leaf00_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_washer_leaf00_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_leaf01_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_washer_leaf01_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket00_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket01_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_leaf10_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_washer_leaf10_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_leaf11_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_washer_leaf11_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket10_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket11_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_leaf20_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_washer_leaf20_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_leaf21_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_washer_leaf21_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket20_r"
+  ],
+  [
+   "mortar",
+   "hinge_base|bolt_bracket21_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_top0_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_top1_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_top2_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_top3_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_top4_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_top5_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_top6_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_top7_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_top8_r"
+  ],
+  [
+   "mortar",
+   "hatch_r|bolt_top9_r"
+  ],
+  [
+   "mortar",
+   "stowed|st_disc"
+  ],
+  [
+   "mortar",
+   "stowed|st_disc_hub"
+  ],
+  [
+   "mortar",
+   "stowed|st_cheek_l"
+  ],
+  [
+   "mortar",
+   "stowed|st_cheek_r"
+  ],
+  [
+   "mortar",
+   "stowed|st_trunnion_l"
+  ],
+  [
+   "mortar",
+   "stowed|st_trunnion_r"
+  ],
+  [
+   "mortar",
+   "stowed|st_cheek_tie_front"
+  ],
+  [
+   "mortar",
+   "stowed|st_cheek_tie_rear"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_axle"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_ear-8"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_ear+3"
+  ],
+  [
+   "mortar",
+   "stowed|st_gear_arm"
+  ],
+  [
+   "mortar",
+   "stowed|st_gear_box"
+  ],
+  [
+   "mortar",
+   "stowed|st_wheel_top_shaft"
+  ],
+  [
+   "mortar",
+   "stowed|st_wheel_top"
+  ],
+  [
+   "mortar",
+   "stowed|st_wheel_top_spoke_bar0"
+  ],
+  [
+   "mortar",
+   "stowed|st_wheel_top_spoke_bar1"
+  ],
+  [
+   "mortar",
+   "stowed|st_wheel_top_hub"
+  ],
+  [
+   "mortar",
+   "stowed|st_wheel_side_shaft"
+  ],
+  [
+   "mortar",
+   "stowed|st_wheel_side"
+  ],
+  [
+   "mortar",
+   "stowed|st_wheel_side_spoke_bar0"
+  ],
+  [
+   "mortar",
+   "stowed|st_wheel_side_spoke_bar1"
+  ],
+  [
+   "mortar",
+   "stowed|st_wheel_side_hub"
+  ],
+  [
+   "mortar",
+   "stowed|st_step_deck"
+  ],
+  [
+   "mortar",
+   "stowed|st_step_box"
+  ],
+  [
+   "mortar",
+   "stowed|st_step_post205"
+  ],
+  [
+   "mortar",
+   "stowed|st_step_post229"
+  ],
+  [
+   "mortar",
+   "stowed|st_step_post_in"
+  ],
+  [
+   "mortar",
+   "stowed|st_step_tail"
+  ],
+  [
+   "mortar",
+   "stowed|st_step_tail_arm"
+  ],
+  [
+   "mortar",
+   "stowed|st_canister"
+  ],
+  [
+   "mortar",
+   "stowed|st_canister_cap"
+  ],
+  [
+   "mortar",
+   "stowed|st_cheek_foot_l"
+  ],
+  [
+   "mortar",
+   "stowed|st_cheek_foot_r"
+  ],
+  [
+   "mortar",
+   "stowed|st_trun_nut_l"
+  ],
+  [
+   "mortar",
+   "stowed|st_gear_cover"
+  ],
+  [
+   "mortar",
+   "stowed|st_gear_boss"
+  ],
+  [
+   "mortar",
+   "stowed|st_gear_neck"
+  ],
+  [
+   "mortar",
+   "stowed|st_gear_bearing"
+  ],
+  [
+   "mortar",
+   "stowed|st_gear_arm_rib"
+  ],
+  [
+   "mortar",
+   "stowed|st_wheel_side_boss"
+  ],
+  [
+   "mortar",
+   "stowed|st_stepbox_lid"
+  ],
+  [
+   "mortar",
+   "stowed|st_canister_strap"
+  ],
+  [
+   "mortar",
+   "stowed|st_canister_latch"
+  ],
+  [
+   "mortar",
+   "stowed|st_breech"
+  ],
+  [
+   "mortar",
+   "stowed|st_breech_plate"
+  ],
+  [
+   "mortar",
+   "stowed|st_breech_top"
+  ],
+  [
+   "mortar",
+   "stowed|st_breech_cheek_rear"
+  ],
+  [
+   "mortar",
+   "stowed|st_breech_cheek_front"
+  ],
+  [
+   "mortar",
+   "stowed|st_breech_box"
+  ],
+  [
+   "mortar",
+   "stowed|st_cradle_block"
+  ],
+  [
+   "mortar",
+   "stowed|st_cradle_sleeve"
+  ],
+  [
+   "mortar",
+   "stowed|st_buffer_cross"
+  ],
+  [
+   "mortar",
+   "stowed|st_buffer_cap0"
+  ],
+  [
+   "mortar",
+   "stowed|st_buffer_ear0"
+  ],
+  [
+   "mortar",
+   "stowed|st_buffer_cap1"
+  ],
+  [
+   "mortar",
+   "stowed|st_buffer_ear1"
+  ],
+  [
+   "mortar",
+   "stowed|st_recoil_cyl0"
+  ],
+  [
+   "mortar",
+   "stowed|st_recoil_rod_tube0"
+  ],
+  [
+   "mortar",
+   "stowed|st_recoil_cyl1"
+  ],
+  [
+   "mortar",
+   "stowed|st_recoil_rod_tube1"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_post"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_head"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_eye_tube"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_lens_tube"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_cable"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_lug"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_pin"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_lug_arm"
+  ],
+  [
+   "mortar",
+   "stowed|st_breech_cap"
+  ],
+  [
+   "mortar",
+   "stowed|st_breech_cap_ring"
+  ],
+  [
+   "mortar",
+   "stowed|st_breech_selector"
+  ],
+  [
+   "mortar",
+   "stowed|st_box_lid"
+  ],
+  [
+   "mortar",
+   "stowed|st_box_hinge"
+  ],
+  [
+   "mortar",
+   "stowed|st_sleeve_band"
+  ],
+  [
+   "mortar",
+   "stowed|st_sleeve_flange"
+  ],
+  [
+   "mortar",
+   "stowed|st_sleeve_clamp"
+  ],
+  [
+   "mortar",
+   "stowed|st_recoil_gland0"
+  ],
+  [
+   "mortar",
+   "stowed|st_recoil_gland1"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_dovetail"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_dovetail_top"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_post_collar"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_frame_a"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_frame_b"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_frame_c"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_frame_d"
+  ],
+  [
+   "mortar",
+   "stowed|st_glass_sight_screen"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_diopter_grip"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_diopter_lip_a"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_diopter_lip_b"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_eyecup"
+  ],
+  [
+   "mortar",
+   "stowed|st_glass_eyepiece"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_lens_ring"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_hood_tube"
+  ],
+  [
+   "mortar",
+   "stowed|st_glass_objective"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_knob_az_grip"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_knob_az_lip_a"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_knob_az_lip_b"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_knob_el_grip"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_knob_el_lip_a"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_knob_el_lip_b"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_knob_small_grip"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_knob_small_lip_a"
+  ],
+  [
+   "mortar",
+   "stowed|st_sight_knob_small_lip_b"
+  ],
+  [
+   "mortar",
+   "stowed|st_barrel_collar"
+  ],
+  [
+   "mortar",
+   "stowed|st_barrel_tube"
+  ],
+  [
+   "mortar",
+   "stowed|st_barrel_band"
+  ],
+  [
+   "mortar",
+   "stowed|st_muzzle_bell"
+  ],
+  [
+   "mortar",
+   "stowed|st_band_ear_a"
+  ],
+  [
+   "mortar",
+   "stowed|st_band_ear_b"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_foot"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_cylinder"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_gland"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_rod"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_collar"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_fork_link0"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_fork_link1"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_fork_base"
+  ],
+  [
+   "mortar",
+   "stowed|st_strut_band"
+  ],
+  [
+   "roof",
+   "mg_rail|ring_rail"
+  ],
+  [
+   "roof",
+   "mg_rail|ring_stop0"
+  ],
+  [
+   "roof",
+   "mg_rail|ring_stop1"
+  ],
+  [
+   "roof",
+   "mg_rail|bolt_rail0"
+  ],
+  [
+   "roof",
+   "mg_rail|bolt_rail1"
+  ],
+  [
+   "roof",
+   "mg_rail|bolt_rail2"
+  ],
+  [
+   "roof",
+   "mg_rail|bolt_rail3"
+  ],
+  [
+   "roof",
+   "mg_rail|bolt_rail4"
+  ],
+  [
+   "roof",
+   "mg_rail|bolt_rail5"
+  ],
+  [
+   "roof",
+   "mg_rail|bolt_rail6"
+  ],
+  [
+   "roof",
+   "mg_rail|bolt_rail7"
+  ],
+  [
+   "roof",
+   "mg_rail|bolt_rail8"
+  ],
+  [
+   "roof",
+   "mg_rail|bolt_rail9"
+  ],
+  [
+   "roof",
+   "mg_turret|shoe"
+  ],
+  [
+   "roof",
+   "mg_turret|shoe_lip"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_shoe00"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_shoe01"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_shoe10"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_shoe11"
+  ],
+  [
+   "roof",
+   "mg_turret|shoe_lock_bar_0"
+  ],
+  [
+   "roof",
+   "mg_turret|shoe_lock_ball"
+  ],
+  [
+   "roof",
+   "mg_turret|mount_post"
+  ],
+  [
+   "roof",
+   "mg_turret|swing_base"
+  ],
+  [
+   "roof",
+   "mg_turret|swing_box"
+  ],
+  [
+   "roof",
+   "mg_turret|swing_cap"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_swing_cap0"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_swing_cap1"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_swing_cap2"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_swing_cap3"
+  ],
+  [
+   "roof",
+   "mg_turret|swing_pivot"
+  ],
+  [
+   "roof",
+   "mg_turret|swing_side_plate"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_swing_side0"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_swing_side1"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_swing_side2"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_swing_side3"
+  ],
+  [
+   "roof",
+   "mg_turret|clamp_rod"
+  ],
+  [
+   "roof",
+   "mg_turret|clamp_knob_grip"
+  ],
+  [
+   "roof",
+   "mg_turret|clamp_knob_lip_a"
+  ],
+  [
+   "roof",
+   "mg_turret|clamp_knob_lip_b"
+  ],
+  [
+   "roof",
+   "mg_turret|swing_lever_bar_0"
+  ],
+  [
+   "roof",
+   "mg_turret|swing_lever_bar_1"
+  ],
+  [
+   "roof",
+   "mg_turret|swing_lever_ball"
+  ],
+  [
+   "roof",
+   "mg_turret|mount_arm"
+  ],
+  [
+   "roof",
+   "mg_turret|arm_gusset"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_arm00"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_arm01"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_arm10"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_arm11"
+  ],
+  [
+   "roof",
+   "mg_turret|front_sleeve"
+  ],
+  [
+   "roof",
+   "mg_turret|front_cap"
+  ],
+  [
+   "roof",
+   "mg_turret|spindle"
+  ],
+  [
+   "roof",
+   "mg_turret|spindle_collar"
+  ],
+  [
+   "roof",
+   "mg_turret|sleeve_lock_bar_0"
+  ],
+  [
+   "roof",
+   "mg_turret|sleeve_lock_ball"
+  ],
+  [
+   "roof",
+   "mg_turret|yoke_base"
+  ],
+  [
+   "roof",
+   "mg_turret|yoke_cheek0"
+  ],
+  [
+   "roof",
+   "mg_turret|yoke_cheek1"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_yoke0"
+  ],
+  [
+   "roof",
+   "mg_turret|bolt_yoke1"
+  ],
+  [
+   "roof",
+   "mg_turret|yoke_pin"
+  ],
+  [
+   "roof",
+   "mg_turret|yoke_pin_head"
+  ],
+  [
+   "roof",
+   "mg_turret|yoke_pin_lock"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_box"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_box_rim"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_box_lid"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_box_press0"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_box_press1"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_box_press2"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_box_latch"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_box_handle_0"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_box_handle_1"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_box_handle_2"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_tray"
+  ],
+  [
+   "roof",
+   "mg_gun|ammo_tray_side"
+  ],
+  [
+   "roof",
+   "mg_gun|bolt_tray0"
+  ],
+  [
+   "roof",
+   "mg_gun|bolt_tray1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_base_l"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_l0"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_l1"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_l2"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_l3"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_l4"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_l5"
+  ],
+  [
+   "roof",
+   "smoke|launcher_junction_l"
+  ],
+  [
+   "roof",
+   "smoke|bolt_junction_l"
+  ],
+  [
+   "roof",
+   "smoke|launcher_base_r"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_r0"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_r1"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_r2"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_r3"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_r4"
+  ],
+  [
+   "roof",
+   "smoke|bolt_launcher_r5"
+  ],
+  [
+   "roof",
+   "smoke|launcher_junction_r"
+  ],
+  [
+   "roof",
+   "smoke|bolt_junction_r"
+  ],
+  [
+   "roof",
+   "smoke|mortar_tube_l0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_breech_l0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_contact_l0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_lip_l0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_clamp_l0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_grenade_l0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_saddle_l0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_shoe_l0"
+  ],
+  [
+   "roof",
+   "smoke|wire_l0_0"
+  ],
+  [
+   "roof",
+   "smoke|wire_l0_1"
+  ],
+  [
+   "roof",
+   "smoke|mortar_tube_l1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_breech_l1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_contact_l1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_lip_l1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_clamp_l1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_grenade_l1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_saddle_l1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_shoe_l1"
+  ],
+  [
+   "roof",
+   "smoke|wire_l1_0"
+  ],
+  [
+   "roof",
+   "smoke|wire_l1_1"
+  ],
+  [
+   "roof",
+   "smoke|mortar_tube_l2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_breech_l2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_contact_l2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_lip_l2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_clamp_l2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_grenade_l2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_saddle_l2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_shoe_l2"
+  ],
+  [
+   "roof",
+   "smoke|wire_l2_0"
+  ],
+  [
+   "roof",
+   "smoke|wire_l2_1"
+  ],
+  [
+   "roof",
+   "smoke|mortar_tube_l3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_breech_l3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_contact_l3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_lip_l3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_clamp_l3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_grenade_l3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_saddle_l3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_shoe_l3"
+  ],
+  [
+   "roof",
+   "smoke|wire_l3_0"
+  ],
+  [
+   "roof",
+   "smoke|wire_l3_1"
+  ],
+  [
+   "roof",
+   "smoke|mortar_tube_r0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_breech_r0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_contact_r0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_lip_r0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_clamp_r0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_grenade_r0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_saddle_r0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_shoe_r0"
+  ],
+  [
+   "roof",
+   "smoke|wire_r0_0"
+  ],
+  [
+   "roof",
+   "smoke|wire_r0_1"
+  ],
+  [
+   "roof",
+   "smoke|mortar_tube_r1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_breech_r1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_contact_r1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_lip_r1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_clamp_r1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_grenade_r1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_saddle_r1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_shoe_r1"
+  ],
+  [
+   "roof",
+   "smoke|wire_r1_0"
+  ],
+  [
+   "roof",
+   "smoke|wire_r1_1"
+  ],
+  [
+   "roof",
+   "smoke|mortar_tube_r2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_breech_r2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_contact_r2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_lip_r2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_clamp_r2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_grenade_r2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_saddle_r2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_shoe_r2"
+  ],
+  [
+   "roof",
+   "smoke|wire_r2_0"
+  ],
+  [
+   "roof",
+   "smoke|wire_r2_1"
+  ],
+  [
+   "roof",
+   "smoke|mortar_tube_r3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_breech_r3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_contact_r3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_lip_r3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_clamp_r3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_grenade_r3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_saddle_r3"
+  ],
+  [
+   "roof",
+   "smoke|launcher_shoe_r3"
+  ],
+  [
+   "roof",
+   "smoke|wire_r3_0"
+  ],
+  [
+   "roof",
+   "smoke|wire_r3_1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_brace_l_bar_0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_brace_l_bar_1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_brace_l_bar_2"
+  ],
+  [
+   "roof",
+   "smoke|launcher_brace_r_bar_0"
+  ],
+  [
+   "roof",
+   "smoke|launcher_brace_r_bar_1"
+  ],
+  [
+   "roof",
+   "smoke|launcher_brace_r_bar_2"
+  ],
+  [
+   "stowage",
+   "stow|corner_base_l"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cl00_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_l00"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_l00"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cl01_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_l01"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_l01"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cl02_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_l02"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_l02"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cl10_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_l10"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_l10"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cl11_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_l11"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_l11"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cl12_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_l12"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_l12"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cl20_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_l20"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_l20"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cl21_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_l21"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_l21"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cl22_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_l22"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_l22"
+  ],
+  [
+   "stowage",
+   "stow|corner_post0_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_post0_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_foot0_l"
+  ],
+  [
+   "stowage",
+   "stow|corner_post1_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_post1_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_foot1_l"
+  ],
+  [
+   "stowage",
+   "stow|corner_post2_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_post2_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_foot2_l"
+  ],
+  [
+   "stowage",
+   "stow|corner_post3_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_post3_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_foot3_l"
+  ],
+  [
+   "stowage",
+   "stow|corner_side0_l"
+  ],
+  [
+   "stowage",
+   "stow|corner_side1_l"
+  ],
+  [
+   "stowage",
+   "stow|corner_end0_l"
+  ],
+  [
+   "stowage",
+   "stow|corner_end1_l"
+  ],
+  [
+   "stowage",
+   "stow|corner_wall0_l"
+  ],
+  [
+   "stowage",
+   "stow|corner_wall1_l"
+  ],
+  [
+   "stowage",
+   "stow|corner_buckle_l"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_l0"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_l0"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_l0"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_l0"
+  ],
+  [
+   "stowage",
+   "stow|round_sl0_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sl0_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_l1"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_l1"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_l1"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_l1"
+  ],
+  [
+   "stowage",
+   "stow|round_sl1_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sl1_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_l2"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_l2"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_l2"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_l2"
+  ],
+  [
+   "stowage",
+   "stow|round_sl2_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sl2_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_l3"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_l3"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_l3"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_l3"
+  ],
+  [
+   "stowage",
+   "stow|round_sl3_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sl3_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_l4"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_l4"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_l4"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_l4"
+  ],
+  [
+   "stowage",
+   "stow|round_sl4_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sl4_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_l5"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_l5"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_l5"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_l5"
+  ],
+  [
+   "stowage",
+   "stow|round_sl5_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sl5_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_l6"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_l6"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_l6"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_l6"
+  ],
+  [
+   "stowage",
+   "stow|round_sl6_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sl6_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_l7"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_l7"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_l7"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_l7"
+  ],
+  [
+   "stowage",
+   "stow|round_sl7_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sl7_fuze"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat00_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat01_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat02_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_post0_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_post_in0_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_top0_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_foot0_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack00_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack01_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack02_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack_top0_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat10_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat11_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat12_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_post1_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_post_in1_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_top1_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_foot1_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack10_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack11_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack12_l"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack_top1_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_tie0_l"
+  ],
+  [
+   "stowage",
+   "stow|rack_tie1_l"
+  ],
+  [
+   "stowage",
+   "stow|corner_base_r"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cr00_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_r00"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_r00"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cr01_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_r01"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_r01"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cr02_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_r02"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_r02"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cr10_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_r10"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_r10"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cr11_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_r11"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_r11"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cr12_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_r12"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_r12"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cr20_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_r20"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_r20"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cr21_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_r21"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_r21"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_primer"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_boom"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_charge"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_fin0"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_fin1"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_fin2"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_fin3"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_fin4"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_fin5"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_fin6"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_fin7"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_body"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_band"
+  ],
+  [
+   "stowage",
+   "stow|round_cr22_fuze"
+  ],
+  [
+   "stowage",
+   "stow|corner_socket_r22"
+  ],
+  [
+   "stowage",
+   "stow|corner_clip_r22"
+  ],
+  [
+   "stowage",
+   "stow|corner_post0_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_post0_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_foot0_r"
+  ],
+  [
+   "stowage",
+   "stow|corner_post1_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_post1_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_foot1_r"
+  ],
+  [
+   "stowage",
+   "stow|corner_post2_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_post2_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_foot2_r"
+  ],
+  [
+   "stowage",
+   "stow|corner_post3_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_post3_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_corner_foot3_r"
+  ],
+  [
+   "stowage",
+   "stow|corner_side0_r"
+  ],
+  [
+   "stowage",
+   "stow|corner_side1_r"
+  ],
+  [
+   "stowage",
+   "stow|corner_end0_r"
+  ],
+  [
+   "stowage",
+   "stow|corner_end1_r"
+  ],
+  [
+   "stowage",
+   "stow|corner_wall0_r"
+  ],
+  [
+   "stowage",
+   "stow|corner_wall1_r"
+  ],
+  [
+   "stowage",
+   "stow|corner_buckle_r"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_r0"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_r0"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_r0"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_r0"
+  ],
+  [
+   "stowage",
+   "stow|round_sr0_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sr0_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_r1"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_r1"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_r1"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_r1"
+  ],
+  [
+   "stowage",
+   "stow|round_sr1_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sr1_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_r2"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_r2"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_r2"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_r2"
+  ],
+  [
+   "stowage",
+   "stow|round_sr2_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sr2_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_r3"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_r3"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_r3"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_r3"
+  ],
+  [
+   "stowage",
+   "stow|round_sr3_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sr3_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_r4"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_r4"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_r4"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_r4"
+  ],
+  [
+   "stowage",
+   "stow|round_sr4_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sr4_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_r5"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_r5"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_r5"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_r5"
+  ],
+  [
+   "stowage",
+   "stow|round_sr5_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sr5_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_r6"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_r6"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_r6"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_r6"
+  ],
+  [
+   "stowage",
+   "stow|round_sr6_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sr6_fuze"
+  ],
+  [
+   "stowage",
+   "stow|ammo_tube_r7"
+  ],
+  [
+   "stowage",
+   "stow|ammo_collar_r7"
+  ],
+  [
+   "stowage",
+   "stow|ammo_foot_r7"
+  ],
+  [
+   "stowage",
+   "stow|ammo_cap_r7"
+  ],
+  [
+   "stowage",
+   "stow|round_sr7_body"
+  ],
+  [
+   "stowage",
+   "stow|round_sr7_fuze"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat00_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat01_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat02_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_post0_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_post_in0_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_top0_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_foot0_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack00_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack01_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack02_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack_top0_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat10_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat11_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_slat12_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_post1_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_post_in1_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_top1_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_foot1_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack10_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack11_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack12_r"
+  ],
+  [
+   "stowage",
+   "stow|bolt_rack_top1_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_tie0_r"
+  ],
+  [
+   "stowage",
+   "stow|rack_tie1_r"
+  ]
+ ],
+ "copy": {
+  "stow|round_cl01_primer": "stow|round_cl00_primer",
+  "stow|round_cl02_primer": "stow|round_cl00_primer",
+  "stow|round_cl10_primer": "stow|round_cl00_primer",
+  "stow|round_cl11_primer": "stow|round_cl00_primer",
+  "stow|round_cl12_primer": "stow|round_cl00_primer",
+  "stow|round_cl20_primer": "stow|round_cl00_primer",
+  "stow|round_cl21_primer": "stow|round_cl00_primer",
+  "stow|round_cl22_primer": "stow|round_cl00_primer",
+  "stow|round_cr00_primer": "stow|round_cl00_primer",
+  "stow|round_cr01_primer": "stow|round_cl00_primer",
+  "stow|round_cr02_primer": "stow|round_cl00_primer",
+  "stow|round_cr10_primer": "stow|round_cl00_primer",
+  "stow|round_cr11_primer": "stow|round_cl00_primer",
+  "stow|round_cr12_primer": "stow|round_cl00_primer",
+  "stow|round_cr20_primer": "stow|round_cl00_primer",
+  "stow|round_cr21_primer": "stow|round_cl00_primer",
+  "stow|round_cr22_primer": "stow|round_cl00_primer",
+  "stow|round_cl01_boom": "stow|round_cl00_boom",
+  "stow|round_cl02_boom": "stow|round_cl00_boom",
+  "stow|round_cl10_boom": "stow|round_cl00_boom",
+  "stow|round_cl11_boom": "stow|round_cl00_boom",
+  "stow|round_cl12_boom": "stow|round_cl00_boom",
+  "stow|round_cl20_boom": "stow|round_cl00_boom",
+  "stow|round_cl21_boom": "stow|round_cl00_boom",
+  "stow|round_cl22_boom": "stow|round_cl00_boom",
+  "stow|round_cr00_boom": "stow|round_cl00_boom",
+  "stow|round_cr01_boom": "stow|round_cl00_boom",
+  "stow|round_cr02_boom": "stow|round_cl00_boom",
+  "stow|round_cr10_boom": "stow|round_cl00_boom",
+  "stow|round_cr11_boom": "stow|round_cl00_boom",
+  "stow|round_cr12_boom": "stow|round_cl00_boom",
+  "stow|round_cr20_boom": "stow|round_cl00_boom",
+  "stow|round_cr21_boom": "stow|round_cl00_boom",
+  "stow|round_cr22_boom": "stow|round_cl00_boom",
+  "stow|round_cl01_charge": "stow|round_cl00_charge",
+  "stow|round_cl02_charge": "stow|round_cl00_charge",
+  "stow|round_cl10_charge": "stow|round_cl00_charge",
+  "stow|round_cl11_charge": "stow|round_cl00_charge",
+  "stow|round_cl12_charge": "stow|round_cl00_charge",
+  "stow|round_cl20_charge": "stow|round_cl00_charge",
+  "stow|round_cl21_charge": "stow|round_cl00_charge",
+  "stow|round_cl22_charge": "stow|round_cl00_charge",
+  "stow|round_cr00_charge": "stow|round_cl00_charge",
+  "stow|round_cr01_charge": "stow|round_cl00_charge",
+  "stow|round_cr02_charge": "stow|round_cl00_charge",
+  "stow|round_cr10_charge": "stow|round_cl00_charge",
+  "stow|round_cr11_charge": "stow|round_cl00_charge",
+  "stow|round_cr12_charge": "stow|round_cl00_charge",
+  "stow|round_cr20_charge": "stow|round_cl00_charge",
+  "stow|round_cr21_charge": "stow|round_cl00_charge",
+  "stow|round_cr22_charge": "stow|round_cl00_charge",
+  "stow|round_cl01_fin0": "stow|round_cl00_fin0",
+  "stow|round_cl02_fin0": "stow|round_cl00_fin0",
+  "stow|round_cl10_fin0": "stow|round_cl00_fin0",
+  "stow|round_cl11_fin0": "stow|round_cl00_fin0",
+  "stow|round_cl12_fin0": "stow|round_cl00_fin0",
+  "stow|round_cl20_fin0": "stow|round_cl00_fin0",
+  "stow|round_cl21_fin0": "stow|round_cl00_fin0",
+  "stow|round_cl22_fin0": "stow|round_cl00_fin0",
+  "stow|round_cr00_fin0": "stow|round_cl00_fin0",
+  "stow|round_cr01_fin0": "stow|round_cl00_fin0",
+  "stow|round_cr02_fin0": "stow|round_cl00_fin0",
+  "stow|round_cr10_fin0": "stow|round_cl00_fin0",
+  "stow|round_cr11_fin0": "stow|round_cl00_fin0",
+  "stow|round_cr12_fin0": "stow|round_cl00_fin0",
+  "stow|round_cr20_fin0": "stow|round_cl00_fin0",
+  "stow|round_cr21_fin0": "stow|round_cl00_fin0",
+  "stow|round_cr22_fin0": "stow|round_cl00_fin0",
+  "stow|round_cl01_fin1": "stow|round_cl00_fin1",
+  "stow|round_cl02_fin1": "stow|round_cl00_fin1",
+  "stow|round_cl10_fin1": "stow|round_cl00_fin1",
+  "stow|round_cl11_fin1": "stow|round_cl00_fin1",
+  "stow|round_cl12_fin1": "stow|round_cl00_fin1",
+  "stow|round_cl20_fin1": "stow|round_cl00_fin1",
+  "stow|round_cl21_fin1": "stow|round_cl00_fin1",
+  "stow|round_cl22_fin1": "stow|round_cl00_fin1",
+  "stow|round_cr00_fin1": "stow|round_cl00_fin1",
+  "stow|round_cr01_fin1": "stow|round_cl00_fin1",
+  "stow|round_cr02_fin1": "stow|round_cl00_fin1",
+  "stow|round_cr10_fin1": "stow|round_cl00_fin1",
+  "stow|round_cr11_fin1": "stow|round_cl00_fin1",
+  "stow|round_cr12_fin1": "stow|round_cl00_fin1",
+  "stow|round_cr20_fin1": "stow|round_cl00_fin1",
+  "stow|round_cr21_fin1": "stow|round_cl00_fin1",
+  "stow|round_cr22_fin1": "stow|round_cl00_fin1",
+  "stow|round_cl01_fin2": "stow|round_cl00_fin2",
+  "stow|round_cl02_fin2": "stow|round_cl00_fin2",
+  "stow|round_cl10_fin2": "stow|round_cl00_fin2",
+  "stow|round_cl11_fin2": "stow|round_cl00_fin2",
+  "stow|round_cl12_fin2": "stow|round_cl00_fin2",
+  "stow|round_cl20_fin2": "stow|round_cl00_fin2",
+  "stow|round_cl21_fin2": "stow|round_cl00_fin2",
+  "stow|round_cl22_fin2": "stow|round_cl00_fin2",
+  "stow|round_cr00_fin2": "stow|round_cl00_fin2",
+  "stow|round_cr01_fin2": "stow|round_cl00_fin2",
+  "stow|round_cr02_fin2": "stow|round_cl00_fin2",
+  "stow|round_cr10_fin2": "stow|round_cl00_fin2",
+  "stow|round_cr11_fin2": "stow|round_cl00_fin2",
+  "stow|round_cr12_fin2": "stow|round_cl00_fin2",
+  "stow|round_cr20_fin2": "stow|round_cl00_fin2",
+  "stow|round_cr21_fin2": "stow|round_cl00_fin2",
+  "stow|round_cr22_fin2": "stow|round_cl00_fin2",
+  "stow|round_cl01_fin3": "stow|round_cl00_fin3",
+  "stow|round_cl02_fin3": "stow|round_cl00_fin3",
+  "stow|round_cl10_fin3": "stow|round_cl00_fin3",
+  "stow|round_cl11_fin3": "stow|round_cl00_fin3",
+  "stow|round_cl12_fin3": "stow|round_cl00_fin3",
+  "stow|round_cl20_fin3": "stow|round_cl00_fin3",
+  "stow|round_cl21_fin3": "stow|round_cl00_fin3",
+  "stow|round_cl22_fin3": "stow|round_cl00_fin3",
+  "stow|round_cr00_fin3": "stow|round_cl00_fin3",
+  "stow|round_cr01_fin3": "stow|round_cl00_fin3",
+  "stow|round_cr02_fin3": "stow|round_cl00_fin3",
+  "stow|round_cr10_fin3": "stow|round_cl00_fin3",
+  "stow|round_cr11_fin3": "stow|round_cl00_fin3",
+  "stow|round_cr12_fin3": "stow|round_cl00_fin3",
+  "stow|round_cr20_fin3": "stow|round_cl00_fin3",
+  "stow|round_cr21_fin3": "stow|round_cl00_fin3",
+  "stow|round_cr22_fin3": "stow|round_cl00_fin3",
+  "stow|round_cl01_fin4": "stow|round_cl00_fin4",
+  "stow|round_cl02_fin4": "stow|round_cl00_fin4",
+  "stow|round_cl10_fin4": "stow|round_cl00_fin4",
+  "stow|round_cl11_fin4": "stow|round_cl00_fin4",
+  "stow|round_cl12_fin4": "stow|round_cl00_fin4",
+  "stow|round_cl20_fin4": "stow|round_cl00_fin4",
+  "stow|round_cl21_fin4": "stow|round_cl00_fin4",
+  "stow|round_cl22_fin4": "stow|round_cl00_fin4",
+  "stow|round_cr00_fin4": "stow|round_cl00_fin4",
+  "stow|round_cr01_fin4": "stow|round_cl00_fin4",
+  "stow|round_cr02_fin4": "stow|round_cl00_fin4",
+  "stow|round_cr10_fin4": "stow|round_cl00_fin4",
+  "stow|round_cr11_fin4": "stow|round_cl00_fin4",
+  "stow|round_cr12_fin4": "stow|round_cl00_fin4",
+  "stow|round_cr20_fin4": "stow|round_cl00_fin4",
+  "stow|round_cr21_fin4": "stow|round_cl00_fin4",
+  "stow|round_cr22_fin4": "stow|round_cl00_fin4",
+  "stow|round_cl01_fin5": "stow|round_cl00_fin5",
+  "stow|round_cl02_fin5": "stow|round_cl00_fin5",
+  "stow|round_cl10_fin5": "stow|round_cl00_fin5",
+  "stow|round_cl11_fin5": "stow|round_cl00_fin5",
+  "stow|round_cl12_fin5": "stow|round_cl00_fin5",
+  "stow|round_cl20_fin5": "stow|round_cl00_fin5",
+  "stow|round_cl21_fin5": "stow|round_cl00_fin5",
+  "stow|round_cl22_fin5": "stow|round_cl00_fin5",
+  "stow|round_cr00_fin5": "stow|round_cl00_fin5",
+  "stow|round_cr01_fin5": "stow|round_cl00_fin5",
+  "stow|round_cr02_fin5": "stow|round_cl00_fin5",
+  "stow|round_cr10_fin5": "stow|round_cl00_fin5",
+  "stow|round_cr11_fin5": "stow|round_cl00_fin5",
+  "stow|round_cr12_fin5": "stow|round_cl00_fin5",
+  "stow|round_cr20_fin5": "stow|round_cl00_fin5",
+  "stow|round_cr21_fin5": "stow|round_cl00_fin5",
+  "stow|round_cr22_fin5": "stow|round_cl00_fin5",
+  "stow|round_cl01_fin6": "stow|round_cl00_fin6",
+  "stow|round_cl02_fin6": "stow|round_cl00_fin6",
+  "stow|round_cl10_fin6": "stow|round_cl00_fin6",
+  "stow|round_cl11_fin6": "stow|round_cl00_fin6",
+  "stow|round_cl12_fin6": "stow|round_cl00_fin6",
+  "stow|round_cl20_fin6": "stow|round_cl00_fin6",
+  "stow|round_cl21_fin6": "stow|round_cl00_fin6",
+  "stow|round_cl22_fin6": "stow|round_cl00_fin6",
+  "stow|round_cr00_fin6": "stow|round_cl00_fin6",
+  "stow|round_cr01_fin6": "stow|round_cl00_fin6",
+  "stow|round_cr02_fin6": "stow|round_cl00_fin6",
+  "stow|round_cr10_fin6": "stow|round_cl00_fin6",
+  "stow|round_cr11_fin6": "stow|round_cl00_fin6",
+  "stow|round_cr12_fin6": "stow|round_cl00_fin6",
+  "stow|round_cr20_fin6": "stow|round_cl00_fin6",
+  "stow|round_cr21_fin6": "stow|round_cl00_fin6",
+  "stow|round_cr22_fin6": "stow|round_cl00_fin6",
+  "stow|round_cl01_fin7": "stow|round_cl00_fin7",
+  "stow|round_cl02_fin7": "stow|round_cl00_fin7",
+  "stow|round_cl10_fin7": "stow|round_cl00_fin7",
+  "stow|round_cl11_fin7": "stow|round_cl00_fin7",
+  "stow|round_cl12_fin7": "stow|round_cl00_fin7",
+  "stow|round_cl20_fin7": "stow|round_cl00_fin7",
+  "stow|round_cl21_fin7": "stow|round_cl00_fin7",
+  "stow|round_cl22_fin7": "stow|round_cl00_fin7",
+  "stow|round_cr00_fin7": "stow|round_cl00_fin7",
+  "stow|round_cr01_fin7": "stow|round_cl00_fin7",
+  "stow|round_cr02_fin7": "stow|round_cl00_fin7",
+  "stow|round_cr10_fin7": "stow|round_cl00_fin7",
+  "stow|round_cr11_fin7": "stow|round_cl00_fin7",
+  "stow|round_cr12_fin7": "stow|round_cl00_fin7",
+  "stow|round_cr20_fin7": "stow|round_cl00_fin7",
+  "stow|round_cr21_fin7": "stow|round_cl00_fin7",
+  "stow|round_cr22_fin7": "stow|round_cl00_fin7",
+  "stow|round_cl01_body": "stow|round_cl00_body",
+  "stow|round_cl02_body": "stow|round_cl00_body",
+  "stow|round_cl10_body": "stow|round_cl00_body",
+  "stow|round_cl11_body": "stow|round_cl00_body",
+  "stow|round_cl12_body": "stow|round_cl00_body",
+  "stow|round_cl20_body": "stow|round_cl00_body",
+  "stow|round_cl21_body": "stow|round_cl00_body",
+  "stow|round_cl22_body": "stow|round_cl00_body",
+  "stow|round_cr00_body": "stow|round_cl00_body",
+  "stow|round_cr01_body": "stow|round_cl00_body",
+  "stow|round_cr02_body": "stow|round_cl00_body",
+  "stow|round_cr10_body": "stow|round_cl00_body",
+  "stow|round_cr11_body": "stow|round_cl00_body",
+  "stow|round_cr12_body": "stow|round_cl00_body",
+  "stow|round_cr20_body": "stow|round_cl00_body",
+  "stow|round_cr21_body": "stow|round_cl00_body",
+  "stow|round_cr22_body": "stow|round_cl00_body",
+  "stow|round_cl01_band": "stow|round_cl00_band",
+  "stow|round_cl02_band": "stow|round_cl00_band",
+  "stow|round_cl10_band": "stow|round_cl00_band",
+  "stow|round_cl11_band": "stow|round_cl00_band",
+  "stow|round_cl12_band": "stow|round_cl00_band",
+  "stow|round_cl20_band": "stow|round_cl00_band",
+  "stow|round_cl21_band": "stow|round_cl00_band",
+  "stow|round_cl22_band": "stow|round_cl00_band",
+  "stow|round_cr00_band": "stow|round_cl00_band",
+  "stow|round_cr01_band": "stow|round_cl00_band",
+  "stow|round_cr02_band": "stow|round_cl00_band",
+  "stow|round_cr10_band": "stow|round_cl00_band",
+  "stow|round_cr11_band": "stow|round_cl00_band",
+  "stow|round_cr12_band": "stow|round_cl00_band",
+  "stow|round_cr20_band": "stow|round_cl00_band",
+  "stow|round_cr21_band": "stow|round_cl00_band",
+  "stow|round_cr22_band": "stow|round_cl00_band",
+  "stow|round_cl01_fuze": "stow|round_cl00_fuze",
+  "stow|round_cl02_fuze": "stow|round_cl00_fuze",
+  "stow|round_cl10_fuze": "stow|round_cl00_fuze",
+  "stow|round_cl11_fuze": "stow|round_cl00_fuze",
+  "stow|round_cl12_fuze": "stow|round_cl00_fuze",
+  "stow|round_cl20_fuze": "stow|round_cl00_fuze",
+  "stow|round_cl21_fuze": "stow|round_cl00_fuze",
+  "stow|round_cl22_fuze": "stow|round_cl00_fuze",
+  "stow|round_cr00_fuze": "stow|round_cl00_fuze",
+  "stow|round_cr01_fuze": "stow|round_cl00_fuze",
+  "stow|round_cr02_fuze": "stow|round_cl00_fuze",
+  "stow|round_cr10_fuze": "stow|round_cl00_fuze",
+  "stow|round_cr11_fuze": "stow|round_cl00_fuze",
+  "stow|round_cr12_fuze": "stow|round_cl00_fuze",
+  "stow|round_cr20_fuze": "stow|round_cl00_fuze",
+  "stow|round_cr21_fuze": "stow|round_cl00_fuze",
+  "stow|round_cr22_fuze": "stow|round_cl00_fuze",
+  "stow|round_sl1_body": "stow|round_sl0_body",
+  "stow|round_sl2_body": "stow|round_sl0_body",
+  "stow|round_sl3_body": "stow|round_sl0_body",
+  "stow|round_sl4_body": "stow|round_sl0_body",
+  "stow|round_sl5_body": "stow|round_sl0_body",
+  "stow|round_sl6_body": "stow|round_sl0_body",
+  "stow|round_sl7_body": "stow|round_sl0_body",
+  "stow|round_sr0_body": "stow|round_sl0_body",
+  "stow|round_sr1_body": "stow|round_sl0_body",
+  "stow|round_sr2_body": "stow|round_sl0_body",
+  "stow|round_sr3_body": "stow|round_sl0_body",
+  "stow|round_sr4_body": "stow|round_sl0_body",
+  "stow|round_sr5_body": "stow|round_sl0_body",
+  "stow|round_sr6_body": "stow|round_sl0_body",
+  "stow|round_sr7_body": "stow|round_sl0_body",
+  "stow|round_sl1_fuze": "stow|round_sl0_fuze",
+  "stow|round_sl2_fuze": "stow|round_sl0_fuze",
+  "stow|round_sl3_fuze": "stow|round_sl0_fuze",
+  "stow|round_sl4_fuze": "stow|round_sl0_fuze",
+  "stow|round_sl5_fuze": "stow|round_sl0_fuze",
+  "stow|round_sl6_fuze": "stow|round_sl0_fuze",
+  "stow|round_sl7_fuze": "stow|round_sl0_fuze",
+  "stow|round_sr0_fuze": "stow|round_sl0_fuze",
+  "stow|round_sr1_fuze": "stow|round_sl0_fuze",
+  "stow|round_sr2_fuze": "stow|round_sl0_fuze",
+  "stow|round_sr3_fuze": "stow|round_sl0_fuze",
+  "stow|round_sr4_fuze": "stow|round_sl0_fuze",
+  "stow|round_sr5_fuze": "stow|round_sl0_fuze",
+  "stow|round_sr6_fuze": "stow|round_sl0_fuze",
+  "stow|round_sr7_fuze": "stow|round_sl0_fuze",
+  "mortar_base|bolt_flange_01": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_01": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_02": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_02": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_03": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_03": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_04": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_04": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_05": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_05": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_06": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_06": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_07": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_07": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_08": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_08": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_09": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_09": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_10": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_10": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_11": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_11": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_12": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_12": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_13": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_13": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_14": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_14": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_15": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_15": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_16": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_16": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_17": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_17": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_18": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_18": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_flange_19": "mortar_base|bolt_flange_00",
+  "mortar_base|bolt_washer_flange_19": "mortar_base|bolt_washer_flange_00",
+  "mortar_base|bolt_race_01": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_02": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_03": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_04": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_05": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_06": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_07": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_08": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_09": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_10": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_11": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_12": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_13": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_14": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_15": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_16": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_17": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_18": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_19": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_20": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_21": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_22": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_23": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_24": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_25": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_26": "mortar_base|bolt_race_00",
+  "mortar_base|bolt_race_27": "mortar_base|bolt_race_00",
+  "otocvez|bolt_disc_13": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_14": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_15": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_16": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_17": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_18": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_19": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_20": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_21": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_22": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_23": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_24": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_25": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_26": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_27": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_28": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_29": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_30": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_31": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_32": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_33": "otocvez|bolt_disc_00",
+  "otocvez|bolt_disc_inner_07": "otocvez|bolt_disc_inner_05",
+  "otocvez|bolt_disc_inner_08": "otocvez|bolt_disc_inner_05",
+  "otocvez|bolt_disc_inner_09": "otocvez|bolt_disc_inner_05",
+  "otocvez|bolt_disc_inner_10": "otocvez|bolt_disc_inner_05",
+  "otocvez|bolt_disc_inner_11": "otocvez|bolt_disc_inner_05",
+  "otocvez|bolt_disc_inner_12": "otocvez|bolt_disc_inner_05",
+  "otocvez|bolt_hub_00": "otocvez|bolt_disc_00",
+  "otocvez|bolt_hub_01": "otocvez|bolt_disc_00",
+  "otocvez|bolt_hub_02": "otocvez|bolt_disc_00",
+  "otocvez|bolt_hub_03": "otocvez|bolt_disc_00",
+  "otocvez|bolt_hub_04": "otocvez|bolt_disc_00",
+  "otocvez|bolt_hub_05": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_l0": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_l1": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_l2": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_l3": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_l4": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_l5": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_l6": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_l7": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_l8": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_r0": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_r1": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_r2": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_r3": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_r4": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_r5": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_r6": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_r7": "otocvez|bolt_disc_00",
+  "otocvez|bolt_cheek_r8": "otocvez|bolt_disc_00",
+  "otocvez|bolt_trun_l_01": "otocvez|bolt_trun_l_00",
+  "otocvez|bolt_trun_l_02": "otocvez|bolt_trun_l_00",
+  "otocvez|bolt_trun_l_03": "otocvez|bolt_trun_l_00",
+  "otocvez|bolt_trun_l_04": "otocvez|bolt_trun_l_00",
+  "otocvez|bolt_trun_l_05": "otocvez|bolt_trun_l_00",
+  "otocvez|bolt_trun_r_00": "otocvez|bolt_trun_l_00",
+  "otocvez|bolt_trun_r_01": "otocvez|bolt_trun_l_00",
+  "otocvez|bolt_trun_r_02": "otocvez|bolt_trun_l_00",
+  "otocvez|bolt_trun_r_03": "otocvez|bolt_trun_l_00",
+  "otocvez|bolt_trun_r_04": "otocvez|bolt_trun_l_00",
+  "otocvez|bolt_trun_r_05": "otocvez|bolt_trun_l_00",
+  "otocvez|bolt_tie_front_b0": "otocvez|bolt_tie_front0",
+  "otocvez|bolt_washer_tie_front_b0": "otocvez|bolt_washer_tie_front0",
+  "otocvez|bolt_tie_rear0": "otocvez|bolt_disc_00",
+  "otocvez|bolt_tie_front1": "otocvez|bolt_tie_front0",
+  "otocvez|bolt_washer_tie_front1": "otocvez|bolt_washer_tie_front0",
+  "otocvez|bolt_tie_front_b1": "otocvez|bolt_tie_front0",
+  "otocvez|bolt_washer_tie_front_b1": "otocvez|bolt_washer_tie_front0",
+  "otocvez|bolt_tie_rear1": "otocvez|bolt_disc_00",
+  "otocvez|bolt_gear_cover1": "otocvez|bolt_gear_cover0",
+  "otocvez|bolt_gear_cover2": "otocvez|bolt_gear_cover0",
+  "otocvez|bolt_gear_cover3": "otocvez|bolt_gear_cover0",
+  "otocvez|bolt_gear_arm0": "otocvez|bolt_disc_00",
+  "otocvez|bolt_gear_arm1": "otocvez|bolt_disc_00",
+  "otocvez|bolt_gear_arm2": "otocvez|bolt_disc_00",
+  "otocvez|bolt_deck1": "otocvez|bolt_deck0",
+  "otocvez|bolt_deck2": "otocvez|bolt_deck0",
+  "otocvez|bolt_deck3": "otocvez|bolt_deck0",
+  "otocvez|bolt_deck4": "otocvez|bolt_deck0",
+  "otocvez|bolt_deck5": "otocvez|bolt_deck0",
+  "otocvez|bolt_stepbox_01": "otocvez|bolt_stepbox_00",
+  "otocvez|bolt_stepbox_10": "otocvez|bolt_stepbox_00",
+  "otocvez|bolt_stepbox_11": "otocvez|bolt_stepbox_00",
+  "otocvez|bolt_stepbox_lid1": "otocvez|bolt_stepbox_lid0",
+  "otocvez|bolt_stepbox_lid2": "otocvez|bolt_stepbox_lid0",
+  "otocvez|bolt_stepbox_lid3": "otocvez|bolt_stepbox_lid0",
+  "otochlaven|bolt_breech_plate1": "otochlaven|bolt_breech_plate0",
+  "otochlaven|bolt_washer_breech_plate1": "otochlaven|bolt_washer_breech_plate0",
+  "otochlaven|bolt_breech_plate2": "otochlaven|bolt_breech_plate0",
+  "otochlaven|bolt_washer_breech_plate2": "otochlaven|bolt_washer_breech_plate0",
+  "otochlaven|bolt_breech_plate3": "otochlaven|bolt_breech_plate0",
+  "otochlaven|bolt_washer_breech_plate3": "otochlaven|bolt_washer_breech_plate0",
+  "otochlaven|bolt_box_rear1": "otochlaven|bolt_box_rear0",
+  "otochlaven|bolt_box_rear2": "otochlaven|bolt_box_rear0",
+  "otochlaven|bolt_box_rear3": "otochlaven|bolt_box_rear0",
+  "otochlaven|bolt_box_lid1": "otochlaven|bolt_box_lid0",
+  "otochlaven|bolt_box_lid2": "otochlaven|bolt_box_lid0",
+  "otochlaven|bolt_box_lid3": "otochlaven|bolt_box_lid0",
+  "otochlaven|bolt_breech_side0_1": "otochlaven|bolt_breech_side0_0",
+  "otochlaven|bolt_breech_side0_2": "otochlaven|bolt_breech_side0_0",
+  "otochlaven|bolt_breech_side2_0": "otochlaven|bolt_breech_side0_0",
+  "otochlaven|bolt_breech_side2_1": "otochlaven|bolt_breech_side0_0",
+  "otochlaven|bolt_breech_side2_2": "otochlaven|bolt_breech_side0_0",
+  "otochlaven|bolt_block0": "mortar_base|bolt_flange_00",
+  "otochlaven|bolt_washer_block0": "mortar_base|bolt_washer_flange_00",
+  "otochlaven|bolt_block1": "mortar_base|bolt_flange_00",
+  "otochlaven|bolt_washer_block1": "mortar_base|bolt_washer_flange_00",
+  "otochlaven|bolt_block2": "mortar_base|bolt_flange_00",
+  "otochlaven|bolt_washer_block2": "mortar_base|bolt_washer_flange_00",
+  "otochlaven|bolt_block3": "mortar_base|bolt_flange_00",
+  "otochlaven|bolt_washer_block3": "mortar_base|bolt_washer_flange_00",
+  "otochlaven|bolt_sleeve_end0": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_sleeve_end2": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_sleeve_end4": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_sleeve_end5": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_sleeve_end6": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_sleeve_end7": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_sleeve_end8": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_sleeve_end9": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_sleeve_clamp": "otocvez|bolt_disc_00",
+  "otochlaven|bolt_buffer0_0": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_buffer0_1": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_buffer0_2": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_buffer0_3": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_buffer0_4": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_buffer2_0": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_buffer2_1": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_buffer2_2": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_buffer2_3": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_buffer2_4": "otocvez|bolt_gear_cover0",
+  "otochlaven|bolt_dovetail1": "otochlaven|bolt_dovetail0",
+  "otochlaven|bolt_dovetail2": "otochlaven|bolt_dovetail0",
+  "otochlaven|bolt_dovetail3": "otochlaven|bolt_dovetail0",
+  "otochlaven|bolt_sight_face1": "otochlaven|bolt_sight_face0",
+  "otochlaven|bolt_sight_face2": "otochlaven|bolt_sight_face0",
+  "otochlaven|bolt_sight_face3": "otochlaven|bolt_sight_face0",
+  "recoil|bolt_collar1": "recoil|bolt_collar0",
+  "recoil|bolt_collar2": "recoil|bolt_collar0",
+  "recoil|bolt_collar3": "recoil|bolt_collar0",
+  "recoil|bolt_collar4": "recoil|bolt_collar0",
+  "recoil|bolt_collar5": "recoil|bolt_collar0",
+  "recoil|bolt_collar6": "recoil|bolt_collar0",
+  "recoil|bolt_collar7": "recoil|bolt_collar0",
+  "hatch_l|bolt_under_rim1_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim2_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim3_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim4_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim5_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim6_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim7_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim8_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim9_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim10_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim11_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim_end0_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim_end1_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim_end2_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim_end3_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim_end4_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_rim_end5_l": "hatch_l|bolt_under_rim0_l",
+  "hatch_l|bolt_under_guide01_l": "hatch_l|bolt_under_guide00_l",
+  "hatch_l|bolt_under_guide10_l": "hatch_l|bolt_under_guide00_l",
+  "hatch_l|bolt_under_guide11_l": "hatch_l|bolt_under_guide00_l",
+  "hatch_l|bolt_under_latch1_l": "hatch_l|bolt_under_latch0_l",
+  "hatch_l|bolt_under_bracket1_l": "hatch_l|bolt_under_bracket0_l",
+  "hatch_l|bolt_under_bracket2_l": "hatch_l|bolt_under_bracket0_l",
+  "hatch_l|bolt_under_bracket3_l": "hatch_l|bolt_under_bracket0_l",
+  "hatch_l|bolt_under_bracket4_l": "hatch_l|bolt_under_bracket0_l",
+  "hatch_l|bolt_under_bracket5_l": "hatch_l|bolt_under_bracket0_l",
+  "hatch_l|bolt_leaf00_l": "mortar_base|bolt_flange_00",
+  "hatch_l|bolt_washer_leaf00_l": "mortar_base|bolt_washer_flange_00",
+  "hatch_l|bolt_leaf01_l": "mortar_base|bolt_flange_00",
+  "hatch_l|bolt_washer_leaf01_l": "mortar_base|bolt_washer_flange_00",
+  "hinge_base|bolt_bracket00_l": "otocvez|bolt_disc_00",
+  "hinge_base|bolt_bracket01_l": "otocvez|bolt_disc_00",
+  "hatch_l|bolt_leaf10_l": "mortar_base|bolt_flange_00",
+  "hatch_l|bolt_washer_leaf10_l": "mortar_base|bolt_washer_flange_00",
+  "hatch_l|bolt_leaf11_l": "mortar_base|bolt_flange_00",
+  "hatch_l|bolt_washer_leaf11_l": "mortar_base|bolt_washer_flange_00",
+  "hinge_base|bolt_bracket10_l": "otocvez|bolt_disc_00",
+  "hinge_base|bolt_bracket11_l": "otocvez|bolt_disc_00",
+  "hatch_l|bolt_leaf20_l": "mortar_base|bolt_flange_00",
+  "hatch_l|bolt_washer_leaf20_l": "mortar_base|bolt_washer_flange_00",
+  "hatch_l|bolt_leaf21_l": "mortar_base|bolt_flange_00",
+  "hatch_l|bolt_washer_leaf21_l": "mortar_base|bolt_washer_flange_00",
+  "hinge_base|bolt_bracket20_l": "otocvez|bolt_disc_00",
+  "hinge_base|bolt_bracket21_l": "otocvez|bolt_disc_00",
+  "hatch_l|bolt_top0_l": "otocvez|bolt_deck0",
+  "hatch_l|bolt_top1_l": "otocvez|bolt_deck0",
+  "hatch_l|bolt_top2_l": "otocvez|bolt_deck0",
+  "hatch_l|bolt_top3_l": "otocvez|bolt_deck0",
+  "hatch_l|bolt_top4_l": "otocvez|bolt_deck0",
+  "hatch_l|bolt_top5_l": "otocvez|bolt_deck0",
+  "hatch_l|bolt_top6_l": "otocvez|bolt_deck0",
+  "hatch_l|bolt_top7_l": "otocvez|bolt_deck0",
+  "hatch_l|bolt_top8_l": "otocvez|bolt_deck0",
+  "hatch_l|bolt_top9_l": "otocvez|bolt_deck0",
+  "hatch_r|bolt_under_rim0_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim1_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim2_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim3_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim4_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim5_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim6_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim7_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim8_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim9_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim10_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim11_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim_end0_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim_end1_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim_end2_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim_end3_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim_end4_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_rim_end5_r": "hatch_l|bolt_under_rim0_l",
+  "hatch_r|bolt_under_guide00_r": "hatch_l|bolt_under_guide00_l",
+  "hatch_r|bolt_under_guide01_r": "hatch_l|bolt_under_guide00_l",
+  "hatch_r|bolt_under_guide10_r": "hatch_l|bolt_under_guide00_l",
+  "hatch_r|bolt_under_guide11_r": "hatch_l|bolt_under_guide00_l",
+  "hatch_r|bolt_under_latch0_r": "hatch_l|bolt_under_latch0_l",
+  "hatch_r|bolt_under_latch1_r": "hatch_l|bolt_under_latch0_l",
+  "hatch_r|bolt_under_plate0_r": "hatch_l|bolt_under_bracket0_l",
+  "hatch_r|bolt_under_plate1_r": "hatch_l|bolt_under_bracket0_l",
+  "hatch_r|bolt_under_plate2_r": "hatch_l|bolt_under_bracket0_l",
+  "hatch_r|bolt_under_plate3_r": "hatch_l|bolt_under_bracket0_l",
+  "hatch_r|bolt_under_plate4_r": "hatch_l|bolt_under_bracket0_l",
+  "hatch_r|bolt_under_plate5_r": "hatch_l|bolt_under_bracket0_l",
+  "hatch_r|bolt_under_cover_r_01": "hatch_r|bolt_under_cover_r_00",
+  "hatch_r|bolt_under_cover_r_02": "hatch_r|bolt_under_cover_r_00",
+  "hatch_r|bolt_under_cover_r_03": "hatch_r|bolt_under_cover_r_00",
+  "hatch_r|bolt_under_cover_r_04": "hatch_r|bolt_under_cover_r_00",
+  "hatch_r|bolt_under_cover_r_05": "hatch_r|bolt_under_cover_r_00",
+  "hatch_r|bolt_leaf00_r": "mortar_base|bolt_flange_00",
+  "hatch_r|bolt_washer_leaf00_r": "mortar_base|bolt_washer_flange_00",
+  "hatch_r|bolt_leaf01_r": "mortar_base|bolt_flange_00",
+  "hatch_r|bolt_washer_leaf01_r": "mortar_base|bolt_washer_flange_00",
+  "hinge_base|bolt_bracket00_r": "otocvez|bolt_disc_00",
+  "hinge_base|bolt_bracket01_r": "otocvez|bolt_disc_00",
+  "hatch_r|bolt_leaf10_r": "mortar_base|bolt_flange_00",
+  "hatch_r|bolt_washer_leaf10_r": "mortar_base|bolt_washer_flange_00",
+  "hatch_r|bolt_leaf11_r": "mortar_base|bolt_flange_00",
+  "hatch_r|bolt_washer_leaf11_r": "mortar_base|bolt_washer_flange_00",
+  "hinge_base|bolt_bracket10_r": "otocvez|bolt_disc_00",
+  "hinge_base|bolt_bracket11_r": "otocvez|bolt_disc_00",
+  "hatch_r|bolt_leaf20_r": "mortar_base|bolt_flange_00",
+  "hatch_r|bolt_washer_leaf20_r": "mortar_base|bolt_washer_flange_00",
+  "hatch_r|bolt_leaf21_r": "mortar_base|bolt_flange_00",
+  "hatch_r|bolt_washer_leaf21_r": "mortar_base|bolt_washer_flange_00",
+  "hinge_base|bolt_bracket20_r": "otocvez|bolt_disc_00",
+  "hinge_base|bolt_bracket21_r": "otocvez|bolt_disc_00",
+  "hatch_r|bolt_top0_r": "otocvez|bolt_deck0",
+  "hatch_r|bolt_top1_r": "otocvez|bolt_deck0",
+  "hatch_r|bolt_top2_r": "otocvez|bolt_deck0",
+  "hatch_r|bolt_top3_r": "otocvez|bolt_deck0",
+  "hatch_r|bolt_top4_r": "otocvez|bolt_deck0",
+  "hatch_r|bolt_top5_r": "otocvez|bolt_deck0",
+  "hatch_r|bolt_top6_r": "otocvez|bolt_deck0",
+  "hatch_r|bolt_top7_r": "otocvez|bolt_deck0",
+  "hatch_r|bolt_top8_r": "otocvez|bolt_deck0",
+  "hatch_r|bolt_top9_r": "otocvez|bolt_deck0",
+  "mg_rail|bolt_rail0": "hatch_l|bolt_under_rim0_l",
+  "mg_rail|bolt_rail1": "hatch_l|bolt_under_rim0_l",
+  "mg_rail|bolt_rail2": "hatch_l|bolt_under_rim0_l",
+  "mg_rail|bolt_rail3": "hatch_l|bolt_under_rim0_l",
+  "mg_rail|bolt_rail4": "hatch_l|bolt_under_rim0_l",
+  "mg_rail|bolt_rail5": "hatch_l|bolt_under_rim0_l",
+  "mg_rail|bolt_rail6": "hatch_l|bolt_under_rim0_l",
+  "mg_rail|bolt_rail7": "hatch_l|bolt_under_rim0_l",
+  "mg_rail|bolt_rail8": "hatch_l|bolt_under_rim0_l",
+  "mg_rail|bolt_rail9": "hatch_l|bolt_under_rim0_l",
+  "mg_turret|bolt_shoe00": "hatch_l|bolt_under_rim0_l",
+  "mg_turret|bolt_shoe01": "hatch_l|bolt_under_rim0_l",
+  "mg_turret|bolt_shoe10": "hatch_l|bolt_under_rim0_l",
+  "mg_turret|bolt_shoe11": "hatch_l|bolt_under_rim0_l",
+  "mg_turret|bolt_swing_cap1": "mg_turret|bolt_swing_cap0",
+  "mg_turret|bolt_swing_cap2": "mg_turret|bolt_swing_cap0",
+  "mg_turret|bolt_swing_cap3": "mg_turret|bolt_swing_cap0",
+  "mg_turret|bolt_swing_side0": "otocvez|bolt_gear_cover0",
+  "mg_turret|bolt_swing_side1": "otocvez|bolt_gear_cover0",
+  "mg_turret|bolt_swing_side2": "otocvez|bolt_gear_cover0",
+  "mg_turret|bolt_swing_side3": "otocvez|bolt_gear_cover0",
+  "mg_turret|bolt_arm00": "hatch_l|bolt_under_bracket0_l",
+  "mg_turret|bolt_arm01": "hatch_l|bolt_under_bracket0_l",
+  "mg_turret|bolt_arm10": "hatch_l|bolt_under_bracket0_l",
+  "mg_turret|bolt_arm11": "hatch_l|bolt_under_bracket0_l",
+  "mg_turret|bolt_yoke0": "otocvez|bolt_gear_cover0",
+  "mg_turret|bolt_yoke1": "otocvez|bolt_gear_cover0",
+  "mg_gun|bolt_tray0": "otocvez|bolt_gear_cover0",
+  "mg_gun|bolt_tray1": "otocvez|bolt_gear_cover0",
+  "smoke|bolt_launcher_l1": "smoke|bolt_launcher_l0",
+  "smoke|bolt_launcher_l2": "smoke|bolt_launcher_l0",
+  "smoke|bolt_launcher_l3": "smoke|bolt_launcher_l0",
+  "smoke|bolt_launcher_l4": "smoke|bolt_launcher_l0",
+  "smoke|bolt_launcher_l5": "smoke|bolt_launcher_l0",
+  "smoke|bolt_launcher_r0": "smoke|bolt_launcher_l0",
+  "smoke|bolt_launcher_r1": "smoke|bolt_launcher_l0",
+  "smoke|bolt_launcher_r2": "smoke|bolt_launcher_l0",
+  "smoke|bolt_launcher_r3": "smoke|bolt_launcher_l0",
+  "smoke|bolt_launcher_r4": "smoke|bolt_launcher_l0",
+  "smoke|bolt_launcher_r5": "smoke|bolt_launcher_l0",
+  "smoke|bolt_junction_r": "smoke|bolt_junction_l",
+  "stow|bolt_corner_post1_l": "stow|bolt_corner_post0_l",
+  "stow|bolt_corner_foot1_l": "stow|bolt_corner_foot0_l",
+  "stow|bolt_corner_post2_l": "stow|bolt_corner_post0_l",
+  "stow|bolt_corner_foot2_l": "stow|bolt_corner_foot0_l",
+  "stow|bolt_corner_post3_l": "stow|bolt_corner_post0_l",
+  "stow|bolt_corner_foot3_l": "stow|bolt_corner_foot0_l",
+  "stow|bolt_rack01_l": "stow|bolt_rack00_l",
+  "stow|bolt_rack02_l": "stow|bolt_rack00_l",
+  "stow|bolt_rack_top0_l": "stow|bolt_rack00_l",
+  "stow|bolt_rack10_l": "stow|bolt_rack00_l",
+  "stow|bolt_rack11_l": "stow|bolt_rack00_l",
+  "stow|bolt_rack12_l": "stow|bolt_rack00_l",
+  "stow|bolt_rack_top1_l": "stow|bolt_rack00_l",
+  "stow|bolt_corner_post0_r": "stow|bolt_corner_post0_l",
+  "stow|bolt_corner_foot0_r": "stow|bolt_corner_foot0_l",
+  "stow|bolt_corner_post1_r": "stow|bolt_corner_post0_l",
+  "stow|bolt_corner_foot1_r": "stow|bolt_corner_foot0_l",
+  "stow|bolt_corner_post2_r": "stow|bolt_corner_post0_l",
+  "stow|bolt_corner_foot2_r": "stow|bolt_corner_foot0_l",
+  "stow|bolt_corner_post3_r": "stow|bolt_corner_post0_l",
+  "stow|bolt_corner_foot3_r": "stow|bolt_corner_foot0_l",
+  "stow|bolt_rack00_r": "stow|bolt_rack00_l",
+  "stow|bolt_rack01_r": "stow|bolt_rack00_l",
+  "stow|bolt_rack02_r": "stow|bolt_rack00_l",
+  "stow|bolt_rack_top0_r": "stow|bolt_rack00_l",
+  "stow|bolt_rack10_r": "stow|bolt_rack00_l",
+  "stow|bolt_rack11_r": "stow|bolt_rack00_l",
+  "stow|bolt_rack12_r": "stow|bolt_rack00_l",
+  "stow|bolt_rack_top1_r": "stow|bolt_rack00_l",
+  "stowed|st_disc": "otocvez|disc",
+  "stowed|st_disc_hub": "otocvez|disc_hub",
+  "stowed|st_cheek_l": "otocvez|cheek_l",
+  "stowed|st_cheek_r": "otocvez|cheek_r",
+  "stowed|st_trunnion_l": "otocvez|trunnion_l",
+  "stowed|st_trunnion_r": "otocvez|trunnion_r",
+  "stowed|st_cheek_tie_front": "otocvez|cheek_tie_front",
+  "stowed|st_cheek_tie_rear": "otocvez|cheek_tie_rear",
+  "stowed|st_strut_axle": "otocvez|strut_axle",
+  "stowed|st_strut_ear-8": "otocvez|strut_ear-8",
+  "stowed|st_strut_ear+3": "otocvez|strut_ear+3",
+  "stowed|st_gear_arm": "otocvez|gear_arm",
+  "stowed|st_gear_box": "otocvez|gear_box",
+  "stowed|st_wheel_top_shaft": "otocvez|wheel_top_shaft",
+  "stowed|st_wheel_top": "otocvez|wheel_top",
+  "stowed|st_wheel_top_spoke_bar0": "otocvez|wheel_top_spoke_bar0",
+  "stowed|st_wheel_top_spoke_bar1": "otocvez|wheel_top_spoke_bar1",
+  "stowed|st_wheel_top_hub": "otocvez|wheel_top_hub",
+  "stowed|st_wheel_side_shaft": "otocvez|wheel_side_shaft",
+  "stowed|st_wheel_side": "otocvez|wheel_side",
+  "stowed|st_wheel_side_spoke_bar0": "otocvez|wheel_side_spoke_bar0",
+  "stowed|st_wheel_side_spoke_bar1": "otocvez|wheel_side_spoke_bar1",
+  "stowed|st_wheel_side_hub": "otocvez|wheel_side_hub",
+  "stowed|st_step_deck": "otocvez|step_deck",
+  "stowed|st_step_box": "otocvez|step_box",
+  "stowed|st_step_post205": "otocvez|step_post205",
+  "stowed|st_step_post229": "otocvez|step_post229",
+  "stowed|st_step_post_in": "otocvez|step_post_in",
+  "stowed|st_step_tail": "otocvez|step_tail",
+  "stowed|st_step_tail_arm": "otocvez|step_tail_arm",
+  "stowed|st_canister": "otocvez|canister",
+  "stowed|st_canister_cap": "otocvez|canister_cap",
+  "stowed|st_cheek_foot_l": "otocvez|cheek_foot_l",
+  "stowed|st_cheek_foot_r": "otocvez|cheek_foot_r",
+  "stowed|st_trun_nut_l": "otocvez|trun_nut_l",
+  "stowed|st_gear_cover": "otocvez|gear_cover",
+  "stowed|st_gear_boss": "otocvez|gear_boss",
+  "stowed|st_gear_neck": "otocvez|gear_neck",
+  "stowed|st_gear_bearing": "otocvez|gear_bearing",
+  "stowed|st_gear_arm_rib": "otocvez|gear_arm_rib",
+  "stowed|st_wheel_side_boss": "otocvez|wheel_side_boss",
+  "stowed|st_stepbox_lid": "otocvez|stepbox_lid",
+  "stowed|st_canister_strap": "otocvez|canister_strap",
+  "stowed|st_canister_latch": "otocvez|canister_latch",
+  "stowed|st_breech": "otochlaven|breech",
+  "stowed|st_breech_plate": "otochlaven|breech_plate",
+  "stowed|st_breech_top": "otochlaven|breech_top",
+  "stowed|st_breech_cheek_rear": "otochlaven|breech_cheek_rear",
+  "stowed|st_breech_cheek_front": "otochlaven|breech_cheek_front",
+  "stowed|st_breech_box": "otochlaven|breech_box",
+  "stowed|st_cradle_block": "otochlaven|cradle_block",
+  "stowed|st_cradle_sleeve": "otochlaven|cradle_sleeve",
+  "stowed|st_buffer_cross": "otochlaven|buffer_cross",
+  "stowed|st_buffer_cap0": "otochlaven|buffer_cap0",
+  "stowed|st_buffer_ear0": "otochlaven|buffer_ear0",
+  "stowed|st_buffer_cap1": "otochlaven|buffer_cap1",
+  "stowed|st_buffer_ear1": "otochlaven|buffer_ear1",
+  "stowed|st_recoil_cyl0": "otochlaven|recoil_cyl0",
+  "stowed|st_recoil_rod_tube0": "otochlaven|recoil_rod_tube0",
+  "stowed|st_recoil_cyl1": "otochlaven|recoil_cyl1",
+  "stowed|st_recoil_rod_tube1": "otochlaven|recoil_rod_tube1",
+  "stowed|st_sight_post": "otochlaven|sight_post",
+  "stowed|st_sight_head": "otochlaven|sight_head",
+  "stowed|st_sight_eye_tube": "otochlaven|sight_eye_tube",
+  "stowed|st_sight_lens_tube": "otochlaven|sight_lens_tube",
+  "stowed|st_sight_cable": "otochlaven|sight_cable",
+  "stowed|st_strut_lug": "otochlaven|strut_lug",
+  "stowed|st_strut_pin": "otochlaven|strut_pin",
+  "stowed|st_strut_lug_arm": "otochlaven|strut_lug_arm",
+  "stowed|st_breech_cap": "otochlaven|breech_cap",
+  "stowed|st_breech_cap_ring": "otochlaven|breech_cap_ring",
+  "stowed|st_breech_selector": "otochlaven|breech_selector",
+  "stowed|st_box_lid": "otochlaven|box_lid",
+  "stowed|st_box_hinge": "otochlaven|box_hinge",
+  "stowed|st_sleeve_band": "otochlaven|sleeve_band",
+  "stowed|st_sleeve_flange": "otochlaven|sleeve_flange",
+  "stowed|st_sleeve_clamp": "otochlaven|sleeve_clamp",
+  "stowed|st_recoil_gland0": "otochlaven|recoil_gland0",
+  "stowed|st_recoil_gland1": "otochlaven|recoil_gland1",
+  "stowed|st_sight_dovetail": "otochlaven|sight_dovetail",
+  "stowed|st_sight_post_collar": "otochlaven|sight_post_collar",
+  "stowed|st_sight_frame_a": "otochlaven|sight_frame_a",
+  "stowed|st_sight_frame_b": "otochlaven|sight_frame_b",
+  "stowed|st_sight_frame_c": "otochlaven|sight_frame_c",
+  "stowed|st_sight_frame_d": "otochlaven|sight_frame_d",
+  "stowed|st_glass_sight_screen": "otochlaven|glass_sight_screen",
+  "stowed|st_sight_diopter_grip": "otochlaven|sight_diopter_grip",
+  "stowed|st_sight_diopter_lip_a": "otochlaven|sight_diopter_lip_a",
+  "stowed|st_sight_diopter_lip_b": "otochlaven|sight_diopter_lip_b",
+  "stowed|st_sight_eyecup": "otochlaven|sight_eyecup",
+  "stowed|st_glass_eyepiece": "otochlaven|glass_eyepiece",
+  "stowed|st_sight_lens_ring": "otochlaven|sight_lens_ring",
+  "stowed|st_sight_hood_tube": "otochlaven|sight_hood_tube",
+  "stowed|st_glass_objective": "otochlaven|glass_objective",
+  "stowed|st_sight_knob_az_grip": "otochlaven|sight_knob_az_grip",
+  "stowed|st_sight_knob_az_lip_a": "otochlaven|sight_knob_az_lip_a",
+  "stowed|st_sight_knob_az_lip_b": "otochlaven|sight_knob_az_lip_b",
+  "stowed|st_sight_knob_el_grip": "otochlaven|sight_knob_el_grip",
+  "stowed|st_sight_knob_el_lip_a": "otochlaven|sight_knob_el_lip_a",
+  "stowed|st_sight_knob_el_lip_b": "otochlaven|sight_knob_el_lip_b",
+  "stowed|st_sight_knob_small_grip": "otochlaven|sight_knob_small_grip",
+  "stowed|st_sight_knob_small_lip_a": "otochlaven|sight_knob_small_lip_a",
+  "stowed|st_sight_knob_small_lip_b": "otochlaven|sight_knob_small_lip_b",
+  "stowed|st_barrel_collar": "recoil|barrel_collar",
+  "stowed|st_barrel_tube": "recoil|barrel_tube",
+  "stowed|st_barrel_band": "recoil|barrel_band",
+  "stowed|st_muzzle_bell": "recoil|muzzle_bell",
+  "stowed|st_band_ear_a": "recoil|band_ear_a",
+  "stowed|st_band_ear_b": "recoil|band_ear_b",
+  "stowed|st_strut_foot": "strut_low|strut_foot",
+  "stowed|st_strut_gland": "strut_low|strut_gland",
+  "stowed|st_strut_collar": "strut_up|strut_collar",
+  "stowed|st_strut_fork_link0": "strut_up|strut_fork_link0",
+  "stowed|st_strut_fork_link1": "strut_up|strut_fork_link1",
+  "stowed|st_strut_fork_base": "strut_up|strut_fork_base",
+  "stowed|st_strut_band": "strut_low|strut_band"
+ },
+ "kind": {
+  "stow|round_cl00_primer": "mine",
+  "stow|round_cl00_boom": "mine",
+  "stow|round_cl00_charge": "mine",
+  "stow|round_cl00_fin0": "mine",
+  "stow|round_cl00_fin1": "mine",
+  "stow|round_cl00_fin2": "mine",
+  "stow|round_cl00_fin3": "mine",
+  "stow|round_cl00_fin4": "mine",
+  "stow|round_cl00_fin5": "mine",
+  "stow|round_cl00_fin6": "mine",
+  "stow|round_cl00_fin7": "mine",
+  "stow|round_cl00_body": "mine",
+  "stow|round_cl00_band": "mine",
+  "stow|round_cl00_fuze": "mine",
+  "stow|round_sl0_body": "mine",
+  "stow|round_sl0_fuze": "mine",
+  "mortar_base|bolt_flange_00": "bolt",
+  "mortar_base|bolt_washer_flange_00": "bolt",
+  "mortar_base|bolt_race_00": "bolt",
+  "otocvez|bolt_disc_00": "bolt",
+  "otocvez|bolt_disc_inner_05": "bolt",
+  "otocvez|bolt_trun_l_00": "bolt",
+  "otocvez|bolt_tie_front0": "bolt",
+  "otocvez|bolt_washer_tie_front0": "bolt",
+  "otocvez|bolt_gear_cover0": "bolt",
+  "otocvez|bolt_deck0": "bolt",
+  "otocvez|bolt_stepbox_00": "bolt",
+  "otocvez|bolt_stepbox_lid0": "bolt",
+  "otochlaven|bolt_breech_plate0": "bolt",
+  "otochlaven|bolt_washer_breech_plate0": "bolt",
+  "otochlaven|bolt_box_rear0": "bolt",
+  "otochlaven|bolt_box_lid0": "bolt",
+  "otochlaven|bolt_breech_side0_0": "bolt",
+  "otochlaven|bolt_dovetail0": "bolt",
+  "otochlaven|bolt_sight_face0": "bolt",
+  "recoil|bolt_collar0": "bolt",
+  "hatch_l|bolt_under_rim0_l": "bolt",
+  "hatch_l|bolt_under_guide00_l": "bolt",
+  "hatch_l|bolt_under_latch0_l": "bolt",
+  "hatch_l|bolt_under_bracket0_l": "bolt",
+  "hatch_r|bolt_under_cover_r_00": "bolt",
+  "mg_turret|bolt_swing_cap0": "bolt",
+  "smoke|bolt_launcher_l0": "bolt",
+  "smoke|bolt_junction_l": "bolt",
+  "stow|bolt_corner_post0_l": "bolt",
+  "stow|bolt_corner_foot0_l": "bolt",
+  "stow|bolt_rack00_l": "bolt"
+ }
+}

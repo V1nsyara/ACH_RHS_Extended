@@ -1,0 +1,518 @@
+{
+ "note": "X влево, Y вверх от земли, Z вперёд; в MLOD z с обратным знаком",
+ "turret": {
+  "bone": "otocvez",
+  "axis": [
+   [
+    0.126,
+    2.052,
+    -0.758
+   ],
+   [
+    0.126,
+    2.45,
+    -0.758
+   ]
+  ],
+  "limits_deg": "круговая"
+ },
+ "gun": {
+  "bone": "otochlaven",
+  "parent": "otocvez",
+  "axis": [
+   [
+    -0.071,
+    2.473,
+    -1.024
+   ],
+   [
+    0.386,
+    2.473,
+    -1.024
+   ]
+  ],
+  "limits_deg": [
+   -8.0,
+   65.0
+  ],
+  "positive": "стволы вверх"
+ },
+ "link": {
+  "bone": "ad_link",
+  "parent": "otocvez",
+  "axis": [
+   [
+    -0.071,
+    2.405,
+    -0.46
+   ],
+   [
+    0.386,
+    2.405,
+    -0.46
+   ]
+  ],
+  "angle": "равен углу орудия"
+ },
+ "rod": {
+  "bone": "ad_rod",
+  "parent": "otochlaven",
+  "axis": [
+   [
+    0.0,
+    2.57,
+    -0.65
+   ],
+   [
+    0.364,
+    2.57,
+    -0.65
+   ]
+  ],
+  "angle": "минус угол орудия (тяги переносятся без поворота)"
+ },
+ "barrels": {
+  "bone": "ad_barrels",
+  "parent": "otochlaven",
+  "axis": [
+   [
+    0.1715,
+    2.512,
+    -1.56
+   ],
+   [
+    0.1715,
+    2.512,
+    0.578
+   ]
+  ],
+  "angle": "вращение при стрельбе, шаг 72 градуса"
+ },
+ "muzzle": {
+  "beg": [
+   0.1715,
+   2.5665,
+   0.578
+  ],
+  "end": [
+   0.1715,
+   2.5665,
+   -0.545
+  ]
+ },
+ "hatch_gunner": {
+  "bone": "hatch_gunner",
+  "parent": "otocvez",
+  "axis": [
+   [
+    0.428,
+    2.688,
+    -0.5
+   ],
+   [
+    0.428,
+    2.688,
+    -0.88
+   ]
+  ],
+  "open_deg": 90.0,
+  "direction": "наружный край вверх"
+ },
+ "hatch_commander": {
+  "bone": "hatch_commander",
+  "parent": "otocvez",
+  "axis": [
+   [
+    -0.13,
+    2.688,
+    -0.915
+   ],
+   [
+    -0.78,
+    2.688,
+    -0.915
+   ]
+  ],
+  "open_deg": 108.0,
+  "direction": "передний край вверх и назад"
+ },
+ "proxy": {
+  "gunner": [
+   0.625,
+   2.485,
+   -0.69
+  ],
+  "commander": [
+   -0.43,
+   2.485,
+   -0.69
+  ]
+ },
+ "proxy_out": {
+  "gunner": [
+   0.775,
+   2.665,
+   -0.69
+  ],
+  "commander": [
+   -0.43,
+   2.565,
+   -0.69
+  ]
+ },
+ "seat_gunner": {
+  "bone": "ad_seat_g",
+  "parent": "otocvez",
+  "what": "прокси наводчика переезжает под люк",
+  "translate": [
+   0.15,
+   0.18,
+   0.0
+  ],
+  "source": "hatchGunner"
+ },
+ "seat_commander": {
+  "bone": "ad_seat_c",
+  "parent": "otocvez",
+  "what": "прокси командира поднимается в люке",
+  "translate": [
+   0.0,
+   0.08,
+   0.0
+  ],
+  "source": "hatchCommander"
+ },
+ "commander_turret": {
+  "bone": "otocvelitele",
+  "parent": "otocvez",
+  "axis": [
+   [
+    -0.6,
+    3.85,
+    -1.664
+   ],
+   [
+    -0.6,
+    3.95,
+    -1.664
+   ]
+  ],
+  "what": "без видимой геометрии"
+ },
+ "commander_gun": {
+  "bone": "otochlavenvelitele",
+  "parent": "otocvelitele",
+  "axis": [
+   [
+    -0.7,
+    3.93,
+    -1.664
+   ],
+   [
+    -0.5,
+    3.93,
+    -1.664
+   ]
+  ],
+  "what": "без видимой геометрии"
+ },
+ "sights": {
+  "gunnerview": [
+   1.03,
+   2.885,
+   -0.28
+  ],
+  "commanderview": [
+   -0.6,
+   3.93,
+   -1.664
+  ]
+ },
+ "deck_hole": {
+  "centre": [
+   0.126,
+   -0.758
+  ],
+  "radius": 0.89
+ },
+ "pose_in": "ACH_LAV_lav25_commanderin (обоим)",
+ "pose_out": "A3 cargoposes_F_heli Vehicle_TurnOut_2idle / 2aim (vehicle_turnout_2)",
+ "launcher_shift_forward": 0.14,
+ "variants": {
+  "stinger": "имена st_*",
+  "hydra": "имена hy_*"
+ },
+ "aerials": {
+  "aerial_1": {
+   "bone": "aerial_1",
+   "parent": "otocvez",
+   "base": [
+    -0.146,
+    2.4548,
+    -1.8314
+   ],
+   "top": [
+    -0.146,
+    3.69,
+    -2.0538
+   ]
+  },
+  "aerial_2": {
+   "bone": "aerial_2",
+   "parent": "otocvez",
+   "base": [
+    -0.708,
+    2.4548,
+    -1.8314
+   ],
+   "top": [
+    -0.708,
+    3.69,
+    -2.0538
+   ]
+  },
+  "aerial_3": {
+   "bone": "aerial_3",
+   "parent": "otocvez",
+   "base": [
+    1.335,
+    2.694,
+    -1.09
+   ],
+   "top": [
+    1.335,
+    3.955,
+    -0.9286
+   ]
+  }
+ },
+ "flag_proxy": {
+  "proxy": "\\a3\\data_f\\proxies\\flags\\flag_auto",
+  "pos": [
+   -0.146,
+   3.3,
+   -1.93
+  ],
+  "note": "у LAV-25 прокси на (0; 4,04; -1,806) над своими антеннами; здесь ниже, у правой внутренней антенны"
+ },
+ "smoke_muzzles": [
+  {
+   "pos": [
+    1.2539,
+    2.3109,
+    -0.2817
+   ],
+   "dir": [
+    0.5108,
+    0.4067,
+    0.7574
+   ]
+  },
+  {
+   "pos": [
+    1.2366,
+    2.3804,
+    -0.3073
+   ],
+   "dir": [
+    0.5108,
+    0.4067,
+    0.7574
+   ]
+  },
+  {
+   "pos": [
+    1.3585,
+    2.3109,
+    -0.4757
+   ],
+   "dir": [
+    0.8346,
+    0.4067,
+    0.3716
+   ]
+  },
+  {
+   "pos": [
+    1.3302,
+    2.3804,
+    -0.4883
+   ],
+   "dir": [
+    0.8346,
+    0.4067,
+    0.3716
+   ]
+  },
+  {
+   "pos": [
+    -0.9338,
+    2.3103,
+    -0.282
+   ],
+   "dir": [
+    -0.5108,
+    0.4067,
+    0.7574
+   ]
+  },
+  {
+   "pos": [
+    -0.9165,
+    2.3798,
+    -0.3076
+   ],
+   "dir": [
+    -0.5108,
+    0.4067,
+    0.7574
+   ]
+  },
+  {
+   "pos": [
+    -1.0371,
+    2.3103,
+    -0.476
+   ],
+   "dir": [
+    -0.8346,
+    0.4067,
+    0.3716
+   ]
+  },
+  {
+   "pos": [
+    -1.0089,
+    2.3798,
+    -0.4885
+   ],
+   "dir": [
+    -0.8346,
+    0.4067,
+    0.3716
+   ]
+  }
+ ],
+ "periscopes": [
+  {
+   "name": "left_front",
+   "pos": [
+    0.65,
+    2.695,
+    -0.411
+   ],
+   "yaw": 0
+  },
+  {
+   "name": "right_front",
+   "pos": [
+    -0.345,
+    2.695,
+    -0.411
+   ],
+   "yaw": 0
+  },
+  {
+   "name": "left_side",
+   "pos": [
+    1.129,
+    2.695,
+    -0.81
+   ],
+   "yaw": 90
+  },
+  {
+   "name": "right_side",
+   "pos": [
+    -0.822,
+    2.695,
+    -0.81
+   ],
+   "yaw": -90
+  }
+ ],
+ "hide_on_fire": {
+  "stinger": [
+   "ad_stg1",
+   "ad_stg2",
+   "ad_stg3",
+   "ad_stg4",
+   "ad_stg5",
+   "ad_stg6",
+   "ad_stg7",
+   "ad_stg8"
+  ],
+  "hydra_stinger": [
+   "ad_stg1",
+   "ad_stg2",
+   "ad_stg3",
+   "ad_stg4"
+  ],
+  "rockets": [
+   "ad_rkt1",
+   "ad_rkt2",
+   "ad_rkt3",
+   "ad_rkt4",
+   "ad_rkt5",
+   "ad_rkt6",
+   "ad_rkt7",
+   "ad_rkt8",
+   "ad_rkt9",
+   "ad_rkt10",
+   "ad_rkt11",
+   "ad_rkt12",
+   "ad_rkt13",
+   "ad_rkt14",
+   "ad_rkt15",
+   "ad_rkt16",
+   "ad_rkt17",
+   "ad_rkt18",
+   "ad_rkt19"
+  ],
+  "note": "ad_stg1..4 — трубы правого блока, ad_stg5..8 — верхнего; всё дочернее к otochlaven; порядок выстрелов — этап 7"
+ },
+ "stats": {
+  "parts": 1037,
+  "triangles": 49476,
+  "bones": {
+   "otocvez": 24228,
+   "hatch_gunner": 1196,
+   "hatch_commander": 1176,
+   "ad_barrels": 2236,
+   "otochlaven": 13296,
+   "ad_link": 1796,
+   "ad_rod": 120,
+   "ad_stg1": 340,
+   "ad_stg2": 340,
+   "ad_stg3": 340,
+   "ad_stg4": 340,
+   "ad_stg5": 340,
+   "ad_stg6": 340,
+   "ad_stg7": 340,
+   "ad_stg8": 340,
+   "ad_rkt1": 116,
+   "ad_rkt2": 116,
+   "ad_rkt3": 116,
+   "ad_rkt4": 116,
+   "ad_rkt5": 116,
+   "ad_rkt6": 116,
+   "ad_rkt7": 116,
+   "ad_rkt8": 116,
+   "ad_rkt9": 116,
+   "ad_rkt10": 116,
+   "ad_rkt11": 116,
+   "ad_rkt12": 116,
+   "ad_rkt13": 116,
+   "ad_rkt14": 116,
+   "ad_rkt15": 116,
+   "ad_rkt16": 116,
+   "ad_rkt17": 116,
+   "ad_rkt18": 116,
+   "ad_rkt19": 116,
+   "aerial_1": 168,
+   "aerial_2": 168,
+   "aerial_3": 168
+  },
+  "open": []
+ }
+}

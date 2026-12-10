@@ -1,0 +1,268 @@
+{
+ "ok": true,
+ "geometry_unchanged": {
+  "ok": true,
+  "value": {
+   "changed": [],
+   "bodies": 1423
+  }
+ },
+ "all_faces_unwrapped": {
+  "ok": true,
+  "value": {
+   "faces": 55622,
+   "without_uv": 0,
+   "zero_uv_area": 0,
+   "outside_square": 0
+  }
+ },
+ "normals_not_inverted": {
+  "ok": true,
+  "value": {
+   "faces_reversed": 0,
+   "bodies_inside_out": [],
+   "edge_strips_with_normal_past_90": [
+    "stow|round_cl01_fin2",
+    "stow|round_cl02_fin2",
+    "stow|round_cr00_fin6",
+    "stow|round_cr01_fin6",
+    "stow|round_cr02_fin6"
+   ]
+  }
+ },
+ "unintended_overlaps": {
+  "ok": true,
+  "value": {
+   "texels": 0,
+   "share_of_covered": 0.0,
+   "pairs": 0,
+   "worst": []
+  }
+ },
+ "intended_overlaps": {
+  "ok": true,
+  "value": {
+   "copies": {
+    "мины": 268,
+    "крепёж": 396,
+    "походная копия": 116
+   },
+   "other_class": 0,
+   "corners_off_reference": 0,
+   "of": 92020,
+   "density_ratio": [
+    0.999,
+    1.002
+   ]
+  }
+ },
+ "paa_power_of_two": {
+  "ok": true,
+  "value": {
+   "ach_m1129_as": [
+    4096,
+    4096
+   ],
+   "ach_m1129_d_co": [
+    4096,
+    4096
+   ],
+   "ach_m1129_nohq": [
+    4096,
+    4096
+   ],
+   "ach_m1129_od_co": [
+    4096,
+    4096
+   ],
+   "ach_m1129_smdi": [
+    4096,
+    4096
+   ],
+   "ach_m1129_ti_ca": [
+    4096,
+    4096
+   ],
+   "ach_m1129_wd_co": [
+    4096,
+    4096
+   ]
+  }
+ },
+ "colour_vs_rhs": {
+  "ok": true,
+  "value": {
+   "wd": {
+    "paint": {
+     "rhs": [
+      59.0,
+      68.0,
+      55.0
+     ],
+     "paa": [
+      58.0,
+      69.0,
+      55.0
+     ],
+     "delta": 1.0,
+     "std": 4.9,
+     "rhs_std": 8.6
+    },
+    "salon": {
+     "rhs": [
+      140.0,
+      138.0,
+      132.0
+     ],
+     "paa": [
+      140.0,
+      138.0,
+      132.0
+     ],
+     "delta": 0.0,
+     "std": 6.1,
+     "rhs_std": 14.0
+    }
+   },
+   "d": {
+    "paint": {
+     "rhs": [
+      166.0,
+      150.0,
+      123.0
+     ],
+     "paa": [
+      165.0,
+      150.0,
+      123.0
+     ],
+     "delta": 1.0,
+     "std": 9.5,
+     "rhs_std": 20.5
+    },
+    "salon": {
+     "rhs": [
+      140.0,
+      138.0,
+      132.0
+     ],
+     "paa": [
+      140.0,
+      138.0,
+      132.0
+     ],
+     "delta": 0.0,
+     "std": 6.1,
+     "rhs_std": 14.0
+    }
+   },
+   "od": {
+    "paint": {
+     "rhs": [
+      93.0,
+      89.0,
+      76.0
+     ],
+     "paa": [
+      93.0,
+      89.0,
+      74.0
+     ],
+     "delta": 2.0,
+     "std": 8.5,
+     "rhs_std": 10.6
+    },
+    "salon": {
+     "rhs": [
+      140.0,
+      138.0,
+      132.0
+     ],
+     "paa": [
+      140.0,
+      138.0,
+      132.0
+     ],
+     "delta": 0.0,
+     "std": 6.1,
+     "rhs_std": 14.0
+    }
+   }
+  }
+ },
+ "common_parts_same": {
+  "ok": true,
+  "value": {
+   "mean_difference": 0.01,
+   "texels": 4427516
+  }
+ },
+ "nohq_directx": {
+  "ok": true,
+  "value": {
+   "ours": -0.129,
+   "rhs_hull": -0.12,
+   "min_z": 0.16
+  }
+ },
+ "thermal": {
+  "ok": true,
+  "value": {
+   "part: [G engine, A fire]": {
+    "recoil|muzzle_bell": [
+     13,
+     235
+    ],
+    "recoil|barrel_tube": [
+     7,
+     123
+    ],
+    "otochlaven|breech": [
+     7,
+     45
+    ],
+    "otochlaven|cradle_sleeve": [
+     8,
+     35
+    ],
+    "otocvez|disc": [
+     9,
+     0
+    ],
+    "hatch_l|panel_l": [
+     13,
+     0
+    ]
+   },
+   "R_median": 255
+  }
+ },
+ "materials": {
+  "ok": true,
+  "value": {
+   "rvmat": 5,
+   "glowing": [],
+   "missing": []
+  }
+ },
+ "psd_matches": {
+  "ok": true,
+  "value": {
+   "wd": {
+    "mean": 0.38,
+    "p999": 2,
+    "max": 3
+   },
+   "d": {
+    "mean": 0.82,
+    "p999": 4,
+    "max": 6
+   },
+   "od": {
+    "mean": 0.37,
+    "p999": 2,
+    "max": 4
+   }
+  }
+ }
+}
