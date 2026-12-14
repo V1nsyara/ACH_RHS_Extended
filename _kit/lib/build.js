@@ -4,6 +4,7 @@ const fs = require('fs'), path = require('path'), cp = require('child_process'),
 const checks = require('./checks.js');
 const pbo = require('./pbo.js');
 const sortAlpha = require('./sort_alpha.js');
+const scan = require('./pbo_scan.js');
 const { need } = require('./env.js');
 const { BS, norm, walk, sha, rel, cpdir, dedup, printList } = require('./util.js');
 
@@ -119,6 +120,8 @@ function verify(file, pack) {
   const lost = walk(pack).map(f => norm(rel(pack, f))).filter(n => !got.has(n));
   console.log(`${file}: ${(fs.statSync(file).size / 1048576).toFixed(1)} МБ, не попало в PBO: ${lost.length}${lost.length ? ' — ' + lost.join(', ') : ''}`);
   if (lost.length) throw new Error('в PBO не все файлы');
+  // в PBO должны лежать только бинаризованные модели: MLOD игра грузит с «бинаризацией на лету» (подвисание в Зевсе, вес ×N)
+  if (scan.check(file).length) throw new Error('в PBO попали модели не в виде ODOL');
 }
 
 function install(prj, file, mod) {
@@ -128,6 +131,7 @@ function install(prj, file, mod) {
   try { fs.copyFileSync(file, dst); }
   catch (e) { if (['EBUSY', 'EPERM', 'EACCES'].includes(e.code)) throw new Error(`${dst} занят (запущена Arma?) — PBO не установлен, готовый лежит в ${file}`); throw e; }
   if (sha(dst) !== sha(file)) throw new Error('установленный файл не совпадает с собранным');
+  if (scan.check(dst).length) throw new Error('в установленном PBO модели не в виде ODOL');
   const signs = fs.readdirSync(dir).filter(f => f.toLowerCase().startsWith(prj.name.toLowerCase() + '.pbo.'));
   console.log(`установлено без подписи -> ${dst}${signs.length ? '\nВНИМАНИЕ: рядом старые подписи, они больше не действуют: ' + signs.join(', ') : ''}`);
 }

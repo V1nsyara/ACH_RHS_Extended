@@ -261,7 +261,7 @@ App.register({
 App.register({
   id: 'pboPack', group: 'pbo',
   build(ctx) {
-    const o = Object.assign({ folder: '', prefix: '', outDir: '', key: '', sign: false, bin: true, exclude: '*.pbo, *.bisign, *.psd, *.blend, *.blend1, *.bak, *.tmp, thumbs.db, desktop.ini, .git*, .vs*' }, Store.get('pboPack', {}));
+    const o = Object.assign({ folder: '', prefix: '', outDir: '', key: '', sign: false, bin: true, allowMlod: false, exclude: '*.pbo, *.bisign, *.psd, *.blend, *.blend1, *.bak, *.tmp, thumbs.db, desktop.ini, .git*, .vs*' }, Store.get('pboPack', {}));
     if (!o.outDir && o.out) o.outDir = /\.pbo$/i.test(o.out) ? UI.dirOf(o.out) : o.out; // раньше сохранялся путь к файлу PBO
     delete o.out;
     const save = () => Store.set('pboPack', o);
@@ -302,11 +302,14 @@ App.register({
     const bin = UI.tipChip('opt.binCfg', o.bin, (v) => { o.bin = v; save(); },
       'В PBO кладётся config.bin, собранный CfgConvert; исходный config.cpp не меняется. Если CfgConvert выдаст ошибку, PBO не создаётся. p3d не бинаризуются.');
 
+    const mlod = UI.tipChip('opt.allowMlod', !!o.allowMlod, (v) => { o.allowMlod = v; save(); },
+      'Игра бинаризует MLOD-модели при каждой загрузке: подвисание при спавне, PBO в разы тяжелее. По умолчанию упаковка с такими p3d останавливается.');
+
     ctx.footer.append(UI.action('btn.pack', async () => {
       if (!o.folder) { Log.warn('Укажите папку аддона'); return; }
       if (!o.outDir) { Log.warn('Укажите папку назначения'); return; }
       const r = await Busy.run(T('view.pboPack'), () => Rpc.call('pbo.pack', {
-        folder: o.folder, outDir: o.outDir, prefix: o.prefix, sign: o.sign, key: o.key, bin: o.bin,
+        folder: o.folder, outDir: o.outDir, prefix: o.prefix, sign: o.sign, key: o.key, bin: o.bin, allowMlod: !!o.allowMlod,
         exclude: o.exclude.split(',').map((s) => s.trim()).filter(Boolean),
       }));
       UI.reveal(r.output);
@@ -315,7 +318,7 @@ App.register({
       h('div.steps',
         UI.step(1, 'step.from', folder.el, prefix.el),
         UI.step(2, 'step.to', outF.el, outLine),
-        UI.step(3, 'step.process', h('div.chips', bin, sign), key.el)),
+        UI.step(3, 'step.process', h('div.chips', bin, sign, mlod), key.el)),
       UI.more('more.advanced', excl.el));
   },
   onDrop(paths) { if (paths[0]) this.setFolder(paths[0]); },

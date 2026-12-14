@@ -65,6 +65,40 @@ public sealed class PboArchive
         return a;
     }
 
+    /// <summary>p3d entries stored as MLOD (not binarized). The game still loads them, but binarizes them in memory on every load:
+    /// spawning freezes for seconds and the PBO is several times bigger. Reads only the 4-byte header of each model.</summary>
+    public List<(string Name, long Size)> MlodModels()
+    {
+        var r = new List<(string, long)>();
+        using var fs = File.OpenRead(Path);
+        var magic = new byte[4];
+        foreach (var e in Entries)
+        {
+            if (!e.Name.EndsWith(".p3d", StringComparison.OrdinalIgnoreCase) || e.Compressed || e.DataSize < 4) continue;
+            fs.Position = e.DataOffset;
+            fs.ReadExactly(magic);
+            if (Encoding.ASCII.GetString(magic) == "MLOD") r.Add((e.Name, e.DataSize));
+        }
+        return r;
+    }
+
+    /// <summary>The same check before packing: p3d files of a file list that are MLOD.</summary>
+    public static List<(string Rel, long Size)> FindMlod(IEnumerable<(string Full, string Rel)> files)
+    {
+        var r = new List<(string, long)>();
+        var magic = new byte[4];
+        foreach (var f in files)
+        {
+            if (!f.Rel.EndsWith(".p3d", StringComparison.OrdinalIgnoreCase)) continue;
+            using var fs = File.OpenRead(f.Full);
+            if (fs.Length >= 4 && fs.Read(magic, 0, 4) == 4 && Encoding.ASCII.GetString(magic) == "MLOD") r.Add((f.Rel, fs.Length));
+        }
+        return r;
+    }
+
+    public static string DescribeMlod(List<(string Rel, long Size)> l) =>
+        string.Join(", ", l.Take(6).Select(x => $"{System.IO.Path.GetFileName(x.Rel)} {x.Size / 1048576.0:0.#} МБ")) + (l.Count > 6 ? $", … (всего {l.Count})" : "");
+
     public byte[] Read(PboEntry e)
     {
         using var fs = File.OpenRead(Path);

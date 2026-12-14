@@ -15,6 +15,7 @@ node _kit/vkit.js env                                   # найденные п�
 node _kit/vkit.js check ACH_Chaborz [--all]             # проверки без сборки
 node _kit/vkit.js build ACH_Chaborz [--work <папка>]    # проверки, Binarize, PBO
 node _kit/vkit.js build ACH_Chaborz --install           # плюс копия в addons мода из vehicle.json, без подписи
+node _kit/vkit.js verify <PBO | папка мода>              # модели в готовых PBO: все ли ODOL (MLOD в PBO — подвисание на спавне, вес ×N)
 node _kit/vkit.js info <файл.p3d>                       # LOD'ы, грани, масса, свойства
 node _kit/vkit.js sel <файл.p3d> <regex> [--points]     # где есть выделение, прокси, точка Memory
 node _kit/vkit.js compare <папка А> <папка Б>           # побайтная сверка деревьев
@@ -105,7 +106,8 @@ node _kit/vkit.js compare <папка А> <папка Б>           # побай
 (унаследованное из RHS и ванили не проверяется).
 
 Сборка дополнительно останавливается, если Binarize не прочитал `model.cfg`, не сделал ODOL или в PBO попали
-не все файлы.
+не все файлы. Готовый PBO (и копия после `--install`) читается заново: модель не в виде ODOL (MLOD или сжатая) останавливает сборку.
+`verify` делает то же для любых готовых PBO: `node _kit/vkit.js verify "T:\Arma3\Готовая сборка для AB\ACH 141 Pack"`.
 
 ## Что проверено (2026-12-04)
 
@@ -137,6 +139,7 @@ vkit.js          команды
 lib/project.js   vehicle.json
 lib/env.js       пути игры, инструментов, модов
 lib/pbo.js       PBO игры и модов (hemtt), поиск файла по виртуальному пути
+lib/pbo_scan.js  состав готового PBO без распаковки: ODOL или MLOD у каждой модели
 lib/stage.js     шаги над копиями моделей
 lib/refs.js      ссылки моделей и rvmat
 lib/cfg.js       config.cpp / model.cfg -> дерево классов (через CfgConvert)

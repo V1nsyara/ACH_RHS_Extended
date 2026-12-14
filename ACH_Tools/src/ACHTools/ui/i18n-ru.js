@@ -119,6 +119,7 @@ window.I18N = {
   'opt.rvmat': 'Выгрузить .rvmat',
   'opt.force': 'Перезаписывать',
   'opt.binCfg': 'Бинаризовать config.cpp',
+  'opt.allowMlod': 'Разрешить MLOD (p3d без Binarize)',
   'opt.sign': 'Подписать',
   'opt.keys': '.bikey в keys',
   'opt.rebuildAll': 'Пересобрать всё',

@@ -92,7 +92,7 @@ App.register({
   build(ctx) {
     const st = Object.assign({ list: [], cur: 0 }, Store.get('modProfiles', {}));
     const blank = () => ({
-      name: 'Новый мод', src: '', out: '', key: Store.get('pboSign', {}).key || '', sign: true, keys: true, bin: true,
+      name: 'Новый мод', src: '', out: '', key: Store.get('pboSign', {}).key || '', sign: true, keys: true, bin: true, allowMlod: false,
       exclude: '', disabled: [], deploy: [],
     });
     st.list.forEach((p) => { if (p.bin === undefined) p.bin = true; });
@@ -277,6 +277,8 @@ App.register({
           'В PBO кладётся config.bin, собранный CfgConvert; исходный config.cpp не меняется. Если CfgConvert выдаст ошибку, этот аддон помечается ошибкой (старый PBO остаётся), остальные собираются. p3d не бинаризуются.'),
         UI.tipChip('opt.sign', p.sign, (v) => { p.sign = v; save(); showSign(); renderAddons(); renderDest(); },
           'Подписать PBO вашим ключом через DSSignFile. У пересобранных PBO старые подписи удаляются.'),
+        UI.tipChip('opt.allowMlod', !!p.allowMlod, (v) => { p.allowMlod = v; save(); },
+          'Игра бинаризует MLOD-модели при каждой загрузке: техника при спавне подвисает на секунды, PBO в разы тяжелее. По умолчанию сборка с такими p3d останавливается (старый PBO не трогается). Включайте только если MLOD нужен намеренно.'),
         keysChip);
 
       // Дополнительно

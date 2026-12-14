@@ -74,6 +74,14 @@ internal sealed partial class Rpc
             try
             {
                 var files = await Task.Run(() => PboArchive.ListFiles(folder, excl.Count > 0 ? excl : null, output));
+                var mlod = await Task.Run(() => PboArchive.FindMlod(files));
+                if (mlod.Count > 0)
+                {
+                    var text = $"{mlod.Count} p3d не бинаризованы (MLOD): {PboArchive.DescribeMlod(mlod)}";
+                    if (!Bool(p, "allowMlod"))
+                        throw new InvalidOperationException(text + ". Игра бинаризует такие модели при каждой загрузке (подвисание при спавне, PBO в разы тяжелее). Бинаризуйте модели (vkit build / Binarize) или включите «Разрешить MLOD».");
+                    Log("warn", text + " — разрешено", "PBO");
+                }
                 if (bin)
                 {
                     var b = await BinarizeConfigs(files, folder);

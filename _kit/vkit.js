@@ -10,6 +10,7 @@ const HELP = `vkit — общий инструмент техники
   node vkit.js env                              найденные пути игры, инструментов и модов
   node vkit.js check <машина> [--all]           проверки без сборки
   node vkit.js build <машина> [--work <папка>] [--install [<папка мода>]] [--all]
+  node vkit.js verify <PBO | папка>             модели в готовых PBO: все ли ODOL (MLOD в PBO — подвисание в Зевсе, вес ×N)
   node vkit.js info <файл.p3d>                  LOD'ы, число точек и граней, масса, свойства
   node vkit.js sel <файл.p3d> <regex> [--points] в каких LOD есть выделение (прокси, точки Memory)
   node vkit.js compare <папка А> <папка Б>      побайтная сверка двух деревьев файлов
@@ -46,6 +47,22 @@ const commands = {
   build({ pos, opt }) {
     const { build } = require('./lib/build.js');
     build(require('./lib/project.js').load(pos[0]), opt);
+  },
+  verify({ pos }) {
+    const scan = require('./lib/pbo_scan.js');
+    if (!pos[0]) throw new Error('node vkit.js verify <файл.pbo | папка с PBO | папка мода>');
+    const root = path.resolve(pos[0]);
+    const dir = fs.statSync(root).isDirectory() ? (fs.existsSync(path.join(root, 'addons')) ? path.join(root, 'addons') : root) : null;
+    const files = dir ? fs.readdirSync(dir).filter(f => /\.pbo$/i.test(f)).map(f => path.join(dir, f)) : [root];
+    let bad = 0, withModels = 0;
+    for (const f of files) {
+      let m; try { m = scan.models(f); } catch (e) { console.log(`${path.basename(f)}: не прочитан (${e.message})`); continue; }
+      if (!m.odol.length && !m.mlod.length && !m.other.length) continue;     // без моделей — не интересен
+      withModels++;
+      if (scan.check(f).length) bad++;
+    }
+    console.log(`\nPBO с моделями: ${withModels}, с проблемами: ${bad}`);
+    if (bad) process.exitCode = 1;
   },
   info({ pos }) {
     const M = require('./lib/mlod.js');

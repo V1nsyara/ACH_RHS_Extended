@@ -20,6 +20,7 @@ internal sealed partial class Rpc
         public bool Sign = true;
         public bool Keys = true;     // put the .bikey into <out>\keys
         public bool Bin = true;      // rapify config.cpp → config.bin inside the PBO (sources untouched)
+        public bool AllowMlod = false;     // pack non-binarized (MLOD) p3d anyway; by default such an addon is not built
         public string Exclude = "";
         public List<string> Disabled = [];
         public List<string> Deploy = []; // extra folders (mod roots or addons folders) to copy the result into
@@ -268,6 +269,15 @@ internal sealed partial class Rpc
                 bool rebuild = force || a.State != "same";
                 if (rebuild)
                 {
+                    // models are packed as they are (no Binarize here): MLOD in a PBO freezes the game on spawn, so stop before touching the old PBO
+                    var mlod = await Task.Run(() => PboArchive.FindMlod(a.Files));
+                    if (mlod.Count > 0)
+                    {
+                        var text = $"{mlod.Count} p3d не бинаризованы (MLOD): {PboArchive.DescribeMlod(mlod)}";
+                        if (!m.AllowMlod)
+                            throw new InvalidOperationException(text + ". Игра бинаризует такие модели при каждой загрузке (подвисание при спавне, PBO в разы тяжелее). Бинаризуйте модели (vkit build / Binarize) или включите «Разрешить MLOD». Старый PBO не тронут.");
+                        Log("warn", $"{a.Name}: {text} — разрешено в профиле", "МОД");
+                    }
                     // rapify first: if CfgConvert fails, the old PBO and its signatures stay as they were
                     var packFiles = a.Files;
                     string tempBin = null;
@@ -431,11 +441,12 @@ internal sealed partial class Rpc
         var rows = new List<object>();
         var signers = new List<BiKey>();
         int valid = 0, invalid = 0, unsigned = 0, clash = 0, mineMissing = 0;
+        var mlodFound = new List<(string, List<(string Name, long Size)>)>();
         foreach (var f in pbos)
         {
             List<SignState> s;
             string error = null;
-            try { s = SignInfo(PboArchive.Open(f), selected, known); }
+            try { var arc = PboArchive.Open(f); s = SignInfo(arc, selected, known); var ml = arc.MlodModels(); if (ml.Count > 0) mlodFound.Add((f, ml)); }
             catch (Exception e) { s = []; error = e.Message; }
             if (error == null && s.Count == 0) unsigned++;
             valid += s.Count(x => x.Valid);
@@ -475,6 +486,8 @@ internal sealed partial class Rpc
         if (pbos.Count == 0) Issue("warning", "PBO не найдены (ищутся в addons, optionals или в самой папке)");
         if (invalid > 0) Issue("danger", $"Недействительных подписей: {invalid} — PBO менялись после подписи, сервер их не пустит");
         if (unsigned > 0) Issue("warning", $"PBO без подписи: {unsigned}");
+        foreach (var (pbo, list) in mlodFound)
+            Issue("warning", $"{Path.GetFileName(pbo)}: модели не бинаризованы (MLOD): {PboArchive.DescribeMlod(list.Select(x => (x.Name, x.Size)).ToList())} — игра бинаризует их при каждой загрузке");
         if (orphans.Count > 0) Issue("warning", $"Лишние .bisign без своего PBO: {orphans.Count} ({string.Join(", ", orphans.Take(5))}{(orphans.Count > 5 ? ", …" : "")})");
         if (clash > 0) Issue("warning", $"Подписи другим ключом с тем же именем, что у вашего: {clash}");
         foreach (var k in signers.Where(k => !modKeys.Any(x => x.Key.SameKey(k))))
