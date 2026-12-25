@@ -1,0 +1,23 @@
+{
+  "name": "ACH_HMMWV",
+  "base": "rhs",
+  "faceOrder": {
+    "reference": {
+      "ACH_HMMWV_Avenger.p3d": "rhsusf\\addons\\rhsusf_hmmwv\\rhsusf_m998_2dr.p3d",
+      "ACH_HMMWV_Hawkeye.p3d": "rhsusf\\addons\\rhsusf_m11xx\\rhsusf_m1152.p3d"
+    },
+    "alias": {
+      "ach_hmmwv_hk_wdl_co.paa|ach_hmmwv_hk.rvmat": "rhsusf_m1151_ext_d_co.paa|rhsusf_m1151_ext.rvmat",
+      "ach_hmmwv_hk_ammo_wdl_co.paa|ach_hmmwv_hk_ammo.rvmat": "rhsusf_m1151_ext_d_co.paa|rhsusf_m1151_ext.rvmat",
+      "ach_hmmwv_hk_m119_wdl_co.paa|ach_hmmwv_hk_m119.rvmat": "rhsusf_m1151_ext_d_co.paa|rhsusf_m1151_ext.rvmat"
+    },
+    "keepRuns": true,
+    "interior": "m998_interior",
+    "own": "ach_hmmwv"
+  },
+  "modelCfg": [
+    "avenger/src/models/model.cfg",
+    "hawkeye/src/models/model.cfg"
+  ],
+  "install": "T:\\Arma3\\Готовая сборка для AB\\ACH 141 Pack"
+}

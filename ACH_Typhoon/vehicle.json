@@ -68,6 +68,16 @@
       "title": "разрушенные колёса К-53949"
     },
     {
+      "script": "src/tools/k53949_wheel_shadow.js",
+      "fn": "wheelShadow",
+      "title": "тени колёс К-53949 по профилю колеса"
+    },
+    {
+      "script": "src/tools/drok_gunnerview.js",
+      "fn": "gunnerView",
+      "title": "камера наводчика 2С41 за кожухом"
+    },
+    {
       "script": "src/tools/audit_ural.js",
       "fn": "lods",
       "title": "LOD’ы Урала"

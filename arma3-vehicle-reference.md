@@ -1,6 +1,6 @@
 # Arma 3: база знаний по созданию техники
 
-Колёсная и гусеничная техника, вертолёты и самолёты. Составлено по BI Wiki и документации ACE3 своими словами, 07.12.2026.
+Колёсная и гусеничная техника, вертолёты и самолёты. Составлено по BI Wiki и документации ACE3 своими словами, 07.12.2026. Дополнено 24–25.12.2026 по сохранённым в PDF страницам вики (49 копий в папке `Bohemia Wiki`); в игре добавленное не проверялось.
 
 ## 0. Как пользоваться
 
@@ -39,6 +39,10 @@
 | 12. Сборка | да | да | да |
 | 13. Проверка | да | да | да |
 | 14. Поддержка ACE3 | да | да | да |
+| 15. Звук | да | да | да |
+| 16. Эффекты | да | да | да |
+
+Катера и корабли: раздел 17.
 
 ### 0.4 Главное правило: имена сквозные
 
@@ -156,13 +160,22 @@
 | `autocenter = 0` | Центр модели = 0,0,0 из p3d. Нужно для прокси |
 | `armor` | Общая прочность, по умолчанию 200. |
 | `prefershadowvolume` | 1 Shadow Volume (по умолчанию), 0 Shadow Buffer |
-| `sbsource` | Чем отбрасывать тень: `explicit`, `visual`, `shadowvolume`, `none` |
-| `lodnoshadow = 1` | Ставится в **визуальном** LOD: он не даёт тени |
+| `sbsource` | Что даёт Shadow Buffer: `explicit` (особые LOD 11000–11999), `visual`, `visualex`, `shadow`, `shadowvolume`, `none` |
+| `lodnoshadow = 1` | Ставится в **визуальном** LOD (разрешения до 900): он не даёт тени |
 | `loddensitycoef` | Скорость смены LOD: меньше = раньше. У BI 0,45–1,25 |
 | `drawimportance` | Меньше = объект раньше исчезает вдали |
 | `forcenotalpha = 1` | Тени на модели с прозрачностью; возможны артефакты |
+| `shadowlod`, `shadowvolumelod`, `shadowbufferlod` | Ставятся в визуальном LOD: какой теневой LOD ему соответствует; -1 не задано |
+| `shadow = hybrid` | Без `sbsource` тень Shadow Buffer берётся из визуальных LOD |
+| `shadowoffset` | Сдвиг против «ряби» теней; без свойства считается по размеру (0,02 при 2,5 м, 0,1 при 10 м) |
+| `frequent = 1` | Объект, расставляемый в большом количестве (инстансинг) |
+| `viewdensitycoef` | Насколько ИИ видит сквозь полупрозрачное |
+| `explosionshielding` | Есть у моделей BI (значения 0,05–1000), на вики не описано |
 
-Имена писать **строчными**.
+- Свойства из таблицы, кроме отмеченных визуальными, ставятся в **Geometry**. Нет LOD Geometry: читаются из первого LOD.
+- Имена писать **строчными**: binarize приводит сам, сторонние инструменты могут нет.
+- `armor` у моделей BI от 1 до 15 000; на итоговую прочность влияют и габариты. `drawimportance` меняет только дальность исчезновения, не выбор LOD.
+- Объектам карты (здания) для любых анимаций нужен `class = house`.
 
 ### 2.8 Точки в Memory LOD `[W]`
 
@@ -182,13 +195,45 @@
 
 ### 2.9 Требования по типам `[W]`
 
-**Колёсная:** Geometry PhysX содержит только корпус, около 60 граней; колёса добавляет движок. Навесное не должно делить выделения с корпусом и стёклами.
+**Колёсная:** Geometry PhysX содержит только корпус, около 60 граней; колёса добавляет движок. Навесное не должно делить выделения с корпусом и стёклами. Стекло на скрываемой детали — два отдельных выделения; запасному колесу свои выделение и узел.
 
 **Гусеничная:** колёса одного борта на одной линии и одного размера.
 
 **Плавающая:** LOD Buoyancy и `buoyancy = 1` (2.2).
 
 **Прокси экипажа:** классы `ProxyDriver`, `ProxyGunner`, `ProxyCommander`, `ProxyCargo`.
+
+### 2.10 Пределы и тонкости LOD `[W]`
+
+**Пределы**
+
+| Что | Предел |
+|---|---|
+| Нормали вершин в одном LOD | 32 768 в старом формате p3d; в версии 70 выше 65 536. Превышение: LOD не виден в Bulldozer или вылет |
+| Geometry от центра модели | Около 50–60 м; дальше пропадают столкновения |
+| Roadway от центра модели | Около 36 м |
+| Roadway с анимированными частями | Меньше 255 точек |
+
+**Geometry и Fire Geometry**
+
+- Масса Geometry не меньше 10, иначе нет столкновения с людьми. Толщина объектов от 0,5 м.
+- Названные свойства Geometry по умолчанию: `canocclude = 0`, `canbeoccluded = 1`.
+- Вертолёт: лопасти и мелкие конструкции из Geometry PhysX вырезать.
+- Гранаты считаются PhysX-объектами: для них работает Geometry PhysX, а не Fire Geometry.
+- Fire Geometry без материала непробиваема и даёт эффект грунта. То же, если при бинаризации не настроен диск `P:` и материалы не найдены.
+- Пластинчатый материал (plate) берёт **меньшее** из своей и смоделированной толщины.
+- Меньше 10 мм пробитие считается ненадёжно: моделировать 10–20 мм и уменьшать толщину своим plate-материалом.
+- Две плиты вплотную моделировать одной деталью: вторую снаряд может не заметить.
+
+**Прочее**
+
+- В визуальных LOD по умолчанию стоит `lodnoshadow = 1`.
+- Точки орудия и частиц в Memory берутся из исходного положения, даже если выделение анимировано. Фары (`Reflectors`) за анимацией следуют.
+- Тени: Shadow Volume 0 держать меньше 1000 треугольников; обычные имена `ShadowVolume 0`, `10`, `1000`.
+- Выделения, начинающиеся с `-` или `.`, не бинаризуются.
+- Имя анимируемого выделения не длиннее 32 символов.
+- Пользовательские значения граней (user face values): 50–60 выгорание при разрушении, 204–208 меньше рассеянного света в кабине.
+- Импорт `.fbx` в Object Builder: имя группы `ИМЯ_LOD###` раскладывает по LOD.
 
 ---
 
@@ -241,7 +286,9 @@ Tangent-space, **X+ Y−**, то есть **DirectX**, как в Unreal Engine.
 | 6 | Френель | Блеск под углом | `#(ai,64,1,1)fresnel(0.4,0.2)` |
 | 7 | Окружение | Отражения | `a3\data_f\env_land_co.paa` |
 
-Френель `fresnel(N,K)`: сталь `3.12,3.87`; алюминий `1.3,7`; титан `3.21,4.01`; медь `2.08,7.15`; по умолчанию `0.4,0.2`.
+Френель `fresnel(N,K)`: железо и сталь `3.12,3.87`; алюминий `1.3,7`; титан `3.21,4.01`; медь `2.08,7.15`; никель `2.59,4.55`; свинец `1.44,4.35`; вольфрам `3.48,2.79`; платина `2.92,5.07`; серебро и кобальт `0.2,3`; золото `0.3,3`; по умолчанию `0.4,0.2`.
+
+В rvmat бывают ещё `class StageTI` (тепловизорная карта, 3.8) и `useWorldEnvMap = "true"`.
 
 ### 3.5 Шаблон rvmat
 
@@ -268,7 +315,7 @@ class Stage6 { texture="#(ai,64,1,1)fresnel(0.4,0.2)"; uvSource="none"; };
 | Параметр | Смысл |
 |---|---|
 | `ambient`, `diffuse` | Цвет в тени / на солнце. Обычно **равны**; контраст материалом не исправлять |
-| `forcedDiffuse` | Подсветка в тени. Для техники 0 |
+| `forcedDiffuse` | Просвечивание (свет на поверхности в тени). Для техники 0; часть шейдеров работает с ним плохо |
 | `emmisive` | Свечение (фары, лампы). Само ничего не освещает |
 | `specular`, `specularPower` | Сила и резкость блика |
 
@@ -279,14 +326,58 @@ class Stage6 { texture="#(ai,64,1,1)fresnel(0.4,0.2)"; uvSource="none"; };
 | `NoZWrite` | Наклейки и номера поверх корпуса: убирает артефакты тени |
 | `NoAlphaWrite` | Двухпроходное стекло |
 | `AlphaTest32/64/128` | Сетки, листва: жёсткая граница прозрачности |
+| `AddBlend` | Цвет прибавляется к фону (огонь) |
+| `NoColorWrite` | Грань пишет только альфу и Z-буфер |
 
-Материал Fire Geometry ссылается на `.bisurf` через `surfaceInfo`. Там `bulletPenetrability` и `thickness` (мм).
+Ещё есть `NoTiWrite`, `NoReceiveShadow`, `NoLODBlend`, `LandShadow`, `Road`.
+
+**Как считается цвет** (упрощённо): `текстура × (diffuse × свет × освещённость + ambient) + specular × освещённость`.
+
+- Реалистично, когда `diffuse + forcedDiffuse + блик` не больше 1; обычный `diffuse` 0,4–0,8.
+- Всегда в тени (внутренности): `diffuse = 0` и умерить `specular`.
+- С объёмными тенями (stencil) блики остаются и в тени, а при `ambient` ≠ `diffuse` и ненулевом `forcedDiffuse` цвет в тени неверен.
+- `uvSource`: `none`, `tex`, `tex1`, `pos`, `norm`, `worldPos`, `worldNorm`, `texShoreAnim`, `texCollimator`, `texCollimatorInv`. `Filter`: по умолчанию `Anizotropic`, есть `Point`, `Linear`, `Trilinear`.
+
+Материал Fire Geometry ссылается на `.bisurf` через `surfaceInfo`. Поля `.bisurf`:
+
+| Поле | Смысл |
+|---|---|
+| `bulletPenetrability` | Сколько мм проходит пуля на 1000 м/с |
+| `thickness` | Толщина стенки в мм у полой (неоднородной) детали |
+| `density` | Плотность однородного тела, кг/м³ |
+| `rough`, `dust` | Шероховатость, пыль |
+| `soundEnviron`, `isWater` | Звуковое окружение, признак воды |
 
 ### 3.7 Ловушки `[W]`
 
 - Super принимает `_NO`/`_NOHQ` и `_SMDI`. `_SM` **не поддерживается**.
 - **Multimaterial для техники не подходит:** нет френеля.
 - Для MC и AS вики советует второй UV (`tex1`), но в её умолчаниях `tex`.
+
+### 3.8 Тепловизорная карта `_ti_ca` `[W]`
+
+Страница короткая и старая (категория Arma 2), проверять в тепловизоре.
+
+| Канал | Что задаёт |
+|---|---|
+| R | Нагрев от солнца. Обычно весь белый: значения остывания из конфига не меняются |
+| G | Серый 3D-шум и карты освещения; светлое = узлы, которые греются при заведённой машине |
+| B | Чёрный; белым движущиеся части (колёса, шины) |
+| A | Тепло тела у людей и нагрев стволов у оружия и башен |
+
+Подключение в rvmat:
+
+```cpp
+class StageTI { texture = "a3\data_f\default_vehicle_ti_ca.paa"; };  // ванильная заглушка
+```
+
+### 3.9 Инструменты `[W]`
+
+- TexView 2: размеры только степени двойки, в Arma 3 до 4096. Тип сжатия определяется **именем файла**.
+- Другие суффиксы: `_NO` нормали, `_NOVHQ` нормали высокого качества, `_NS` нормали с блеском в альфе, `_LCO` / `_MCO` карты ландшафта.
+- Пакетная конвертация: `Pal2PacE x:\Test\*.tga`; `-size=<n>` задаёт размер.
+- Binarize: копирует текстуры и материалы модели в путь `-textures`; нужные прокси должны лежать в текущей папке.
+- `textures.lst` в корне аддона: перечисленные текстуры конвертируются принудительно (например, TI-карты, на которые модель не ссылается). Пути с префиксом проекта.
 
 ---
 
@@ -300,6 +391,8 @@ class Stage6 { texture="#(ai,64,1,1)fresnel(0.4,0.2)"; uvSource="none"; };
 - Наследование: `sectionsInherit` для секций, `skeletonInherit` для костей `[W]`. Забыл: родительские секции или кости не попадут в модель.
 - Файлы `[W]`: `model.cfg`, `<имя папки>.cfg`, `<имя p3d>.cfg`. **Если в папке есть `model.cfg` и `<папка>.cfg`, читается только второй.**
 - Обрабатывается при бинаризации `[W]`: **после правки пересобрать PBO**.
+- Модель описана и в model.cfg, и в основном конфиге: берётся model.cfg `[W]`.
+- `sectionsInherit` объявлять в каждом классе модели, который добавляет кости `[W]`, старое.
 
 ### 4.2 Типы и поля анимаций `[W]`
 
@@ -318,6 +411,7 @@ class Stage6 { texture="#(ai,64,1,1)fresnel(0.4,0.2)"; uvSource="none"; };
 | `memory` | Ось в Memory LOD, по умолчанию да |
 | `minValue` / `maxValue` | Диапазон источника |
 | `sourceAddress` | За диапазоном: `clamp` (по умолчанию, стоп), `loop`, `mirror` |
+| `centerFirstVertex = true` | С `rotationX/Y/Z` без оси: центр вращения берётся по первой вершине выделения (вспышка) |
 
 ### 4.3 Источники: оружие и наземная техника `[W]`
 
@@ -331,6 +425,11 @@ class Stage6 { texture="#(ai,64,1,1)fresnel(0.4,0.2)"; uvSource="none"; };
 | `reload` | 1 в момент выстрела → 0 за время перезарядки: откат, вспышка |
 | `reloadMagazine` | У техники: 1 в начале смены → 0 в конце |
 | `isEmpty`, `hasMagazine` | Магазин пуст / есть |
+| `isEmptyNoReload` | Пуст и не перезаряжается (затворная задержка) |
+| `trigger` | Ход спускового крючка |
+| `zeroing1`, `zeroing2` (`zeroing.N`) | Номер текущей дальности в `discreteDistance[]` |
+| `weaponMode`, `weaponMuzzle` | Номер режима огня / выбранного `muzzle` |
+| `isSelected` | Оружие выбрано |
 
 Несколько стволов у оружия: индекс через точку (`reload.0` первый, `.1` второй, `.-1` выбранный).
 
@@ -347,6 +446,19 @@ class Stage6 { texture="#(ai,64,1,1)fresnel(0.4,0.2)"; uvSource="none"; };
 | `propeller`, `inWater`, `altSurface` | Вода: винт, признак, высота над дном (волноотражатель) |
 | `activeSensorsOn`, `activeSensorsPhase` | Радар включён; вращение антенны |
 | `turretGunTemp`, `engineTemp`, `wheelsTemp` | Нагрев |
+| `damper` | Подвеска (работает с `translationY`) |
+| `camElev` | Подъём камеры отдельно от орудия (`elevationMode` больше 0) |
+| `throttle`, `brake` | Газ 0–1; тормоз **0–0,5** |
+| `drivingstickLeft`, `drivingstickRight` | Рычаги гусеничной машины: 1 при полной тяге борта |
+| `damageTracks`, `damageWheels` | Урон гусениц / колёс, как в панели машины |
+| `vehicleTransporting`, `vehicleTransported`, `slingloaded` | Везёт машину; саму везут внутри; саму несут на подвеске |
+| `isPiP` | Картинка в картинке включена в настройках |
+| `gmeter`, `gmeterx/y/z` | Перегрузка |
+| `clockHour`, `clockHour24`, `clockMinute`, `clockSecond` | Часы в кабине |
+| `objRandom`, `timeRndOffset` | Постоянное случайное число объекта; `time` со случайным сдвигом |
+| `userPositionHashedInit` | Случайная начальная фаза из `initPhaseArray[]` |
+
+**Ракеты** `[W]`: `state` (0 запуск, 1 разгон, 2 полёт), `initTime` (0 → значение из CfgAmmo), `thrusttime`. Для `rudder` и `elevator` пределы движок считает сам: `maneuvrability` × ±0,25.
 
 Урон узла `[W]`: в AnimationSources класс с `source = "Hit"` и `hitpoint`, например `class HitAvionics {source = "Hit"; hitpoint = "HitAvionics";};`.
 
@@ -379,6 +491,8 @@ class EventHandlers: EventHandlers {
 ```
 
 IK рук: неверное имя кости или её скрытие **роняет игру**.
+
+**IK рук в позах** `[W]`: в позе `leftHandIKCurve[]` и `rightHandIKCurve[]` = 1; у машины `driverLeftHandAnimName` / `driverRightHandAnimName` = кость руля (по умолчанию `drivewheel`), `gunnerLeftHandAnimName` / `gunnerRightHandAnimName` = кости рукоятей оружия.
 
 ### 5.2 AnimationSources `[W]`
 
@@ -434,7 +548,32 @@ textureList[] = {"Woodland", 1}; // один вариант = всегда он
 - Она читает `animationList[]`: пары «источник, вероятность». **Список наследуется от родителя.**
 - Источник может менять массу (`mass`) и блокировать места (`lockCargo[]`).
 - Навесное скрывать в обработчике `killed`.
-- Отключить в миссии: `disableRandomization[] = {"ACH_Vehicle_Base"};` в description.ext.
+- Отключить в миссии: `disableRandomization[] = {"ACH_Vehicle_Base"};` в description.ext. Принимает имя объекта, класс или целый вид (`"AllVehicles"`, `"Air"`, `"Car"`).
+- Обработчик выполнять только там, где машина локальна: `if (local (_this select 0)) then {...};`.
+
+**Поля источника для навесного** (`AnimationSources`) `[W]`:
+
+| Поле | Смысл |
+|---|---|
+| `displayName`, `author` | Как источник виден в Виртуальном гараже |
+| `mass` | Прибавка массы при фазе 1, можно отрицательную |
+| `lockCargo[]` + `lockCargoAnimationPhase` | При этой фазе (по умолчанию 0) закрыть указанные пассажирские места |
+| `forceAnimate[]` + `forceAnimatePhase` | При этой фазе принудительно выставить другие источники: `{"источник", фаза, ...}` |
+| `onPhaseChanged` | Код, который вызывается функцией при смене фазы |
+
+**Шаблоны в миссии:** `class CfgVehicleTemplates` в description.ext задаёт свои варианты: `displayName`, `author`, `factions[]`, `textureList[]` или прямые `textures[]` / `materials[]`, `animationList[]`. Есть `textures[]`: `textureList[]` игнорируется.
+
+### 5.6 Посадка, высадка, топливо `[W]`
+
+| Параметр | Смысл |
+|---|---|
+| `preciseGetInOut`, `cargoPreciseGetInOut` | Где точка посадки: 0 `memoryPointGetIn...`, 1 центр модели, 2 прокси места |
+| `getInRadius` | Дистанция посадки: 2,5 по умолчанию, танк 3,5, корабль 10 |
+| `driverReversedGetOut = 0`, `cargoReversedGetOut[]`, `gunnerReversedGetOut` | 0: выйдя, боец смотрит на машину (с 2.04) |
+| `cargoIsCoDriver[]` | Какие пассажирские места впереди; элементов по числу мест |
+| `memoryPointExhaust`, `memoryPointExhaustDir` | Точки выхлопа в Memory |
+| `secondaryExplosion` | Взрыв при уничтожении. Отрицательное: сила из топлива и боезапаса, умноженная на модуль; 0: только горит; положительное: по `hit` класса `FuelExplosion`. Источники описывают по-разному |
+| `fuelCapacity` | Считать условными единицами. Для `tankx` расход зависит только от оборотов: `fuelCapacity ≈ (8E-7 × обороты + 0,001) × секунды` |
 
 ---
 
@@ -455,7 +594,7 @@ textureList[] = {"Woodland", 1}; // один вариант = всегда он
 - `boneName` = кость **подвески**, не видимого колеса.
 - Ведущее и направляющее колёса: `maxCompression = 0`, `maxDroop = 0`. **Противоречие в вики:** страница Handling требует, чтобы хотя бы одно было больше 0. При ошибках PhysX поставить 0,01.
 - Старт: `MOI = 50`, `dampingRate = 0.1`, `dampingRateInAir = 8000`, ход 0,15.
-- `tankTurnForce`: начать с 11 × масса машины.
+- `tankTurnForce`: начать с 11 × масса машины. `tankTurnForceAngSpd` (рад/с, по умолчанию 4): при этой скорости поворота сила доходит до нуля; `tankTurnForceAngMinSpd`: с какой начинает убывать.
 - Подвеска в model.cfg: `translation`, `source = "damper"`, `offset0` = maxCompression, `offset1` = -maxDroop.
 
 ### 6.3 Колёсная `[W]`
@@ -464,6 +603,8 @@ textureList[] = {"Woodland", 1}; // один вариант = всегда он
 - Подвеска: ось длиной в ход, `translation`, `source = "damper"`, `offset0 = 0.5`, `offset1 = -0.5`.
 - `steering = 1` у управляемых колёс, `maxHandBrakeTorque = 0` у передних.
 - `differentialType`: `all_`, `front_`, `rear_` + `open` или `limited`. По умолчанию `all_limited`.
+- `frontRearSplit` (для `all_`, по умолчанию 0,5): больше 0,5 — больше момента вперёд.
+- `frontBias`, `rearBias`, `centreBias` (для `limited`, не меньше 1, по умолчанию 1,3): насколько колёсам или осям можно расходиться по оборотам.
 
 **Подвеска**
 
@@ -487,19 +628,61 @@ MOI              = 0,5 × масса колеса × радиус²
 | Буксует на старте | `thrustDelay` или `MOI` выше |
 | Колесо входит в корпус | `maxCompression` ниже |
 
+**Параметры колеса** (подкласс в `class Wheels`) `[W]`
+
+| Параметр | По умолчанию | Смысл |
+|---|---|---|
+| `side` | `"right"` | Борт: у левых колёс задать `"left"` |
+| `width` | 0,3 × радиус | Cars пишет «не используется», Handling — «влияет на столкновения колеса» |
+| `mass` | 10 | Колесо с шиной, обычно 20–80 кг |
+| `maxBrakeTorque` / `maxHandBrakeTorque` | 2500 / 2 × тормоз | Н·м |
+| `suspTravelDirection[]` | {0,-1,0} | Направление хода подвески |
+| `suspForceAppPointOffset` | центр колеса | Точка приложения силы подвески; слишком низко — машина кренится внутрь поворота |
+| `tireForceAppPointOffset` | центр колеса | Точка приложения силы шины |
+| `latStiffX` / `latStiffY` | 25 / 180 | Боковая жёсткость шины; вики советует 2–3 / около 18 |
+| `longitudinalStiffnessPerUnitGravity` | 10000 | Продольная жёсткость |
+| `frictionVsSlipGraph[]` | {{0,1},{0.5,1},{1,1}} | Трение в зависимости от проскальзывания |
+
+- Расчёт по умолчанию: `springStrength = sprungMass × 25`, `springDamperRate = 0,4 × 2 × √(k × m)`. Для устойчивости `√(m / k) / шаг расчёта` больше 5.
+- `dampersBumpCoef`: только вид, как амортизаторы отвечают на мелкие неровности; на езду не влияет.
+
+**Стабилизаторы поперечной устойчивости** `[W]`: `antiRollbarForceCoef` (0 выключает), `antiRollbarForceLimit` (2 хватает почти всем), `antiRollbarSpeedMin` / `Max` (ниже Min сила 0, к Max растёт до полной).
+
+**Руль игрока** `[W]` (ИИ рулит по `turnCoef`, `steerAheadSimul`, `steerAheadPlan`, `predictTurnSimul`, `predictTurnPlan`):
+
+```cpp
+class PlayerSteeringCoefficients {
+  turnIncreaseConst = 0.3;   // общая чуткость: выше = быстрее
+  turnIncreaseLinear = 1.0;  // выше = на скорости тупее, на малой острее
+  turnIncreaseTime = 1.0;    // плавность около центра
+  turnDecreaseConst = 5.0;   // возврат колёс в центр
+  turnDecreaseLinear = 3.0;
+  turnDecreaseTime = 0.0;
+  maxTurnHundred = 0.7;      // доля угла руля на 100 км/ч
+};
+```
+
 ### 6.4 Двигатель и КПП `[W]`
 
 - `enginePower` в кВт. `peakTorque` в Н·м.
 - `maxOmega = обороты × 2 × 3,1416 / 60`. `minOmega` так же для холостых.
 - `idleRpm`, `redRpm`: **только звук**.
-- `torqueCurve[]`: до 8 точек.
+- `torqueCurve[]`: до 8 точек {обороты/максимум, доля `peakTorque`}; по умолчанию {{0,0.8},{0.33,1},{1,0.8}}. Без `peakTorque` движок считает его из `enginePower`.
 - `maxSpeed` км/ч: ограничитель, не мощность.
-- `latency` **больше** `switchTime`, иначе машина тормозит на переключениях.
+- `latency` **больше** `switchTime`, иначе машина тормозит на переключениях. По умолчанию 2,0 и 0,01; для `switchTime` советуют около 0,3.
+- `changeGearType`: `"effective"` (по умолчанию) или `"rpmratio"` с `changeGearOmegaRatios[]` (пары «макс, мин» нормированных оборотов на передачу).
 - `GearboxRatios[]`: **одна** задняя (минус), **одна** нейтраль (0), передние **по убыванию**.
 - `changeGearMinEffectivity[]`: значений столько же, сколько передач; нейтраль 0,15, остальные 0,95.
-- Нулевые `dampingRate...` делают симуляцию неустойчивой.
-- `accelAidForceCoef`: искусственная помощь. Сначала настроить с 0.
-- `terrainCoef`: больше = медленнее по бездорожью. У ванильных колёсных БТР 1,5.
+- `dampingRateFullThrottle` / `...ZeroThrottleClutchEngaged` / `...Disengaged`: по умолчанию 0,08 / 2,0 / 0,35, обычно 0,25–3. Нулевые делают симуляцию неустойчивой.
+- `engineMOI` 1,0, `clutchStrength` 10: трогать только для тонкой настройки.
+- `thrustDelay`: за сколько секунд тяга с места растёт от 0 до 1. **Противоречие:** Handling называет 0,5 минимумом и умолчанием, Cars советует 0,2. Колёса буксуют на старте: поднять.
+- `brakeIdleSpeed` (м/с): ниже этой скорости машина сама тормозит.
+- `slowSpeedForwardCoef` 0,3 и `normalSpeedForwardCoef` 0,85: доля тяги на медленном и обычном ходу.
+- `turnCoef` (по умолчанию 2,0): наибольший угол поворота колёс.
+- `accelAidForceCoef`: искусственная помощь при разгоне, **по умолчанию 5**, исчезает к `accelAidForceSpd` (м/с, 5). Настроить сначала с 0.
+- `terrainCoef`: больше = медленнее по бездорожью. У ванильных колёсных БТР 1,5; MRAP 1–1,5; грузовики 1,8–3; легковые 2,5–4,5. Умолчание в Handling 1,0, на странице CfgVehicles 3,0.
+
+**`class complexGearbox`** `[W]`: `GearboxRatios[]`, `TransmissionRatios[]` (итог = передача × раздатка, обычно `{"High", число}`; итоги разных передач не должны совпадать), `moveOffGear` (с какой передачи трогаться, 1), `driveString`, `neutralString`, `reverseString`. Коробку движок всегда считает полным автоматом, передачи может перескакивать.
 
 ### 6.5 Плавание `[W]`
 
@@ -639,6 +822,7 @@ mainRotorSpeed = 1.0;  backRotorSpeed = 1.5; // минус = в другую с�
 
 - **`stallSpeed` движок не читает**, считает от `maxSpeed`. Задать своё: `stallSpeedForced` (с 2.22).
 - Arma не считает срыв потока по крыльям: `draconicTorqueYCoef` должен сам опускать нос при потере скорости.
+- Подняв `draconicTorque...`, усиливать и соответствующий руль с `draconicForce...`, иначе игрок перестаёт управлять по этой оси.
 - `driveOnComponent[]` устарел: с 1.68 колёса PhysX.
 
 ```
@@ -677,7 +861,7 @@ mainRotorSpeed = 1.0;  backRotorSpeed = 1.5; // минус = в другую с�
 
 Управление на висении: `VTOLPitchInfluence` 3, `VTOLRollInfluence` 10, `VTOLYawInfluence` 6 (Blackfish). Анимация `thrustVector`.
 
-**Прыжки и выброс:** `cargoCanEject = 1` для десантирования, `ejectSpeed[]` {x, y, z} м/с: Wipeout {0,60,0}, Blackfish {0,-2,0}.
+**Прыжки и выброс:** `cargoCanEject = 1` для десантирования, `ejectSpeed[]` {x, y, z} м/с для всех мест, второе число вверх: Wipeout {0,60,0}, Caesar {0,0,3} (вперёд), Blackfish {0,-2,0}.
 
 ### 7.6 Пилоны `[W]`
 
@@ -710,6 +894,31 @@ class Components: Components {
 - `initSpeedY = -25`: отброс ракеты вниз при сходе.
 - Анимации: `bay.X`, `pylonReadyPos.X`, `pylonIsEmpty.X`, `pylonReload.X`, `pylonRevolving.X`.
 
+**Параметры пилона и магазина**
+
+| Параметр | Смысл |
+|---|---|
+| `attachment` | Что висит по умолчанию |
+| `priority` | Порядок расхода пилонов |
+| `turret[]` | Кто управляет: `{}` пилот, `{0}` стрелок |
+| `mirroredMissilePos = N` | Пилон зеркален пилону N |
+| `mirrorMissilesIndexes[]` (магазин) | Порядок ракет на зеркальной стороне, например `{2,1,3}` |
+| `initSpeedZ` (магазин) | Отброс вбок при сходе |
+| `muzzlePos`, `muzzleEnd` (магазин) | Для подвесных пушек и блоков НАР без прокси ракет |
+
+- `pylonWeapon` добавляется сам при установке магазина. Если на машине уже есть оружие, принимающее этот магазин, второе не добавится.
+- Отсек `class Bays`: `bayOpenTime`; `openBayWhenWeaponSelected` (-1 держать открытым, 0 закрыть после последней ракеты); `autoCloseWhenEmptyDelay`.
+
+**Скрипты:** `setPylonLoadout [пилон, магазин, forced, turretPath]`, `setPylonsPriority`, `animateBay` / `animatePylon` (-1 вернуть управление движку; пуск возможен только при 1 у обоих), `ammoOnPylon`, `setAmmoOnPylon`, `getCompatiblePylonMagazines`, `getAllPylonsInfo`.
+
+**Пилоны без оружия (generic pylons):** магазин с параметром `simulation`; оружие и боезапас не добавляются.
+
+| `simulation` | Что делает |
+|---|---|
+| `generic` | Сам ничего; логика в `class EventHandlers` (`Added`, `Removed`) |
+| `fuel` | Подвесной бак, `fuelCapacity`. Снятие бака убирает лишь то топливо, что не помещается в основной |
+| `components` | Набор `class Components`: `FuelTankComponent`, `AdditionalSensorsComponent` (сенсоры, `animDirection` из точки модели подвески), `CameraComponent` (прицельный контейнер: заменяет `pilotCamera`, второму пилоту не назначить; с `Reflectors` даёт прожектор) |
+
 ### 7.7 Катапульта `[W]`
 
 Только одноместные самолёты, функция `BIS_fnc_planeEjection`.
@@ -720,6 +929,14 @@ class Components: Components {
 4. model.cfg: `hide` для кресла и фонаря (`user`, `hideValue = 0.001`), `translation` для вылета кресла.
 5. Кресло и фонарь: отдельные классы техники.
 
+Подробности по заголовку функции `[W]`:
+
+- Вызов: `[самолёт, задержка] spawn BIS_fnc_planeEjection`; обычно из своего `class UserActions` с `shortcut = "Eject"`.
+- Звуки: `EjectionSoundExt`, `EjectionSoundInt`. Ванильные образцы: `B_Ejection_Seat_Plane_Fighter_01_F`, `Plane_Fighter_01_Canopy_F`, `Steerable_Parachute_F`.
+- AnimationSources: скрытия `animPeriod = 0.001`; вылет кресла `ejection_seat_motion` с `animPeriod = 0.25`.
+- model.cfg вылета: `translation`, `begin = "tns_ejection_seat"`, `end = "tns_ejection_seat_e"`, `offset1 = 3.0`.
+- `pos_eject` обязана входить в анимируемое выделение кресла: к ней крепится кресло с пилотом.
+
 ### 7.8 Узлы повреждений
 
 **Самолёт `[W]`**
@@ -728,7 +945,7 @@ class Components: Components {
 |---|---|---|
 | HULL | `HitHull` | Корпус |
 | ENG | `HitEngine`, `HitEngine2` | Тяга; при двух двигателях по половине |
-| FUEL | `HitFuel`, `HitFuel2` | Утечка: при уроне 0,9 останется 0,1 топлива |
+| FUEL | `HitFuel`, `HitFuel2` | Утечка: при уроне 0,9 останется 0,1 топлива; при двух баках каждый отвечает за половину |
 | CTRL | `HitLAileron`, `HitRAileron`, `HitLCElevator`, `HitRElevator`, `HitLCRudder`, `HitRRudder` | Управление |
 | INST | `HitAvionics` | HUD и шлем; **экраны в кабине сами не гаснут** |
 | GEAR | **узла нет** | Шасси ломает PhysX при жёсткой посадке |
@@ -766,7 +983,22 @@ class MFD_Damage_Hide {
 
 Нужна только для `helicopterRTD`. Работает, если расширенная модель включена у игрока. Самый трудоёмкий путь: требует реальных данных о машине.
 
-**Осторожно:** документация версии 4.0 (Take On Helicopters), в Arma 3 версия 4.1.1. Известные отличия `[S]`: `maxPower` → `emergencyPowerHP`; у `DriveTrains` убраны пределы момента; переделан раздел управления. Брать за основу **ванильный XML**, а не эту схему.
+**Осторожно:** документация XML версии 4.0 (Take On Helicopters), в Arma 3 версия 4.1.1. Брать за основу **ванильный XML**, а не эту схему.
+
+Отличия 4.1.1 `[W]`:
+
+| Раздел | 4.0 | 4.1.1 |
+|---|---|---|
+| `Fuselage` | `CoPX/Y/Z` | `forceExertionPnt...` |
+| `Engines` | `maxPower` | `emergencyPowerHP` |
+| `DriveTrains` | пределы момента `maximumContinuous`, `takeoff` | убраны |
+| `ControlSystem` | `FCSComponent` | `CSComponent`; добавлен `rotorBrake` |
+| `Rotors` | `updateSubstepCount="360"` | `maxIntegrationStepSizeDeg="1.0"` |
+| `GroundContacts` | `gearDragCoefficient`, `gearReferenceArea` | убраны |
+
+Новое в 4.1.1: `Blades rootCutout` и `tipLossFactor`, `InducedVelocity groundEffectFactor` с `InducedVelocityTable`, `VortexRingState`, `Perturbation`, `RoughnessBoundaries`.
+
+**Вихревое кольцо:** при малой горизонтальной и большой вертикальной скорости тяга резко падает; выход только набором горизонтальной скорости. Тяжёлый вертолёт входит в него труднее.
 
 ```
 <GenHeli600 version="1.0">
@@ -785,10 +1017,10 @@ class MFD_Damage_Hide {
 - **Винты:** несущий `FGRotorBladeElementTheory` (точнее), рулевой `FGRotorMomentumTheory` (дешевле).
   - Геометрия: `Position`, `Tilt` (плюс = вправо/назад), `Blades` (радиус, хорда, число), `Rotation clockwise`.
   - `DesignRPM`, `groundEffectFactor` (влияние земли), таблицы подъёма и сопротивления. **Углы атаки от -180 до 180, число Маха с 0.**
-- **Двигатель** `ConstantRPMEngine`: сам держит обороты через ПИД.
+- **Двигатель** `ConstantRPMEngine`: сам держит обороты через ПИД. `maxTorque` (Н·м) обязателен; мощности `takeOff` и `maximumContinuous` в расчёте не участвуют; `throttleAlwaysFull` по умолчанию true. Пределы момента и повреждения задаются в config.cpp.
 
 ```
-Pmax = emergencyPower × плотность воздуха / 1,22406
+Pmax = emergencyPower (л. с., перевести в Вт) × плотность воздуха / 1,22406
 Tmax = наименьшее из maxTorque и Pmax / обороты
 ```
 
@@ -803,8 +1035,9 @@ Tmax = наименьшее из maxTorque и Pmax / обороты
 
 - `FCSRotationDamper` гасит вращение: пример рыскание P=2, тангаж P=2, крен P=0,4.
 - `FCSHelicopterAutoTrim` упрощает полёт для джойстика.
+- Имена этих блоков взяты из схемы 4.0: перед использованием сверить с ванильным XML.
 - Компоненты идут цепочкой: выход одного = вход следующего.
-- **Колёса** `FGGroundContact200`: `springConstant` (Н/м), `damperConstant`, `maxCompression` (не больше длины подвески), `thresholdLoad` (Н, выше повреждение). Заднее управляемое: `inverseRotation = true`.
+- **Колёса** `FGGroundContact200`: `springConstant` (Н/м), `damperConstant`, `maxCompression` (не больше длины подвески), `thresholdLoad` (Н, выше повреждение). Заднее управляемое: `inverseRotation = true`. Свободно ориентирующееся: `keepCenter = true`. `MountStation` отсчитывается от центра масс.
 
 ---
 
@@ -822,7 +1055,53 @@ Tmax = наименьшее из maxTorque и Pmax / обороты
 | `memoryPointGunnerOptics` | пусто | Точка прицела |
 | `minElev` / `maxElev` | -4 / 20 | Углы подъёма |
 | `minTurn` / `maxTurn` | -360 / 360 | Углы поворота |
-| `stabilizedInAxes` | 3 | 0 нет, 1 подъём, 2 поворот, 3 оба, 4 с креном |
+| `stabilizedInAxes` | 3 | 0 нет, 1 подъём, 2 поворот, 3 оба, 4 крен по горизонту (катера) |
+
+**Место наводчика** `[W]`
+
+| Параметр | По умолчанию | Смысл |
+|---|---|---|
+| `proxyType` + `proxyIndex` | `"CPGunner"`, 1 | Прокси `proxy:Gunner.01`; с `CPCommander` `proxy:Commander.01` |
+| `gunnerAction` / `gunnerInAction` | пусто | Поза снаружи / внутри |
+| `gunnerGetInAction` / `gunnerGetOutAction` | пусто | Анимации посадки и высадки |
+| `memoryPointsGetInGunner`, `...Dir` | пусто | Точка и направление посадки |
+| `LODTurnedIn` / `Out`, `LODOpticsIn` / `Out` | -1 | Какой LOD видит игрок: 1000 Gunner, 1100 Pilot, 1200 Cargo |
+| `gunnerForceOptics` / `gunnerOutForceOptics` | true / false | Обязательная оптика |
+| `inGunnerMayFire` / `outGunnerMayFire` | true / **false** | Огонь внутри / высунувшись. Для вертолётов `outGunnerMayFire = 1` |
+| `forceHideGunner` | false | Нельзя высунуться |
+| `viewGunnerInExternal` | false | 1: член экипажа виден и может получить урон пробитием `[W]` |
+| `isPersonTurret` | - | Стрельба с личного оружия (FFV): 0 нет, 1 есть, 2 и изнутри, и высунувшись (подробнее ниже) |
+| `hasGunner = false` | true | Пересесть можно только изнутри из того же отсека |
+| `commanding` | 1 | Наибольшее значение = командир |
+| `primaryGunner` / `primaryObserver` | true / false | Главный наводчик (**только один**) / командир-наблюдатель |
+| `dontCreateAI` | false | Не сажать ИИ |
+
+**Места FFV** `[W]`: класс-наследник `CargoTurret`, в модели **обычные прокси пассажиров**, `dontCreateAI = 1`, `gunnerCompartments` в самой башне.
+
+- Сектор по-старому: `minElev` / `maxElev`, `minTurn` / `maxTurn`; `class dynamicViewLimits` сужает его, когда занято соседнее место (`CargoTurret_02[] = {-65, 95};`).
+- По-новому: `class TurnIn` и `class TurnOut` с `limitsArrayTop[]` / `limitsArrayBottom[]`, пары {вертикаль, горизонталь}, образуют многоугольник обзора. Годится и для обычных башен.
+- `allowLauncherIn` / `allowLauncherOut`: разрешить гранатомёты.
+
+**Поведение башни** `[W]`
+
+| Параметр | По умолчанию | Смысл |
+|---|---|---|
+| `maxHorizontalRotSpeed` / `maxVerticalRotSpeed` | 1,2 | Скорость: `(360 / секунд на полный оборот) / 45` |
+| `elevationMode` | - | 0 мышью, 1 клавишами, 2 авто, 3 переключаемый (артиллерия, с `min/maxCamElev`) |
+| `lockWhenDriverOut` | false | Башня замирает, пока мехвод высунут |
+| `lockWhenVehicleSpeed` | -1 | Скорость (м/с), с которой башня уходит в нейтраль |
+| `startEngine` | **true** | Поворот башни заводит двигатель |
+| `turretFollowFreeLook` | 0 | 1 башня следит за взглядом (ударные вертолёты) |
+| `usePip` | 0 | 1 голова вращает камеру PiP; 2 наводчик поворачивается с башней |
+| `turretAxis` / `gunAxis` | - | Оси в Memory |
+| `soundServo[]` | пусто | Звук приводов |
+| `animationSourceHatch` | `hatchGunner` | Люк |
+| `animationSourceElevation` | пусто | Подъём всей башни; скорость `elevationAnimSourceSpeed` |
+| `animationSourceStickX` / `Y` | пусто | Рукоятка управления в кабине |
+
+Оптика: `ViewOptics` и `ViewGunner` (`initFov`, `minFov`, `maxFov`); FOV 0,4 ≈ 1×. Меньше число = больше увеличение.
+
+Скрипты: `vehicle setTurretLimits [turretPath, minTurn, maxTurn, minElev, maxElev, soft]` сужает углы в пределах конфига, `[turretPath]` сбрасывает (с 2.12). `vehicle lockCameraTo [цель, turretPath, temporary]` наводит башню, локально для наводчика; форма без `temporary` работает только на стабилизированных.
 
 ### 8.2 Наследование `[W]`
 
@@ -848,7 +1127,7 @@ CfgVehicles: weapons[], magazines[]
 
 ### 8.5 Откуда вылетает снаряд `[W]`
 
-- `shotFromTurret = 1`: `gunBeg` / `gunEnd` башни. При 0: `memoryPointGun[]`.
+- `shotFromTurret = 1`: `gunBeg` / `gunEnd` башни. При 0: `memoryPointGun[]`. С 1 также пропадают дульная вспышка и ночная подсветка от выстрела.
 - Ракеты башни: `missileBeg` / `missileEnd`.
 - Уровень техники: `memoryPointLRocket` / `RRocket`, `memoryPointLMissile` / `RMissile`.
 
@@ -856,13 +1135,15 @@ CfgVehicles: weapons[], magazines[]
 
 | Значение | Что даёт |
 |---|---|
-| 1 | Автоматическое упреждение по цели сенсора |
+| 1 | Автоматические дальность и упреждение по цели сенсора |
 | 2 | Ручная установка дальности |
 | 4 | Метка упреждения |
 | 8 | Точка падения |
-| 16 | Система управления огнём (по лазеру) |
+| 16 | СУО: упреждение по лазерной дальности и скорости |
 
 Значения складываются.
+
+Для 1 и 4 нужен сенсор, который ведёт цель; от `canLock` они не зависят (с 1.60). `FCSMaxLeadSpeed` (м/с): предельная скорость цели, по которой СУО ещё даёт поправку.
 
 ### 8.7 Суббоеприпасы `[W]`
 
@@ -874,7 +1155,45 @@ CfgVehicles: weapons[], magazines[]
 | `submunitionInitialOffset[]` | Смещение: `{0,0,-0.2}` за 20 см до удара |
 | `submunitionInitSpeed` | Скорость, м/с |
 | `submunitionParentSpeedCoef` | Доля скорости исходного |
-| `submunitionConeType[]`, `submunitionConeAngle` | Разлёт кассет |
+| `submunitionConeType[]`, `submunitionConeAngle` | Разлёт кассет; есть и `submunitionConeAngleHorizontal` |
+| `submunitionDirectionType` | `"SubmunitionModelDirection"` как у исходного, `"SubmunitionAutoLeveling"` горизонтально, `"SubmunitionTargetDirection"` на захваченную цель; заменяет `submunitionAutoleveling` |
+| `triggerSpeedCoef` | Скорость нового относительно исходного; число или диапазон `{0.5,1.0}` |
+
+- `simulation = "shotSubmunitions"` выпускает боеприпасы в полёте, `"shotDeploy"` превращает в другой при ударе (например, в мину).
+- `submunitionAmmo[]` может задавать смесь: `{"A", 0.8, "B", 0.2}` (с 1.68).
+- `submunitionConeType[]`: `{"random", N}`, `"randomcenter"`, `"randomupcone"`, `"poissondisc"`, `"poissondisccenter"` или `{"custom", {{x,y}, ...}}`.
+- Артиллерийский вычислитель: `aimAboveTarget[]` и `aimAboveDefault` задают высоты срабатывания.
+
+### 8.8 Оружие (CfgWeapons) и траектория `[W]`
+
+Страница CfgWeapons на вики неполная.
+
+| Параметр | Смысл |
+|---|---|
+| `initSpeed` (оружие) | 0 брать из магазина; положительное заменяет; отрицательное умножает (-1.1 = ×1,1) |
+| `reloadTime` / `magazineReloadTime` | Между выстрелами / смена магазина, с |
+| `dispersion` | Разброс в радианах (0,001 = 1 мрад) |
+| `aiDispersionCoefX/Y` | Множитель разброса у ИИ |
+| `autoFire`, `burst`, `burstRangeMax`, `multiplier` | Режимы огня; `multiplier` расход патронов на выстрел |
+| `canLock` | Только в CfgWeapons: 0 нет, 2 всегда (1 было «только на лёгких уровнях», отключено) |
+| `minRange`, `midRange`, `maxRange` + `...Probab` | С какой дальности и с какой вероятностью стреляет ИИ |
+
+Боеприпас (CfgAmmo): `airFriction` = замедление / скорость² со знаком минус; `typicalSpeed` скорость, на которой `hit` полный; `timeToLive` время жизни; `simulationStep` шаг расчёта траектории (меньше = точнее, но чаще события `HitPart`); `coefGravity` множитель тяжести; `deflecting` угол рикошета (0 без рикошета).
+
+Дальше по странице CfgAmmo `[W]`:
+
+| Параметр | Смысл |
+|---|---|
+| `deflectionSlowDown`, `deflectionDirDistribution`, `penetrationDirDistribution` | Потеря скорости и разброс направления при рикошете и пробитии |
+| `simulation` | `shotShell` и `shotBullet` различаются: прохождение деревьев, отдача |
+| `dangerRadiusHit`, `suppressionRadiusHit`, `suppressionRadiusBulletClose` | Радиусы опасности и подавления для ИИ; -1 у первого: считать из `hit` и `indirectHit` |
+| `aiAmmoUsageFlags` | Для чего ИИ берёт боеприпас, маска: 1 освещение, 2 метка, 4 маскировка, 8 контрмеры, 16 мины, 32 под водой, 64 пехота, 128 машины, 256 воздух, 512 броня, 1024 артиллерия |
+| `allowAgainstInfantry`, `cost` | Можно ли по пехоте; «цена» выстрела для ИИ |
+| `affectedByWind` (2.04), `flareAirFriction` | Снос ветром; скорость снижения осветительных ракет (-0,5 по умолчанию, 0 свободное падение) |
+| `CamShakeFire`, `CamShakePlayerFire`, `CamShakeHit` | Тряска камеры: `power`, `duration`, `frequency`, `distance` |
+| `soundHit`, `soundFly`, `soundEngine` | Звуки попадания, полёта, двигателя |
+
+`canLock` в CfgAmmo в Arma 3 **не существует**.
 
 ---
 
@@ -923,8 +1242,18 @@ class Components: Components {
 | `min/maxTrackableSpeed`, `min/maxTrackableATL` | Пределы скорости и высоты цели |
 | `nightRangeCoef`, `maxFogSeeThrough` | Ночь и туман |
 | `groundNoiseDistanceCoef` | Потеря цели у земли |
+| `maxGroundNoiseDistance` | Дальше этого расстояния от фона-земли цель видна всегда |
+| `minSpeedThreshold`, `maxSpeedThreshold` | Быстрая цель видна и на фоне земли (м/с) |
+| `angleRangeHorizontal` / `Vertical` | Сектор, по умолчанию 90 |
+| `aimDown` | Наклон сенсора вниз от `animDirection`, градусы |
+| `typeRecognitionDistance` | С какой дальности опознаётся тип цели |
+| `allowsMarking` | Можно ли помечать цели этого сенсора (у СПО 0) |
 
 Шаблоны: `SensorTemplate` + `IR`, `Visual`, `ActiveRadar`, `PassiveRadar`, `Laser`, `Man`, `NV`, `DataLink`, `AntiRadiation`.
+
+- `componentType` сенсора обязателен; из шаблона он наследуется.
+- Активный радар даёт дальность, скорость и высоту, но выдаёт себя: пассивный видит его на вдвое большей дистанции.
+- `maxFogSeeThrough = -1`: туман не мешает. `nightRangeCoef` по умолчанию 1.
 
 ### 9.3 Ракета (CfgAmmo) `[W]`
 
@@ -934,16 +1263,27 @@ class Components: Components {
 | `missileLockCone` | Конус захвата, 50 у базовой |
 | `missileLockMinDistance` / `MaxDistance` | Пределы дальности захвата |
 | `missileLockMaxSpeed` | Предел скорости цели, м/с. В примере вики 42: самолёт с таким значением не захватить |
-| `missileKeepLockedCone` | Конус удержания в полёте |
+| `missileKeepLockedCone` | Конус удержания в полёте, до 360 (пуск «за спину») |
 | `autoSeekTarget` | 0: нужен захват до пуска |
-| `lockType` | 0 «выстрелил и забыл» |
+| `lockType` | 0 «выстрелил и забыл», 1 ручное по лучу (вместе с `manualControl`), 2 ручное по точке |
 | `cmImmunity` | 0–1, стойкость к ловушкам |
-| `maneuvrability` | 20 базовая; **выше 30–33 ракета закручивается** |
-| `trackLead`, `trackOversteer` | 1 упреждение; 1 летит прямо в цель |
+| `maneuvrability` | Умолчание 1, `MissileBase` 20, бомбы 16; **выше 30–33 ракета закручивается** |
+| `trackLead`, `trackOversteer` | 0–1: 1 полное упреждение; 1 летит прямо в цель, 0 не попадёт никогда |
 | `weaponLockSystem` | Тип наведения, битовая маска (9.5) |
-| `weaponType` | Группа оружия: `missileAA`, `missileAT`, `rocket`, `bomb`, `cannon` |
-| `initTime`, `thrust`, `thrustTime` | Задержка двигателя, тяга (м/с²), время |
+| `weaponType` | Группа оружия: `cannon`, `mGun`, `rocket`, `missileAA`, `missileAT`, `missileAAAT`, `bomb`, `special` |
+| `initTime`, `thrust`, `thrustTime` | Задержка двигателя, тяга (ускорение, м/с²), время; полная тяга первые 75 % времени, потом линейно спадает |
 | `fuseDistance` | **Ближе этой дистанции взрыв без урона** |
+
+Ещё `[W]` (сводная страница Megalist): `manualControl = 1` ручное наведение за прицелом (SACLOS); `maxControlRange` дальше ракета теряет управление; `maxSpeed` потолок скорости независимо от тяги; `sideAirFriction` боковое сопротивление: выше — ракета точнее идёт за носом (0,001 базовая, 0,1 Titan AA). `caliber` у ракет и реактивных снарядов по отзывам работает неверно (пролетают цели): пробитие делают через `hit`, суббоеприпас или скрипт.
+
+Ещё по Targeting `[W]`:
+
+- `missileManualControlCone` (45 у Titan AT): в каком конусе держать прицел, чтобы не потерять управление.
+- `lockSeekRadius` (100): где искать новую цель при `autoSeekTarget`.
+- `cmImmunity = 0` срывается от любой ловушки, 1 никогда.
+- Сопротивление ракеты: замедление = `airFriction × (-0,002) × v²` (по отзывам с форума); `artilleryLock = 1` отключает его.
+
+Профили полёта: 9.7.
 
 ### 9.4 Оружие и место `[W]`
 
@@ -955,11 +1295,19 @@ class Components: Components {
 | `lockingTargetSound[]`, `lockedTargetSound[]` | Звук; только у ракет |
 | `canUseScanners` (башня) | **0: место не может пользоваться сенсорами** |
 | `allowTabLock` (башня) | 1 перебор целей клавишей |
-| `gunnerCanSee` | Должно включать 1 (радар): `1+4+16` |
-| `radarType` | **ИИ использует сенсоры только при 1, 2 или 4** |
-| `showAllTargets` | 2 показывать цели всех сенсоров |
+| `gunnerCanSee` (также `driverCanSee`, `commanderCanSee`) | Маска: 1 радар, 2 глаз, 4 оптика, 8 слух, 16 компас, 32 периферия. Для сенсоров нужен 1 |
+| `radarType` | 0 нет, 2 зенитный, 4 авиационный, 8 компас и направления башен. **ИИ использует сенсоры только при 1, 2 или 4** |
+| `showAllTargets` | 0 нет, 1 только на лёгких уровнях, 2 всегда, 4 только лазер |
 
-Техника как цель: `irTarget`, `radarTarget`, `visualTarget` и `...TargetSize` (множитель дальности, до 2).
+Техника как цель: `irTarget`, `radarTarget`, `visualTarget` и `...TargetSize` (множитель дальности, до 2: 0,7 малый самолёт, 1 машина, 1,2 танк, 2 крупная). Не заданы `radarTarget` / `visualTarget`: берётся `irTarget`.
+
+Ещё у техники `[W]`:
+
+- `receiveRemoteTargets`, `reportRemoteTargets`, `reportOwnPosition`: обмен целями по Data Link.
+- `artilleryScanner = 1`: артиллерийский вычислитель. `alwaysTarget = 1`: учебная цель, всегда враг.
+- `showCrewAim`: чьи метки прицеливания видны экипажу (1 наводчик, 2 командир, 4 все).
+- `irScanRange...`, `laserScanner`, `nvScanner` при новых сенсорах не нужны.
+- `class pilotCamera` (прицельный контейнер пилота, Ctrl+ПКМ): `class OpticsIn`, `minTurn` / `maxTurn` / `initTurn`, `minElev` / `maxElev` / `initElev`, `maxXRotSpeed`, `maxYRotSpeed`, `pilotOpticsShowCursor`, `controllable`.
 
 ### 9.5 Контрмеры `[W]`
 
@@ -990,6 +1338,39 @@ class Components: Components {
 | `smokeLauncherOnTurret` | 1 с башни, 2 с корпуса (описано нечётко) |
 | `gunnerHasFlares` | Место может пускать |
 
+### 9.7 Профили полёта ракет и бомб `[W]`
+
+С версии 1.82. В CfgAmmo массив `flightProfiles[]` и класс на каждый профиль. **Режим оружия с тем же именем обязателен:** игрок и ИИ видят только профили, объявленные и в `modes[]` оружия, и в боеприпасе.
+
+Имя должно совпадать буквально в четырёх местах: класс профиля, класс режима огня, `modes[]`, `flightProfiles[]`. Класс в боеприпасе, не названный в `flightProfiles[]`, игнорируется.
+
+```cpp
+// CfgWeapons
+modes[] = {"Direct", "TopDown"};
+class Direct: Mode_SemiAuto { displayName = "Direct"; textureType = "direct"; };
+class TopDown: Direct { displayName = "Top-down"; textureType = "topdown"; };
+
+// CfgAmmo
+flightProfiles[] = {"Direct", "TopDown"};
+class Direct {};
+class TopDown: Direct {
+  minDistance = 150; ascendHeight = 150; ascendAngle = 30; descendDistance = 200;
+};
+```
+
+| Профиль | Поведение | Параметры |
+|---|---|---|
+| `Direct` | Обычный; добавляется сам | нет |
+| `TopDown` | Набирает высоту, пикирует сверху | `minDistance` (ближе летит как Direct), `ascendHeight`, `ascendAngle`, `descendDistance` |
+| `LoalDistance` | Захват после пуска, отлетев от носителя. Нужен `autoSeekTarget` | `lockSeekDistanceFromParent` (пример 500) |
+| `LoalAltitude` | Бомба ищет цель, снизившись; радиус вокруг точки CCIP | `lockSeekAltitude` (пример 100–300); в боеприпасе `lockSeekRadius` |
+| `Overfly` | Пролёт над целью и удар вниз ударным ядром. Только с суббоеприпасом | `overflyElevation` (2,5–4); `triggerDistance` суббоеприпаса не меньше |
+| `Cruise` | Огибание рельефа | `preferredFlightAltitude` (50, над землёй или водой), `lockDistanceToTarget` (500; видимость проверяется только по рельефу) |
+
+Фазы: Initial (цель игнорируется) → Seeking → Locked → Lost (летит прямо; ручные ракеты могут захватить снова).
+
+Отладка: диагностический exe, диагностика Shots: профиль, фаза, высота, угол и дальность до цели.
+
 ---
 
 ## 10. Этап 10. Броня и повреждения
@@ -1001,7 +1382,7 @@ class Components: Components {
 | Параметр | Где | Смысл |
 |---|---|---|
 | `armor` | техника | Базовая броня |
-| `armorStructural` | техника | Делит урон, уходящий в общий |
+| `armorStructural` | техника | Делит урон, уходящий в общий; повышает живучесть и без узлов |
 | `armor` | узел | Множитель базовой: 80 × 3 = 240 |
 | `passThrough` | узел | Доля урона, идущая в общий, 0–1 |
 | `minimalHit` | узел | Слабее этого: **не накапливается совсем** |
@@ -1025,6 +1406,8 @@ class Components: Components {
 
 Компоненты с plate-материалами **не останавливают снаряд после пробития**. Внутри корпуса добавить пластину-ловушку.
 
+Страница LOD называет и другие файлы (`armour_plate_30mm`, `armour_plate_100mm`): актуальный список смотреть в папке `penetration`. Plate берёт меньшее из своей и смоделированной толщины (2.10).
+
 ### 10.3 Четыре правила `[W]`
 
 1. Детали Fire Geometry не пересекаются.
@@ -1044,7 +1427,19 @@ class Components: Components {
 
 Пробиваемость: катаная сталь 15, бетон 80, тело 250.
 
-Другие параметры боеприпаса: `hit`, `indirectHit`, `indirectHitRange`, `explosive` (доля взрыва, 0–1), `fuseDistance` (ближе взрыв без урона), `warheadName` (`HE`, `AP`, `HEAT`, `TandemHEAT`) `[S]`.
+Другие параметры боеприпаса: `hit`, `indirectHit`, `indirectHitRange`, `explosive` (доля взрыва, 0–1), `fuseDistance` (ближе взрыв без урона), `warheadName` (`HE`, `AP`, `HEAT`, `TandemHEAT`) `[W]`.
+
+**`explosive` от 0,7 и выше отключает пробитие** (как `caliber = 0`) `[W]`.
+
+**Как считается урон** `[W]`. Основано на исследовании сообщества около 2015 г. (мод RAM), BI этого не подтверждала.
+
+- Урон узла ≈ `hit` / прочность. Прочность узла = `armor` техники × `armor` узла.
+- Кинетическая часть `hit` падает со скоростью: `hit × скорость / typicalSpeed`. Доля `explosive` от скорости не зависит.
+- `indirectHit`: полный в пределах `indirectHitRange`, ослабевает до 4× радиуса, дальше нет. **Спад вики описывает по-разному:** `indirectHit / x⁴` (Damage Description) или линейно до нуля (Megalist).
+- Есть и `hit`, и `indirectHit`: в прямом уроне берётся большее, не сумма.
+- Взрыв проходит сквозь Fire Geometry: спасают только `minimalHit` и `explosionShielding`.
+- Очень большой `hit` повреждает узлы и без пробития.
+- Тонкая преграда, пробитая насквозь, заметно снижает прямой урон по узлу за ней.
 
 ### 10.5 Узлы наземной техники `[W]`
 
@@ -1078,6 +1473,34 @@ class HitSLAT_left_1 {
 
 Эффект подрыва: подкласс `DestructionEffects`, у хитпоинта `type = "ARMOR_ERA"`.
 
+**Тип брони и боеприпаса связаны тремя записями** `[W]`:
+
+1. `CfgArmorSimulations` → класс брони, внутри подклассы по типам боеприпаса и `Default` (для боеприпаса без `warheadName`).
+2. Узел: `simulation = "Armor_ERA_Heavy"`.
+3. Боеприпас: `warheadName = "HEAT"`.
+
+`hit[]` и `speed[]`: {целый, разрушенный}, между ними линейно; одно число = постоянный множитель. Любое значение можно задать диапазоном: `hit[] = {{0.1,0.3},1};`.
+
+**Система компонентов** `[W]`
+
+- Есть `armorComponent`: прямое попадание считается по Fire Geometry, и `passThrough` уходит в общий урон **как есть, без деления на `armorStructural`**. Нет `armorComponent`: старое поведение.
+- `isTurret = 1` / `isGun = 1` делают узел с любым именем узлом башни или орудия: так у башен наводчика и командира могут быть разные имена. `type = "ARMOR_ERA"` с ними несовместим.
+- В `DestructionEffects` узла: `effectRadius` (нужен при `armorComponent`), `ignoreFuel = true` (иначе эффект расходует случайную часть топлива).
+
+**Мелочи узлов** `[W]`
+
+- `depends` понимает формулы: `depends = "5 * HitTurret";`. Зависимый класс объявлять **после** того, от которого он зависит.
+- `depends = "Total"` вместе с `armor = 999`: узел не бьётся сам, а только повторяет общий урон (корпус самолёта для индикации).
+- Отрицательный `minimalHit`: порог тот же, но из прошедшего урона он вычитается.
+- Узел с `explosionShielding` меньше 1 устойчив к взрыву; у гусениц и колёс брони нет, их защищают только им и `minimalHit`.
+- Глобальные `minTotalDamageThreshold` и `explosionShielding` работают так же для общего здоровья (в источнике описано как функция dev-ветки; написание имени проверить в Config Viewer).
+
+**Расстановка сфер** `[W]`, исследование сообщества
+
+- Под бронёй сферы держать **внутри** брони; у небронированного (колёса, стёкла) пусть выступают.
+- Повреждаемую геометрию (двигатель, боеукладка) моделировать отдельно и целиком накрывать равномерными сферами.
+- Перекрытие сфер одного узла не вредит и убирает «дыры».
+
 ### 10.7 Материалы повреждений `[W]`
 
 ```cpp
@@ -1110,6 +1533,8 @@ class CfgNonAIVehicles {
   };
 };
 ```
+
+Прочие виды прокси `[W]`: `ProxyWeapon`, `Maverickweapon` (ракеты, бомбы), `Pylonpod` (подвески), `ProxyCrew` (`crewPosition` = `CPDriver`, `CPCommander`, `CPGunner`, `CPCargo`), `AlwaysHide`, `AlwaysShow`, `Flag`.
 
 ---
 
@@ -1173,13 +1598,90 @@ class UVAnimations {
 ```
 
 - Из скрипта: `animateSource` и `animationSourcePhase`. **`animate` не работает.**
-- Несколько анимаций одной секции складываются, порядок важен.
-- Привязка к колесу: источник `source = "wheel"; wheel = "RR";`.
+- Несколько анимаций одной секции перемножаются (как матрицы), порядок важен.
+- Задаются в конфиге и в p3d не запекаются: бинаризация модели не нужна. Углы в радианах.
+- Привязка к колесу: источник `source = "wheel"; wheel = "RR";`; так же читается положение амортизатора.
 - Гусеницам обычно достаточно `selectionLeftOffset` / `selectionRightOffset` (выделению нужен rvmat) и `tracksSpeed`.
 
 ### 11.4 Номера `[W]`
 
-Секция `spz` в model.cfg и грань в визуальном LOD. Формат в `class PlateInfos`, до 15 символов.
+Секция `spz` в `sections[]` и грань под номер в визуальном LOD. До 15 символов.
+
+```cpp
+// в классе техники; без него берутся plateFont / plateFormat / plateLetters из CfgWorlds карты
+class PlateInfos {
+  name = "spz"; color[] = {1,1,1,1};
+  plateFont = "RobotoCondensedLight";
+  plateFormat = "$$ ####";          // # цифра, $ буква
+  plateLetters = "ABCEHKMOPTYX";    // обязательно, даже если букв в формате нет
+};
+```
+
+В корне config.cpp `fontPlate = "RobotoCondensed";`. Скрипты: `setPlateNumber`, `getPlateNumber`.
+
+**Световые приборы** `[W]`: габариты — это просто светящийся материал. Маячок: светящаяся часть скрыта своим `user`-источником и мигает анимацией от `time`; включение и выключение через `class UserActions`.
+
+### 11.5 HUD и приборы: MFD `[W]`
+
+Страница вики помечена как заготовка; примеры на ней свёрнуты и в сохранённый PDF не попали. Образец брать из Config Viewer (`class MFD` ванильной машины).
+
+`class MFD` в классе техники. Каждый вложенный корневой класс (в ванили `AirplaneHUD`) рисует **отдельный слой поверх** остальных. С 1.69 `class MFD` / `mfdElements` есть и в CfgMagazines: значки подвески.
+
+```cpp
+class MFD {
+  class HUD {
+    topLeft = "HUD_TL"; topRight = "HUD_TR"; bottomLeft = "HUD_BL";  // Memory
+    color[] = {0, 1, 0, 1};
+    helmetMountedDisplay = 0;
+    class Bones {
+      class Vel { type = "vector"; source = "velocity"; pos0[] = {0.5,0.5}; pos10[] = {0.7,0.7}; };
+    };
+    class Draw {
+      class Marker { type = "line"; width = 2;
+        points[] = { {"Vel",{-0.02,0},1}, {"Vel",{0.02,0},1} }; };
+    };
+  };
+};
+```
+
+**Общие свойства слоя:** `color[]`; `topLeft`, `topRight`, `bottomLeft` + `borderLeft/Right/Top/Bottom` (не для шлема); `helmetMountedDisplay` с `helmetPosition`, `helmetRight`, `helmetDown`; `font`; `turret[]` (чью точку падения показывать: `{-2}` по умолчанию, `{-1}` дистанционное оружие, `{0}` башня); `class material` (`ambient`, `diffuse`, `emissive`).
+
+**Кости** (между собой не связаны иерархией)
+
+| `type` | Для чего | Параметры |
+|---|---|---|
+| `fixed` | Неподвижная точка | `pos[]`: {0,0} левый верх, {1,1} правый низ |
+| `linear` | Шкала | `source`, `min`, `max`, `sourceScale`; **`minPos` соответствует максимуму, `maxPos` минимуму** |
+| `rotational` | Стрелка | `center`, `minAngle`, `maxAngle`, `aspectRatio` |
+| `horizon`, `horizonToView` | Авиагоризонт | `angle`, `pos0`, `pos10` |
+| `vector` | Метка по направлению в мире | 3D-`source`, `pos0` (центр), `pos10` (смещение на 10°) |
+| `ILS` | Посадочная система | `pos0`, `pos3` (3°) |
+| `limit` | Удержать в рамке | `limits[] = {x0,y0,x1,y1}` |
+
+Значение: `source × sourceScale + sourceOffset` (с 2.20 ещё остаток от `sourceModulo`), зажимается в `min..max` и приводится к 0..1. Есть `refreshRate`.
+
+**Элементы `Draw`:** `line` (`points[]`, `{}` разделяет линии; `lineType` 0 сплошная, 1 точки, 2 штрих, 3 штрих-пунктир), `text` (`align`, `scale`, `source`, `pos`, `right`, `down`, `sourceScale`, `sourceLength`, `sourcePrecision`, `sourceIndex`, `refreshRate`), `polygon` (3–4 точки, можно `texture`; не больше 10–15 текстур), `PylonIcon` (`pylon` с 1, `name` из `mfdElements`), `scale` (лента курса или высоты; кости не использует), `radar`, `turret` (и варианты `...ToView`), `group` (цвет, прозрачность, `clipTL` / `clipBR`, `blinkingPattern`, `condition`).
+
+Точка: цепочка троек `{кость, {x,y}, вес}`, применяются слева направо.
+
+**Условия `condition`:** `on`, `ils`, `mgun`, `missile`, `aamissile`, `atmissile`, `rocket`, `bomb`, `flaps`, `lights`, `stall`, `simulRTD`, `incomingmissile`, `missilelocking`, `missilelocked`, `wpvalid`, `laseron`, `activeSensorsOn`, `autohover`, `pilotcameralock`, `weaponX`, `pylonSelected1`, `pylonEmpty`, `pylonMagazineEmpty`, `vtolMode`, `nvg`, `user0...`. С 1.69 можно выражения из числовых источников.
+
+**Источники**
+
+- Числа: `speed` (м/с), `vspeed`, `altitudeAGL`, `altitudeASL`, `heading`, `horizonBank` / `horizonDive` (рад), `rpm`, `throttle`, `fuel`, `AoA`, `gmeter`, `targetDist`, `targetHeight`, `laserDist`, `WPDist`, `cmAmmo`, `pylonAmmo`, `weaponHeading`, `MissileFlightTime`, `user`, `engineTemp` (2.14).
+- Векторы: `velocity`, `forward`, `target`, `weapon`, `impactpoint` (CCIP), `impactpointweaponRelative` (нужен `ballisticsComputer` 4), `wppoint`, `pilotcamera`, `airportCorner1..4`. Для шлема варианты `...ToView`; с `forward` их не смешивать.
+- Только для текста: `weapon`, `ammo`, `ammoFormat`, `cmWeapon`, `static`, `time`, `pylonMagazineName`, `visionMode`, `flirMode`, `userText`.
+
+Свои значения: `setUserMFDValue`, `setUserMFDText`. С 2.20 задавать `mfdMaxUserValues` (до 256) в классе техники: ставить столько, сколько используется.
+
+### 11.6 Тепловизор в оптике `[W]`
+
+| Параметр | Смысл |
+|---|---|
+| `visionMode[]` | `"Normal"`, `"NVG"`, `"TI"` |
+| `thermalMode[]` | Палитры: 0 белое горячее, 1 чёрное горячее, 2 зелёное, 3 зелёно-чёрное, 4 красное, 5 красно-чёрное |
+| `thermalNoise[]` (2.10) | 8 чисел: `intensity, sharpness, grainSize, intensityX0, intensityX1, monochromatic, static, blurCoef` |
+| `thermalResolution[]` (2.10) | Пары {зум 0..1, строк по вертикали}: `{0, 2048, 1, 512}`; одно число = без зависимости от зума; -1 = разрешение игрока. У ПНВ с тепловизором одно значение |
 
 ---
 
@@ -1290,6 +1792,13 @@ copyToClipboard str getPylonMagazines cursorObject
 | Неправильный блеск | Каналы SMDI, френель | 3.2, 3.4 |
 | Фара не светит | `color[]` в значениях 0–1 | 11.1 |
 | Вылет игры | Два `primaryGunner`, IK, пустое выделение | 8.3, 2.2 |
+| Снаряд не пробивает совсем | `explosive` 0,7 и выше | 10.4 |
+| Ракета с `caliber` пролетает цель | `caliber` у ракет | 9.3 |
+| Нет переключения профиля ракеты | Имена в `modes[]` и `flightProfiles[]` | 9.7 |
+| Fire Geometry даёт пыль и не пробивается | Нет материала, не настроен `P:` | 2.10 |
+| Звук техники не меняется с оборотами | Больше одного шейдера в soundSet | 15 |
+| Катер сразу тонет | `autocenter` в Geometry, масса больше вытеснения | 17 |
+| Катер не едет | Точки двигателя выше воды | 17 |
 
 ---
 
@@ -1564,6 +2073,128 @@ ace_cargo_loadmasterTurrets[] = {{1}};
 
 ---
 
+## 15. Этап 15. Звук `[W]`
+
+### 15.1 SoundSet
+
+Все наборы лежат в `CfgSoundSets`; набор смешивает `soundShaders[]`. Страница SoundSet старая.
+
+**Для техники в каждом soundSet только один soundShader**, иначе выражения шейдера не обновляются в реальном времени.
+
+| Параметр | Смысл |
+|---|---|
+| `volumeFactor` | Множитель громкости: число или `db-6` (= 0,5) |
+| `volumeCurve` | Кривая по дальности; дальность набора = наибольшая `range` шейдеров |
+| `volumeRandomizer`, `frequencyRandomizer` (+ `...Min`) | Случайный разброс: дБ / полутоны |
+| `frequencyFactor` | Множитель частоты |
+| `loop` | Зацикливание |
+| `playTrigger` | Простое выражение: звук запускается, когда оно выше 0 (перегазовка: `"thrust-0.1"`) |
+| `delay`, `delayRandomizer` | Повтор с паузой; отключает `loop` |
+| `shape` | Направленность из `CfgSoundShapes` (спереди, сзади, с боков) |
+| `distanceFilter`, `sound3DProcessingType` | Затухание частот и обработка; `"none"` отключает |
+| `spatial`, `doppler`, `speedOfSound` | Позиционный звук, Доплер, задержка по расстоянию |
+| `occlusionFactor`, `obstructionFactor` | Влияние преград, 0–1 |
+
+Файлы внутри одного набора с одинаковой частотой дискретизации.
+
+### 15.2 Контроллеры для выражений
+
+Таблица применимости на странице при сохранении перемешалась: доступность контроллера проверять в игре.
+
+| Группа | Контроллеры |
+|---|---|
+| Двигатель | `rpm`, `thrust`, `engineOn` |
+| Движение | `speed` (м/с), `angVelocity`, `gmeterZ`, `lateralMovement`, `gear` |
+| Колёса и грунт | `damper0`, `latSlip`, `latSlipDrive`, `longSlip`, `longSlipDrive`, `roughness`, `dustness`, `rock`, `sand`, `grass`, `mud`, `gravel`, `asphalt`, `water` |
+| Авиация | `rotorSpeed`, `rotorThrust`, `rotorDamage`, `transmissionDamage`, `machCone`, `flaps`, `slingLoadActive` |
+| Повреждения и удары | `motorDamage`, `scrubLand`, `scrubObject`, `scrubTree`, `scrubBuilding`, `scrubArmor` |
+| Слушатель | `camPos` (0 внутри, 1 снаружи), `playerPos` (0 впереди, 1 пассажир; задаётся `playerPosition` башни) |
+| Прочее | `randomizer` (одно число на экземпляр), `ambientTemp`, `snow`, `yearTime` |
+
+Отладка: `getAllSoundControllers`, `getSoundController`, `getSoundControllerResult`.
+
+---
+
+## 16. Этап 16. Эффекты `[W]`
+
+### 16.1 Техника (CfgVehicles)
+
+| Параметр | Когда работает |
+|---|---|
+| `class Exhausts` | Выхлоп |
+| `leftDustEffects[]` / `rightDustEffects[]` | Пыль из-под колёс по типам грунта: `{{"GdtStratisConcrete","RDustEffects"}, ...}` |
+| `leftDustEffect` / `rightDustEffect` | Старая строка; работает, только если новых массивов нет |
+| `damageEffect` | Повреждения; считается всегда, даже у целой машины |
+| `dustEffect` / `waterEffect` | Пыль и брызги под вертолётом и висящим СВВП |
+| `explosionEffect` | Класс боеприпаса взрыва машины, по умолчанию `FuelExplosion` |
+| `impactEffectsSea`, `collisionEffect` | Удар о море, столкновение |
+| `class WingVortices` | Вихри с законцовок |
+
+```cpp
+class Exhausts {
+  class Exhaust1 { position = "exhaust_pos"; direction = "exhaust_dir"; effect = "ExhaustEffectHTruck"; };
+};
+class WingVortices {
+  class WingTipLeft { position = "body_vapour_L_E"; effectName = "WingVortices"; };
+};
+```
+
+Точки берутся из Memory и **не следуют за анимацией** (2.10). Катера: 17.
+
+### 16.2 Оружие и боеприпасы
+
+```cpp
+// CfgWeapons
+class GunParticles {
+  class effect1 {  // выброс гильз
+    positionName = "machinegun_eject_pos"; directionName = "machinegun_eject_dir";
+    effectName = "MachineGunCartridge1";
+  };
+};
+```
+
+| CfgAmmo | Что |
+|---|---|
+| `effectsMissileInit` / `effectsMissile` | Ракета до запуска двигателя / след |
+| `effectFly` | След снаряда |
+| `explosionEffects` | Взрыв |
+| `craterEffects` / `craterWaterEffects` | Воронка на суше / под водой |
+| `HitEffects` | Попадание по типам поверхности (имя из `impact` в bisurf) |
+| `effectFlare`, `effectsSmoke` | Ловушки и дымы |
+
+---
+
+## 17. Катера и корабли `[W]`
+
+- `simulation = "shipx"` (подводные `"submarinex"`), база `Boat_F` / `Ship_F`.
+- Размер: от центра не больше ~50–60 м. Крупнее: несколько p3d, соединённых `attachTo`.
+- Поведение на воде определяют Geometry и PhysX LOD, не LandContact. PhysX (4e13): выпуклый, триангулированный, максимально простой.
+- Buoyancy: выпуклый, триангулированный, в идеале один компонент по форме корпуса. Свойство `buoyancy = 1` ставится в **Geometry**. С 2.12 `animated = 1` позволяет анимировать его (менять осадку).
+- **`autocenter = 1` в Geometry**, записи `autocenter = 0` убрать: иначе корабль сразу тонет. Масса не должна превышать вытеснение.
+- Центр масс по высоте посередине, чуть к корме.
+- Открытый катер: грань с анти-водной текстурой по контуру проёма в визуальном LOD.
+- Точки эффектов двигателя **ниже ватерлинии**: там прикладывается тяга; вышли из воды, двигатель не тянет.
+
+| Параметр | Вооружённый катер BI | Смысл |
+|---|---|---|
+| `enginePower` | 1085 (RHIB: 235) | кВт |
+| `engineShiftY` | -0,1 | Высота приложения тяги: минус задирает нос |
+| `maxSpeed` / `turnCoef` | 75 / 0,75 | |
+| `thrustDelay` / `overSpeedBrakeCoef` | 0,2 / 0,2 | Разгон тяги / торможение |
+| `idleRpm` / `redRpm` | 200 / 1200 | |
+| `waterResistanceCoef` | 0,015 | Выше: медленнее |
+| `waterLinearDampingCoefX` / `Y` | 2 / 5 | Боковое скольжение / вертикальная качка |
+| `waterAngularDampingCoef` | 1,2 | Гасит раскачку |
+| `rudderForceCoef` / `...AtMaxSpeed` | 0,3 / 0,02 | Малые катера 0,5–5, большие 100–200; завышенный переворачивает |
+| `waterLeakiness` | 55,5 | Скорость затопления при повреждении |
+| `waterEffectSpeed` / `engineEffectSpeed` / `waterFastEffectSpeed` | 5 / 5 / 28 | Пороги эффектов |
+
+Эффекты: `leftEngineEffect`, `leftFastWaterEffect`, `leftWaterEffect` (и `right...`); точки `memoryPointsLeftWaterEffect`, `memoryPointsLeftEngineEffect` (и `Right`). Страница эффектов пишет `memotyPoints...`: написание сверить в Config Viewer.
+
+Ещё: `complexGearbox` (`GearboxRatios[] = {"R1",-0.782,"N",0,"D1",2,"D2",1.85}`), `slingLoadCargoMemoryPoints[]`, у башен `stabilizedInAxes = 4`. Подлодки: `airCapacity`, `verticalTurnCoef`, `periscopeDepth`.
+
+---
+
 ## Приложение А. Правила для линтера
 
 1. Точки башен есть в Memory.
@@ -1594,26 +2225,52 @@ ace_cargo_loadmasterTurrets[] = {{1}};
 26. ACE: `class ace_missileguidance` объявлен прямо в боеприпасе; `maneuvrability = 0` и пустой `discreteDistance[]` только в PBO поддержки.
 27. ACE: задан `attenuationEffectType`; у кумулятивных боеприпасов есть `warheadName`.
 28. ACE: колёсный БТР наследует `Wheeled_APC_F`; имена узлов из таблицы 14.4.
+29. Каждый профиль из `flightProfiles[]`, нужный игроку, есть в `modes[]` оружия под тем же именем.
+30. Боеприпас с `caliber` больше 0 и `explosive` 0,7 и выше: предупреждение.
+31. SoundSet техники содержит один `soundShader`.
+32. Named properties строчными.
+33. `carx`: у левых колёс `side = "left"`; `frontBias` и подобные не меньше 1; нет нулевых `dampingRate...`.
 
 ---
 
 ## Приложение Б. Источники и пробелы
 
-**По PDF:** [Model Config](https://community.bistudio.com/wiki/Model_Config), [Sensors](https://community.bistudio.com/wiki/Arma_3:_Sensors_Config_Reference), [Targeting](https://community.bistudio.com/wiki/Arma_3:_Targeting_Config_Reference), [CfgAmmo](https://community.bistudio.com/wiki/CfgAmmo_Config_Reference), [CfgVehicles](https://community.bistudio.com/wiki/CfgVehicles_Config_Reference), [Cars](https://community.bistudio.com/wiki/Arma_3:_Cars_Config_Guidelines), [Vehicle Handling](https://community.bistudio.com/wiki/Arma_3:_Vehicle_Handling_Configuration), [Weapon Guidelines](https://community.bistudio.com/wiki/Arma_3:_Weapon_Config_Guidelines), [RVMAT basics](https://community.bistudio.com/wiki/RVMAT_basics), [Vehicle Customisation](https://community.bistudio.com/wiki/Arma_3:_Vehicle_Customisation), [Named Properties](https://community.bistudio.com/wiki/Arma_3:_Named_Properties), [UVAnimations](https://community.bistudio.com/wiki/Arma_3:_UVAnimations), [Plane class config](https://community.bistudio.com/wiki/Arma_3:_CfgVehicles_Plane_class_config_reference), [Jets Hitpoints](https://community.bistudio.com/wiki/Arma_3:_Jets_Hitpoint_Configuration), [Helicopter Flight Model XML](https://community.bistudio.com/wiki/Helicopter_Flight_Model_Config_(XML)).
+Сохранённые копии страниц от 24–25.12.2026: папка `Bohemia Wiki`, все перечисленные ниже страницы, кроме ACE3.
 
-**По пересказу сохранённых копий:** [Damage Enhancement](https://community.bistudio.com/wiki/Arma_3_Damage_Enhancement), [Turret](https://community.bistudio.com/wiki/Turret_Config_Reference), [LOD](https://community.bistudio.com/wiki/LOD), [Tanks](https://community.bistudio.com/wiki/Arma_3:_Tanks_Config_Guidelines), [Vehicle Hitpoint Creation](https://community.bistudio.com/wiki/Arma_3:_Vehicle_Hitpoint_Creation), [CfgWeapons](https://community.bistudio.com/wiki/CfgWeapons_Config_Reference), [Super shader](https://community.bistudio.com/wiki/Super_shader), [TexView 2](https://community.bistudio.com/wiki/TexView_2_Manual), [HQ Normal Maps](https://community.bistudio.com/wiki/HQ_Normal_Maps), [Multimaterial](https://community.bistudio.com/wiki/Multimaterial), [Vehicle Damage, 2008](https://community.bistudio.com/wiki/Vehicle_Damage), [Wrecks](https://community.bistudio.com/wiki/Arma_3:_Setting_Textures_for_Wrecks), [Section Count](https://community.bistudio.com/wiki/Section_Count), [Binarize](https://community.bistudio.com/wiki/Binarize), [Oxygen 2](https://community.bistudio.com/wiki/Oxygen_2_-_Manual), [Megalist](https://community.bistudio.com/wiki/Config_Properties_Megalist), [Countermeasures](https://community.bistudio.com/wiki/Arma_3:_Countermeasures), [Vehicle Loadouts](https://community.bistudio.com/wiki/Arma_3_Vehicle_Loadouts), [Plane Ejection](https://community.bistudio.com/wiki/BIS_fnc_PlaneEjection), [CfgNonAIVehicles](https://community.bistudio.com/wiki/CfgNonAIVehicles_Config_Reference), [Howto Model Config](https://community.bistudio.com/wiki/ArmA:_Howto_Model_Config).
+**Конфиг и модель:** [Model Config](https://community.bistudio.com/wiki/Model_Config), [CfgVehicles](https://community.bistudio.com/wiki/CfgVehicles_Config_Reference), [CfgWeapons (неполная)](https://community.bistudio.com/wiki/CfgWeapons_Config_Reference), [CfgAmmo](https://community.bistudio.com/wiki/CfgAmmo_Config_Reference), [CfgNonAIVehicles](https://community.bistudio.com/wiki/CfgNonAIVehicles_Config_Reference), [Turret](https://community.bistudio.com/wiki/Turret_Config_Reference), [Megalist](https://community.bistudio.com/wiki/Config_Properties_Megalist), [Howto Model Config](https://community.bistudio.com/wiki/ArmA:_Howto_Model_Config), [LOD](https://community.bistudio.com/wiki/LOD), [Named Properties](https://community.bistudio.com/wiki/Arma_3:_Named_Properties), [Section Count](https://community.bistudio.com/wiki/Section_Count), [Oxygen 2](https://community.bistudio.com/wiki/Oxygen_2_-_Manual), [Binarize](https://community.bistudio.com/wiki/Binarize).
+
+**Текстуры:** [RVMAT basics](https://community.bistudio.com/wiki/RVMAT_basics), [Super shader](https://community.bistudio.com/wiki/Super_shader), [Multimaterial](https://community.bistudio.com/wiki/Multimaterial), [HQ Normal Maps](https://community.bistudio.com/wiki/HQ_Normal_Maps), [TexView 2](https://community.bistudio.com/wiki/TexView_2_Manual), [Thermal Imaging Maps](https://community.bistudio.com/wiki/Thermal_Imaging_Maps), [UVAnimations](https://community.bistudio.com/wiki/Arma_3:_UVAnimations).
+
+**Шасси, корабли, кастомизация:** [Cars](https://community.bistudio.com/wiki/Arma_3:_Cars_Config_Guidelines), [Tanks](https://community.bistudio.com/wiki/Arma_3:_Tanks_Config_Guidelines), [Vehicle Handling](https://community.bistudio.com/wiki/Arma_3:_Vehicle_Handling_Configuration), [Ships](https://community.bistudio.com/wiki/Arma_3:_Ships_Config_Guidelines), [Vehicle Customisation](https://community.bistudio.com/wiki/Arma_3:_Vehicle_Customisation), [Wrecks](https://community.bistudio.com/wiki/Arma_3:_Setting_Textures_for_Wrecks).
+
+**Авиация:** [Plane class config](https://community.bistudio.com/wiki/Arma_3:_CfgVehicles_Plane_class_config_reference), [Jets Hitpoints](https://community.bistudio.com/wiki/Arma_3:_Jets_Hitpoint_Configuration), [Helicopter Flight Model XML](https://community.bistudio.com/wiki/Helicopter_Flight_Model_Config_(XML)), [Advanced Helicopter Flight Model](https://community.bistudio.com/wiki/Arma_3:_Advanced_Helicopter_Flight_Model), [Vehicle Loadouts](https://community.bistudio.com/wiki/Arma_3_Vehicle_Loadouts), [Plane Ejection](https://community.bistudio.com/wiki/BIS_fnc_PlaneEjection).
+
+**Вооружение и сенсоры:** [Weapon Guidelines](https://community.bistudio.com/wiki/Arma_3:_Weapon_Config_Guidelines), [Sensors](https://community.bistudio.com/wiki/Arma_3:_Sensors_Config_Reference), [Targeting](https://community.bistudio.com/wiki/Arma_3:_Targeting_Config_Reference), [Countermeasures](https://community.bistudio.com/wiki/Arma_3:_Countermeasures), [Missile flight profiles](https://community.bistudio.com/wiki/Arma_3:_Missile_flight_profiles), [setTurretLimits](https://community.bistudio.com/wiki/setTurretLimits), [lockCameraTo](https://community.bistudio.com/wiki/lockCameraTo).
+
+**Повреждения:** [Damage Enhancement](https://community.bistudio.com/wiki/Arma_3_Damage_Enhancement), [Damage Description](https://community.bistudio.com/wiki/Arma_3:_Damage_Description), [Vehicle Hitpoint Creation](https://community.bistudio.com/wiki/Arma_3:_Vehicle_Hitpoint_Creation), [Vehicle Damage, 2008](https://community.bistudio.com/wiki/Vehicle_Damage).
+
+**HUD, звук, эффекты:** [MFD (заготовка)](https://community.bistudio.com/wiki/A3_MFD_config_reference), [Sound: SoundSet](https://community.bistudio.com/wiki/Arma_3:_Sound:_SoundSet), [Sound: SoundControllers](https://community.bistudio.com/wiki/Arma_3:_Sound:_SoundControllers), [Particle Effects](https://community.bistudio.com/wiki/Arma_3:_Particle_Effects:_Config_Parameters).
+
+**Списки без пояснений** (не переписывались, смотреть по месту): [Actions](https://community.bistudio.com/wiki/Arma_3:_Actions): команды `unit action [...]` (`LandGear`, `FlapsUp`, `ActiveSensorsOn`, `Eject` и т. п.); [Moves](https://community.bistudio.com/wiki/Arma_3:_Moves): имена анимаций персонажа для `gunnerAction` и похожих.
 
 **ACE3 3.21.4:** [документация](https://ace3.acemod.org/wiki/framework/), [исходный код](https://github.com/acemod/ACE3). Где они расходятся (решётка и AP), взят код.
 
-**Дочитать, только фрагменты:**
+**Насколько доверять:**
 
-| Страница | Зачем |
+| Страницы | Оговорка |
 |---|---|
-| [Missile flight profiles](https://community.bistudio.com/wiki/Arma_3:_Missile_flight_profiles) | Атака сверху, захват после пуска |
-| [Advanced Helicopter Flight Model](https://community.bistudio.com/wiki/Arma_3:_Advanced_Helicopter_Flight_Model) | Отличия RTD 4.1.1 |
-| [MFD config](https://community.bistudio.com/wiki/A3_MFD_config_reference) | HUD и приборы |
-| [Damage Description](https://community.bistudio.com/wiki/Arma_3:_Damage_Description) | Формулы урона |
+| CfgVehicles, CfgAmmo, Vehicle Damage, Howto Model Config, Model Config, RVMAT basics | Частично описывают Operation Flashpoint и Arma 1–2 |
+| Cars, Vehicle Handling | Противоречат друг другу (`thrustDelay`, `width` колеса) |
+| Named Properties | У многих свойств нет описания (TODO) |
+| Damage Description | Исследование сообщества около 2015 г., не документация BI |
+| Thermal Imaging Maps | Категория Arma 2, несколько строк |
+| Sound: SoundSet | Старая версия страницы |
+| Sound: SoundControllers | Таблица в PDF перемешалась |
+| MFD, CfgWeapons | Заготовки; у MFD примеры не попали в PDF |
+| Megalist | Сводка 2014 г. с пометками автора «не проверено» |
 
-**Осторожно, старое:** CfgVehicles, CfgAmmo, Vehicle Damage и Howto Model Config частично описывают Operation Flashpoint и Arma 1–2. При споре верить Config Viewer.
+При споре верить Config Viewer.
 
-**Не охвачено:** звук, эффекты, интерьеры, HUD, тепловизорные карты, подвеска груза, катера и статика.
+Из Weapon Guidelines взято только нужное технике; пехотные аксессуары, сошки, кобуры и магазинные колодцы не переносились.
+
+**Не охвачено:** интерьеры и позы экипажа (своя анимация), подвеска груза, статичные орудия, радио и звуки кабины сверх SoundSet, `CfgCloudlets` (создание самих эффектов), `CfgSoundShaders`.

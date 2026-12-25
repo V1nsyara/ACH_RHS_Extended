@@ -10,6 +10,7 @@ const HELP = `vkit — общий инструмент техники
   node vkit.js env                              найденные пути игры, инструментов и модов
   node vkit.js check <машина> [--all]           проверки без сборки
   node vkit.js build <машина> [--work <папка>] [--install [<папка мода>]] [--all]
+  node vkit.js modelcfg <машина> [--out <файл>] сводный model.cfg аддона из фрагментов машин (modelCfg в vehicle.json)
   node vkit.js verify <PBO | папка>             модели в готовых PBO: все ли ODOL (MLOD в PBO — подвисание в Зевсе, вес ×N)
   node vkit.js info <файл.p3d>                  LOD'ы, число точек и граней, масса, свойства
   node vkit.js sel <файл.p3d> <regex> [--points] в каких LOD есть выделение (прокси, точки Memory)
@@ -23,7 +24,7 @@ function args(list) {
     const a = list[i];
     if (!a.startsWith('--')) { pos.push(a); continue; }
     const k = a.slice(2);
-    if (['work', 'install'].includes(k) && list[i + 1] && !list[i + 1].startsWith('--')) opt[k] = list[++i];
+    if (['work', 'install', 'out'].includes(k) && list[i + 1] && !list[i + 1].startsWith('--')) opt[k] = list[++i];
     else opt[k] = true;
   }
   return { pos, opt };
@@ -47,6 +48,10 @@ const commands = {
   build({ pos, opt }) {
     const { build } = require('./lib/build.js');
     build(require('./lib/project.js').load(pos[0]), opt);
+  },
+  modelcfg({ pos, opt }) {
+    const r = require('./lib/merge_modelcfg.js').write(require('./lib/project.js').load(pos[0]), opt.out && path.resolve(opt.out));
+    console.log(`${r.out}: фрагментов ${r.parts.length} (${r.parts.join(', ')})`);
   },
   verify({ pos }) {
     const scan = require('./lib/pbo_scan.js');

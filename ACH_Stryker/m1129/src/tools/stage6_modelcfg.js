@@ -115,6 +115,10 @@ a('mortar_stowed_hide', { type: 'hide', source: H, selection: 'mortar_stowed', m
 turn('mg_turret', 'rotationY', 'mg_turret', 'mg_turret', 'mg_turret_axis');
 turn('mg_gun', 'rotationX', 'mg_gun', 'mg_gun', 'mg_gun_axis');
 a('zasleh_mg_rot', { type: 'rotationZ', source: 'reload_mg', selection: 'zasleh_mg', axis: 'zasleh_mg_axis', sourceAddress: 'loop', minValue: 0, maxValue: 4, angle0: 0, angle1: PI2 });
+// люки наводчика и заряжающего (2026-12-18): у turret animationSourceHatch = hatchGunner / hatchLoader, а анимации модели на них не было —
+// движок отвечал "Unknown action TurnOut" (RPT 2026-12-18), и боты не вставали при спавне. Анимация-заглушка с нулевым углом делает источник известным
+for (const s of ['hatchGunner', 'hatchLoader'])
+  a('hatch_stub_' + s.toLowerCase(), { type: 'rotation', source: s, selection: 'hatch_commander', axis: 'hatch_commander_axis', minValue: 0, maxValue: 1, angle0: 0, angle1: 0 });
 // источники карты BFT RHS существуют у машины, только если на них ссылается анимация модели (находка M1128)
 for (const s of ['bft_map_scale', 'bft_map_move_x', 'bft_map_move_y'])
   a(s, { type: 'rotationY', source: s, selection: 'otocvez', axis: 'osaveze', minValue: -PI2, maxValue: PI2, angle0: 0, angle1: 0 });

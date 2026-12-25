@@ -251,13 +251,13 @@ class CfgPatches
 		{
 			"ACH_LAV_25_USMC_D","ACH_LAV_25_USMC_WD","ACH_LAV_25_HIDF","ACH_LAV_25_CW",
 			"ACH_LAV_25HQ_USMC_D","ACH_LAV_25HQ_USMC_WD","ACH_LAV_25HQ_HIDF","ACH_LAV_25HQ_CW",
-			"ACH_LAV_AD_Stinger_USMC_D","ACH_LAV_AD_Stinger_USMC_WD","ACH_LAV_AD_Stinger_HIDF","ACH_LAV_AD_Hydra_USMC_D","ACH_LAV_AD_Hydra_USMC_WD","ACH_LAV_AD_Hydra_HIDF"
+			"ACH_LAV_AD_Stinger_USMC_D","ACH_LAV_AD_Stinger_USMC_WD","ACH_LAV_AD_Stinger_HIDF"
 		};
-		weapons[]={"ACH_LAV_weap_M242","ACH_LAV_weap_M240C","ACH_LAV_weap_M240veh","ACH_LAV_AD_weap_GAU12","ACH_LAV_AD_weap_Stinger","ACH_LAV_AD_weap_Hydra"};
+		weapons[]={"ACH_LAV_weap_M242","ACH_LAV_weap_M240C","ACH_LAV_weap_M240veh","ACH_LAV_AD_weap_GAU12","ACH_LAV_AD_weap_Stinger"};
 		requiredVersion=0.1;
 		requiredAddons[]=
 		{
-			"A3_Armor_F_Beta","A3_Soft_F",
+			"A3_Armor_F_Beta","A3_Soft_F","A3_Weapons_F","A3_Sounds_F",
 			"rhs_main","rhs_optics","rhs_c_heavyweapons",
 			"rhsusf_main","rhsusf_c_heavyweapons","rhsusf_c_weapons","rhsusf_c_airweapons","rhsusf_c_troops",
 			"rhsgref_main","rhsgref_c_troops"
@@ -476,6 +476,333 @@ class VehicleSystemsTemplateRightCommander: DefaultVehicleSystemsDisplayManagerR
 class SensorTemplateActiveRadar;
 class SensorTemplateDataLink;
 	// <<< ACH_LAV_AD externals
+	// >>> ACH_LAV_AD sounds
+class CfgSoundShaders
+{
+	class ACH_LAV_AD_GAU12_closeShot_SoundShader
+	{
+		samples[]=
+		{
+			{
+				"\ACH_LAV\sounds\ad_gau12_close_1.ogg",
+				1
+			},
+			{
+				"\ACH_LAV\sounds\ad_gau12_close_2.ogg",
+				1
+			},
+			{
+				"\ACH_LAV\sounds\ad_gau12_close_3.ogg",
+				1
+			}
+		};
+		volume=1;
+		range=200;
+		rangeCurve[]=
+		{
+			{0,0},
+			{3.5,0},
+			{6,1},
+			{100,1},
+			{200,0}
+		};
+	};
+	class ACH_LAV_AD_GAU12_midShot_SoundShader
+	{
+		samples[]=
+		{
+			{
+				"\ACH_LAV\sounds\ad_gau12_mid_1.ogg",
+				1
+			},
+			{
+				"\ACH_LAV\sounds\ad_gau12_mid_2.ogg",
+				1
+			},
+			{
+				"\ACH_LAV\sounds\ad_gau12_mid_3.ogg",
+				1
+			}
+		};
+		volume=1;
+		range=650;
+		rangeCurve[]=
+		{
+			{0,0},
+			{3.5,0},
+			{6,0.2},
+			{160,1},
+			{450,1},
+			{650,0}
+		};
+	};
+	class ACH_LAV_AD_GAU12_tailDistant_SoundShader
+	{
+		samples[]=
+		{
+			{
+				"A3\Sounds_F\arsenal\weapons_vehicles\cannon_30mm\Autocannon30mmTurret_taildistant",
+				1
+			}
+		};
+		volume=1.4125376;
+		range=700;
+		rangeCurve[]=
+		{
+			{0,0},
+			{300,0.5},
+			{450,1},
+			{700,0}
+		};
+		limitable=1;
+	};
+	class ACH_LAV_AD_GAU12_tailForest_SoundShader
+	{
+		samples[]=
+		{
+			{
+				"A3\Sounds_F\arsenal\weapons_vehicles\cannon_30mm\Autocannon30mmTurret_tailforest",
+				1
+			}
+		};
+		volume="(1-interior/1.4)*forest/3";
+		range=700;
+		rangeCurve[]=
+		{
+			{0,0},
+			{12,0},
+			{30,1},
+			{450,0.69999999},
+			{700,0}
+		};
+		limitable=1;
+	};
+	class ACH_LAV_AD_GAU12_tailHouses_SoundShader
+	{
+		samples[]=
+		{
+			{
+				"A3\Sounds_F\arsenal\weapons_vehicles\cannon_30mm\Autocannon30mmTurret_tailhouses",
+				1
+			}
+		};
+		volume="(1-interior/1.4)*houses/3";
+		range=700;
+		rangeCurve[]=
+		{
+			{0,0},
+			{12,0},
+			{30,1},
+			{200,0.5},
+			{450,0.34999999},
+			{700,0}
+		};
+		limitable=1;
+	};
+	class ACH_LAV_AD_GAU12_tailMeadows_SoundShader
+	{
+		samples[]=
+		{
+			{
+				"A3\Sounds_F\arsenal\weapons_vehicles\cannon_30mm\Autocannon30mmTurret_tailmeadows",
+				1
+			}
+		};
+		volume="(1-interior/1.4)*(meadows/2 max sea/2)/3";
+		range=700;
+		rangeCurve[]=
+		{
+			{0,0},
+			{12,0},
+			{30,1},
+			{450,0.69999999},
+			{700,0}
+		};
+		limitable=1;
+	};
+	class ACH_LAV_AD_GAU12_tailTrees_SoundShader
+	{
+		samples[]=
+		{
+			{
+				"A3\Sounds_F\arsenal\weapons_vehicles\cannon_30mm\Autocannon30mmTurret_tailtrees",
+				1
+			}
+		};
+		volume="(1-interior/1.4)*trees/3";
+		range=700;
+		rangeCurve[]=
+		{
+			{0,0},
+			{12,0},
+			{30,1},
+			{450,0.69999999},
+			{700,0}
+		};
+		limitable=1;
+	};
+	class ACH_LAV_AD_Stinger_tailForest_SoundShader
+	{
+		samples[]=
+		{
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailForest_01",
+				1
+			},
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailForest_02",
+				1
+			},
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailForest_03",
+				1
+			},
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailForest_04",
+				1
+			}
+		};
+		volume="forest";
+		range=2500;
+		limitation=1;
+		rangeCurve[]=
+		{
+			{0,0},
+			{12,0},
+			{30,1},
+			{250,1},
+			{2500,0}
+		};
+	};
+	class ACH_LAV_AD_Stinger_tailMeadows_SoundShader
+	{
+		samples[]=
+		{
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailMeadows_01",
+				1
+			},
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailMeadows_02",
+				1
+			},
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailMeadows_03",
+				1
+			},
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailMeadows_04",
+				1
+			}
+		};
+		volume="meadows max sea/2";
+		range=2500;
+		limitation=1;
+		rangeCurve[]=
+		{
+			{0,0},
+			{12,0},
+			{30,1},
+			{250,1},
+			{2500,0}
+		};
+	};
+	class ACH_LAV_AD_Stinger_tailHouses_SoundShader
+	{
+		samples[]=
+		{
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailHouses_01",
+				1
+			},
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailHouses_02",
+				1
+			},
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailHouses_03",
+				1
+			},
+			{
+				"A3\Sounds_F\arsenal\explosives\shells\ShellLightA_tailHouses_04",
+				1
+			}
+		};
+		volume="houses";
+		range=2500;
+		limitation=1;
+		rangeCurve[]=
+		{
+			{0,0},
+			{12,0},
+			{30,1},
+			{250,1},
+			{2500,0}
+		};
+	};
+};
+class CfgSoundSets
+{
+	class ACH_LAV_AD_GAU12_Shot_SoundSet
+	{
+		soundShaders[]=
+		{
+			"ACH_LAV_AD_GAU12_closeShot_SoundShader",
+			"ACH_LAV_AD_GAU12_midShot_SoundShader"
+		};
+		volumeFactor=1.6;
+		volumeCurve="InverseSquare2Curve";
+		spatial=1;
+		doppler=0;
+		loop=0;
+		sound3DProcessingType="WeaponMediumShot3DProcessingType";
+		distanceFilter="weaponShotDistanceFreqAttenuationFilter";
+		occlusionFactor=0.5;
+		obstructionFactor=0.30000001;
+	};
+	class ACH_LAV_AD_GAU12_Tail_SoundSet
+	{
+		soundShaders[]=
+		{
+			"ACH_LAV_AD_GAU12_tailDistant_SoundShader",
+			"ACH_LAV_AD_GAU12_tailForest_SoundShader",
+			"ACH_LAV_AD_GAU12_tailHouses_SoundShader",
+			"ACH_LAV_AD_GAU12_tailMeadows_SoundShader",
+			"ACH_LAV_AD_GAU12_tailTrees_SoundShader"
+		};
+		volumeFactor=1;
+		volumeCurve="InverseSquare2Curve";
+		spatial=1;
+		doppler=0;
+		loop=0;
+		soundShadersLimit=3;
+		sound3DProcessingType="WeaponMediumShotTail3DProcessingType";
+		distanceFilter="weaponShotTailDistanceFreqAttenuationFilter";
+		occlusionFactor=0.30000001;
+		obstructionFactor=0;
+	};
+	class ACH_LAV_AD_Stinger_Tail_SoundSet
+	{
+		soundShaders[]=
+		{
+			"ACH_LAV_AD_Stinger_tailForest_SoundShader",
+			"ACH_LAV_AD_Stinger_tailMeadows_SoundShader",
+			"ACH_LAV_AD_Stinger_tailHouses_SoundShader"
+		};
+		volumeFactor=0.80000001;
+		volumeCurve="InverseSquare2Curve";
+		spatial=1;
+		doppler=0;
+		loop=0;
+		soundShadersLimit=2;
+		frequencyRandomizer=0.050000001;
+		sound3DProcessingType="ExplosionMediumTail3DProcessingType";
+		distanceFilter="explosionTailDistanceFreqAttenuationFilter";
+		occlusionFactor=0.30000001;
+		obstructionFactor=0;
+	};
+};
+	// <<< ACH_LAV_AD sounds
 class CfgVehicles
 {
 	class Car;
@@ -3515,6 +3842,11 @@ class CfgVehicles
 		radarType=2;
 		reportRemoteTargets=1;
 		receiveRemoteTargets=1;
+		// 2026-12-20: направление ракет у TankOrCar движок берёт отсюда (Samples Core cfgVehicles.hpp: «1st value is name of point in memory LOD,
+		// if this point doesn't exist use 2nd one»). По умолчанию spice rakety / usti hlavne и konec rakety / konec hlavne — в нашей модели
+		// их нет, weaponDirection Stinger был нулевым (0° при стволе 15,7°), захват шёл только у горизонта. Точки на otochlaven
+		memoryPointMissile[]={"stinger_1_dir","muzzle_1"};
+		memoryPointMissileDir[]={"stinger_1","chamber_1"};
 		class Components: Components
 		{
 			class SensorsManagerComponent
@@ -3526,22 +3858,52 @@ class CfgVehicles
 						class AirTarget
 						{
 							minRange=500;
-							maxRange=4000;
+							maxRange=7000;
 							objectDistanceLimitCoef=-1;
 							viewDistanceLimitCoef=1;
 						};
+						class GroundTarget
+						{
+							minRange=500;
+							maxRange=4000;
+							objectDistanceLimitCoef=1;
+							viewDistanceLimitCoef=1;
+						};
+						angleRangeHorizontal=50;
+						angleRangeVertical=35;
+						maxTrackableSpeed=420;
 						animDirection="mainGun";
+						aimDown=0;
 					};
 					class VisualSensorComponent: SensorTemplateVisual
 					{
+						class AirTarget
+						{
+							minRange=500;
+							maxRange=5000;
+							objectDistanceLimitCoef=-1;
+							viewDistanceLimitCoef=1;
+						};
+						class GroundTarget
+						{
+							minRange=500;
+							maxRange=3500;
+							objectDistanceLimitCoef=1;
+							viewDistanceLimitCoef=1;
+						};
+						angleRangeHorizontal=50;
+						angleRangeVertical=35;
+						maxTrackableSpeed=420;
 						animDirection="mainGun";
+						aimDown=0;
 					};
+
 					class ActiveRadarSensorComponent: SensorTemplateActiveRadar
 					{
 						class AirTarget
 						{
-							minRange=9000;
-							maxRange=9000;
+							minRange=8000;
+							maxRange=8000;
 							objectDistanceLimitCoef=-1;
 							viewDistanceLimitCoef=-1;
 						};
@@ -3761,11 +4123,6 @@ class CfgVehicles
 				source="ammo";
 				weapon="ACH_LAV_AD_weap_Stinger";
 			};
-			class ad_rocket_ammo
-			{
-				source="ammo";
-				weapon="ACH_LAV_AD_weap_Hydra";
-			};
 		};
 		class EventHandlers: EventHandlers
 		{
@@ -3820,10 +4177,8 @@ class CfgVehicles
 				weapons[]={"ACH_LAV_AD_weap_GAU12","ACH_LAV_AD_weap_Stinger"};
 				magazines[]=
 				{
-					"ACH_LAV_AD_700Rnd_25mm_HEI",
-					"ACH_LAV_AD_300Rnd_25mm_APFSDS",
-					"ACH_LAV_AD_300Rnd_25mm_APFSDS",
-					"ACH_LAV_AD_300Rnd_25mm_APFSDS",
+					"ACH_LAV_AD_495Rnd_25mm_HEIT",
+					"ACH_LAV_AD_495Rnd_25mm_HEIT",
 					"ACH_LAV_AD_8Rnd_stinger",
 					"ACH_LAV_AD_8Rnd_stinger"
 				};
@@ -3833,6 +4188,8 @@ class CfgVehicles
 				minElev=-8;
 				maxElev=65;
 				initElev=0;
+				maxHorizontalRotSpeed=0.9;
+				maxVerticalRotSpeed=0.8;
 				soundServo[]=
 				{
 					"A3\Sounds_F\vehicles\armor\APC\noises\servo_APC_gunner",
@@ -4146,42 +4503,16 @@ class CfgVehicles
 			class LAVGunnerTurret: LAVGunnerTurret
 			{
 				weapons[]={"ACH_LAV_AD_weap_GAU12","ACH_LAV_AD_weap_Stinger"};
-				missileBeg="stinger_1_dir";
-				missileEnd="stinger_1";
+				// 2026-12-20: направление ракеты (и головки при захвате) — по точкам ствола, а не труб: с stinger_1_dir / stinger_1 головка не поднималась
+				// с пушкой (захват только до ~7,5° над горизонтом). Трубы параллельны стволу; в трубу снаряд переносит fn_adFired.sqf
+				missileBeg="muzzle_1";
+				missileEnd="chamber_1";
 				magazines[]=
 				{
-					"ACH_LAV_AD_700Rnd_25mm_HEI",
-					"ACH_LAV_AD_300Rnd_25mm_APFSDS",
-					"ACH_LAV_AD_300Rnd_25mm_APFSDS",
-					"ACH_LAV_AD_300Rnd_25mm_APFSDS",
+					"ACH_LAV_AD_495Rnd_25mm_HEIT",
+					"ACH_LAV_AD_495Rnd_25mm_HEIT",
 					"ACH_LAV_AD_8Rnd_stinger",
 					"ACH_LAV_AD_8Rnd_stinger"
-				};
-			};
-		};
-	};
-	class ACH_LAV_AD_Hydra_Base: ACH_LAV_AD_Base
-	{
-		scope=0;
-		displayName="LAV-AD (4 Stinger + 70 mm rockets)";
-		model="\ACH_LAV\ACH_LAV_AD_Hydra.p3d";
-		class Turrets: Turrets
-		{
-			class LAVGunnerTurret: LAVGunnerTurret
-			{
-				weapons[]={"ACH_LAV_AD_weap_GAU12","ACH_LAV_AD_weap_Stinger","ACH_LAV_AD_weap_Hydra"};
-				missileBeg="hydra_1_dir";
-				missileEnd="hydra_1";
-				magazines[]=
-				{
-					"ACH_LAV_AD_700Rnd_25mm_HEI",
-					"ACH_LAV_AD_300Rnd_25mm_APFSDS",
-					"ACH_LAV_AD_300Rnd_25mm_APFSDS",
-					"ACH_LAV_AD_300Rnd_25mm_APFSDS",
-					"rhs_mag_4Rnd_stinger",
-					"rhs_mag_4Rnd_stinger",
-					"rhs_mag_M151_19",
-					"rhs_mag_M151_19"
 				};
 			};
 		};
@@ -4265,121 +4596,6 @@ class CfgVehicles
 		};
 	};
 	class ACH_LAV_AD_Stinger_HIDF: ACH_LAV_AD_Stinger_Base
-	{
-		side=1;
-		scope=2;
-		author="ACH";
-		editorSubcategory="EdSubcat_AAs";
-		crew="rhsgref_hidf_crewman";
-		editorpreview="\ACH_LAV\data\ui\ACH_LAV_25_HIDF.jpg";
-		faction="rhsgref_faction_hidf";
-		tf_RadioType="TFAR_rt1523g";
-		tf_hasLRradio=1;
-		tf_isolatedAmount=0.30000001;
-		tf_range=30000;
-		hiddenSelectionsTextures[]=
-		{
-			"\ACH_LAV\data\lavbody_hidf_co.paa",
-			"\ACH_LAV\data\lavbody2_hidf_co.paa",
-			"\ACH_LAV\data\lavalfa_hidf_ca.paa",
-			"\ACH_LAV\equipment\hidf_backpacks_co.paa",
-			"\ACH_LAV\equipment\cied_dome_hidf_g_co.paa",
-			"\ACH_LAV\data\ach_lav_ad_mdc_co.paa"
-		};
-		textureList[]={"MDC_S",1};
-		class AnimationSources: AnimationSources
-		{
-			class Duke_Hide
-			{
-				displayName="Hide Counter IED";
-				author="www.3commandobrigade.com";
-				source="user";
-				mass=-20;
-				animPeriod=9.9999997e-006;
-				initPhase=1;
-				onPhaseChanged="_this + ([[0,0]]) call rhs_fnc_duke_vg;";
-			};
-		};
-	};
-	class ACH_LAV_AD_Hydra_USMC_D: ACH_LAV_AD_Hydra_Base
-	{
-		side=1;
-		scope=2;
-		author="ACH";
-		editorSubcategory="rhs_EdSubcat_aa";
-		crew="rhsusf_usmc_marpat_d_crewman";
-		editorpreview="\ACH_LAV\data\ui\ACH_LAV_25_USMC_D.jpg";
-		faction="rhs_faction_usmc_d";
-		tf_RadioType="TFAR_rt1523g";
-		tf_hasLRradio=1;
-		tf_isolatedAmount=0.30000001;
-		tf_range=30000;
-		hiddenSelectionsTextures[]=
-		{
-			"\ACH_LAV\data\lavbody_des_co.paa",
-			"\ACH_LAV\data\lavbody2_des_co.paa",
-			"\ACH_LAV\data\lavalfa_des_ca.paa",
-			"\ACH_LAV\equipment\us_des_backpacks_co.paa",
-			"\ACH_LAV\equipment\cied_dome_des_co.paa",
-			"\ACH_LAV\data\ach_lav_ad_des_co.paa"
-		};
-		textureList[]={"DES",1};
-		weapons[]={"rhsusf_weap_duke"};
-		magazines[]={"rhsusf_mag_duke"};
-		class AnimationSources: AnimationSources
-		{
-			class Duke_Hide
-			{
-				displayName="Hide Counter IED";
-				author="www.3commandobrigade.com";
-				source="user";
-				mass=-20;
-				animPeriod=9.9999997e-006;
-				initPhase=0;
-				onPhaseChanged="_this + ([[0]]) call rhs_fnc_duke_vg;";
-			};
-		};
-	};
-	class ACH_LAV_AD_Hydra_USMC_WD: ACH_LAV_AD_Hydra_Base
-	{
-		side=1;
-		scope=2;
-		author="ACH";
-		editorSubcategory="rhs_EdSubcat_aa";
-		crew="rhsusf_usmc_marpat_wd_crewman";
-		editorpreview="\ACH_LAV\data\ui\ACH_LAV_25_USMC_WD.jpg";
-		faction="rhs_faction_usmc_wd";
-		tf_RadioType="TFAR_rt1523g";
-		tf_hasLRradio=1;
-		tf_isolatedAmount=0.30000001;
-		tf_range=30000;
-		hiddenSelectionsTextures[]=
-		{
-			"\ACH_LAV\data\lavbody_wdl_co.paa",
-			"\ACH_LAV\data\lavbody2_wdl_co.paa",
-			"\ACH_LAV\data\lavalfa_wdl_ca.paa",
-			"\ACH_LAV\equipment\us_backpacks_co.paa",
-			"\ACH_LAV\equipment\cied_dome_wdl_co.paa",
-			"\ACH_LAV\data\ach_lav_ad_wdl_co.paa"
-		};
-		textureList[]={"WDL",0.89999998,"OLI",0.1};
-		weapons[]={"rhsusf_weap_duke"};
-		magazines[]={"rhsusf_mag_duke"};
-		class AnimationSources: AnimationSources
-		{
-			class Duke_Hide
-			{
-				displayName="Hide Counter IED";
-				author="www.3commandobrigade.com";
-				source="user";
-				mass=-20;
-				animPeriod=9.9999997e-006;
-				initPhase=0;
-				onPhaseChanged="_this + ([[0,0]]) call rhs_fnc_duke_vg;";
-			};
-		};
-	};
-	class ACH_LAV_AD_Hydra_HIDF: ACH_LAV_AD_Hydra_Base
 	{
 		side=1;
 		scope=2;
@@ -4532,41 +4748,26 @@ class CfgWeapons
 		};
 	};
 	// >>> ACH_LAV_AD weapons
-	// ---- LAV-AD ----
-	// helper classes: forward declarations of the inherited muzzles and modes (CfgConvert needs them in the same file)
-	class ACH_LAV_AD_weap_GAU12_base1: ACH_LAV_weap_M242
+	// ---- LAV-AD (пушка и Stinger по MDE LAV-AD, 2026-12-17) ----
+	class CannonCore;
+	class gatling_25mm: CannonCore
 	{
-		scope=1;
-		class HE;
-		class AP;
+		class manual;
+		class close;
+		class short;
+		class medium;
+		class far;
 	};
-	class ACH_LAV_AD_weap_GAU12_base2: ACH_LAV_AD_weap_GAU12_base1
-	{
-		scope=1;
-		class HE: HE
-		{
-			class player;
-			class close;
-			class short;
-			class medium;
-			class far;
-		};
-		class AP: AP
-		{
-			class player;
-			class close;
-			class short;
-			class medium;
-			class far;
-		};
-	};
-	class ACH_LAV_AD_weap_GAU12: ACH_LAV_AD_weap_GAU12_base2
+	class ACH_LAV_AD_weap_GAU12: gatling_25mm
 	{
 		scope=2;
-		displayName="25mm GAU-12/U";
-		// СУО как у ванильной 35 мм зенитки: ручная дальность + метка упреждения; 330 м/с — предел цели ракеты RHS
-		ballisticsComputer="2 + 4";
-		FCSMaxLeadSpeed=330;
+		displayName="GAU-12/U 25 mm";
+		magazines[]={"ACH_LAV_AD_495Rnd_25mm_HEIT"};
+		magazineReloadTime=25;
+		canLock=0;
+		ballisticsComputer="2 + 4 + 16";
+		FCSMaxLeadSpeed=300;
+		FCSZeroingDelay=0.5;
 		class GunParticles
 		{
 			class Effect
@@ -4576,106 +4777,103 @@ class CfgWeapons
 				directionName="chamber_1";
 			};
 		};
-		// 3600 rpm (reloadTime 0.016667), full auto, vanilla gatling_25mm sound; dispersion and AI modes as M242
-		class HE: HE
+		class manual: manual
 		{
-			displayName="25mm GAU-12/U";
-			ballisticsComputer="2 + 4";
-			FCSMaxLeadSpeed=330;
-			magazines[]=
+			displayName="GAU-12/U 25 mm";
+			reloadTime=0.0333;
+			dispersion=0.0035;
+			sounds[]={"StandardSound"};
+			class StandardSound
 			{
-				"ACH_LAV_AD_700Rnd_25mm_HEI",
-				"ACH_LAV_AD_300Rnd_25mm_APFSDS"
+				soundSetShot[]={"ACH_LAV_AD_GAU12_Shot_SoundSet","ACH_LAV_AD_GAU12_Tail_SoundSet"};
 			};
-			modes[]={"player","close","short","medium","far"};
-			class player: player
-			{
-				reloadTime=0.016667;
-				textureType="fullAuto";
-				sounds[]={"StandardSound"};
-				class StandardSound
-				{
-					begin1[]={"A3\Sounds_F\weapons\30mm\30mm_st_02",1.9952624,1,1500};
-					soundBegin[]={"begin1",1};
-				};
-			};
-			class close: close
-			{
-				reloadTime=0.016667;
-			};
-			class short: short
-			{
-				reloadTime=0.016667;
-			};
-			class medium: medium
-			{
-				reloadTime=0.016667;
-			};
-			class far: far
-			{
-				reloadTime=0.016667;
-			};
+			soundContinuous=0;
+			soundBurst=0;
 		};
-		class AP: AP
+		class close: close
 		{
-			displayName="25mm GAU-12/U - M919 APFSDS-T";
-			ballisticsComputer="2 + 4";
-			FCSMaxLeadSpeed=330;
-			magazines[]=
+			displayName="GAU-12/U 25 mm";
+			reloadTime=0.0333;
+			dispersion=0.0035;
+			sounds[]={"StandardSound"};
+			class StandardSound
 			{
-				"ACH_LAV_AD_300Rnd_25mm_APFSDS"
+				soundSetShot[]={"ACH_LAV_AD_GAU12_Shot_SoundSet","ACH_LAV_AD_GAU12_Tail_SoundSet"};
 			};
-			class player: player
+			soundContinuous=0;
+			soundBurst=0;
+		};
+		class short: short
+		{
+			displayName="GAU-12/U 25 mm";
+			reloadTime=0.0333;
+			dispersion=0.0035;
+			sounds[]={"StandardSound"};
+			class StandardSound
 			{
-				reloadTime=0.016667;
-				sounds[]={"StandardSound"};
-				class StandardSound
-				{
-					begin1[]={"A3\Sounds_F\weapons\30mm\30mm_st_02",1.9952624,1,1500};
-					soundBegin[]={"begin1",1};
-				};
+				soundSetShot[]={"ACH_LAV_AD_GAU12_Shot_SoundSet","ACH_LAV_AD_GAU12_Tail_SoundSet"};
 			};
-			class close: close
+			soundContinuous=0;
+			soundBurst=0;
+		};
+		class medium: medium
+		{
+			displayName="GAU-12/U 25 mm";
+			reloadTime=0.0333;
+			dispersion=0.0035;
+			sounds[]={"StandardSound"};
+			class StandardSound
 			{
-				reloadTime=0.016667;
+				soundSetShot[]={"ACH_LAV_AD_GAU12_Shot_SoundSet","ACH_LAV_AD_GAU12_Tail_SoundSet"};
 			};
-			class short: short
+			soundContinuous=0;
+			soundBurst=0;
+		};
+		class far: far
+		{
+			displayName="GAU-12/U 25 mm";
+			reloadTime=0.0333;
+			dispersion=0.0035;
+			sounds[]={"StandardSound"};
+			class StandardSound
 			{
-				reloadTime=0.016667;
+				soundSetShot[]={"ACH_LAV_AD_GAU12_Shot_SoundSet","ACH_LAV_AD_GAU12_Tail_SoundSet"};
 			};
-			class medium: medium
-			{
-				reloadTime=0.016667;
-			};
-			class far: far
-			{
-				reloadTime=0.016667;
-			};
+			soundContinuous=0;
+			soundBurst=0;
 		};
 	};
-	class rhs_weap_stinger_Launcher;
-	class ACH_LAV_AD_weap_Stinger: rhs_weap_stinger_Launcher
+	class MissileLauncher;
+	class missiles_titan: MissileLauncher
 	{
-		scope=2;
-		displayName="FIM-92F Stinger";
-		magazines[]=
-		{
-			"ACH_LAV_AD_8Rnd_stinger",
-			"rhs_mag_4Rnd_stinger",
-			"rhs_mag_2Rnd_stinger"
-		};
+		class Player;
 	};
-	class rhs_weap_FFARLauncher;
-	class ACH_LAV_AD_weap_Hydra: rhs_weap_FFARLauncher
+	class missiles_titan_AA: missiles_titan
+	{
+		class Player;
+	};
+	class ACH_LAV_AD_weap_Stinger: missiles_titan_AA
 	{
 		scope=2;
-		displayName="70mm Hydra (M151 HE)";
-		// у RHS 7 режимов игрока (1/2/4/8/12/24/ALL), F перебирал все: оставлен один (по одной ракете), Far_AI — для ИИ
-		modes[]={"Far_AI","Single"};
-		magazines[]=
+		displayName="FIM-92 Stinger";
+		magazines[]={"ACH_LAV_AD_8Rnd_stinger"};
+		modes[]={"Player"};
+		magazineReloadTime=60;
+		weaponLockDelay=2.5;
+		weaponLockSystem=2;
+		canLock=2;
+		lockingTargetSound[]={"\ACH_LAV\sounds\ad_stinger_seek.ogg",2,1};
+		lockedTargetSound[]={"\ACH_LAV\sounds\ad_stinger_track.ogg",2,1};
+		class Player: Player
 		{
-			"rhs_mag_M151_19",
-			"rhs_mag_M151_19_green"
+			displayName="FIM-92 Stinger";
+			reloadTime=1.5;
+			maxRange=4800;
+			sounds[]={"StandardSound"};
+			class StandardSound
+			{
+				soundSetShot[]={"ACH_LAV_AD_Stinger_Tail_SoundSet"};
+			};
 		};
 	};
 	// <<< ACH_LAV_AD weapons
@@ -4724,24 +4922,29 @@ class CfgMagazines
 	};
 	// >>> ACH_LAV_AD magazines
 	// ---- LAV-AD ----
-	class rhs_mag_70Rnd_25mm_M242_APFSDS;
-	class rhs_mag_230Rnd_25mm_M242_HEI;
-	class ACH_LAV_AD_300Rnd_25mm_APFSDS: rhs_mag_70Rnd_25mm_M242_APFSDS
+	class 300Rnd_25mm_shells;
+	class ACH_LAV_AD_495Rnd_25mm_HEIT: 300Rnd_25mm_shells
 	{
-		count=300;
-		displayName="25x137mm M919 APFSDS-T (GAU-12)";
+		author="ACH (base: MDE LAV-AD)";
+		displayName="25 mm HEI-T";
+		displayNameShort="HEI-T";
+		ammo="ACH_LAV_AD_B_25mm_HEIT";
+		count=495;
+		initSpeed=1040;
+		maxLeadSpeed=300;
+		tracersEvery=1;
 	};
-	class ACH_LAV_AD_700Rnd_25mm_HEI: rhs_mag_230Rnd_25mm_M242_HEI
+	class 4Rnd_Titan_long_missiles;
+	class ACH_LAV_AD_8Rnd_stinger: 4Rnd_Titan_long_missiles
 	{
-		count=700;
-		displayName="25x137mm M792 HEI-T (GAU-12)";
-	};
-	class rhs_mag_4Rnd_stinger;
-	class ACH_LAV_AD_8Rnd_stinger: rhs_mag_4Rnd_stinger
-	{
+		author="ACH (base: MDE LAV-AD)";
+		displayName="FIM-92 Stinger";
+		displayNameShort="Stinger";
+		displayNameMFDFormat="STINGER";
+		descriptionShort="Infrared-homing surface-to-air missile";
+		ammo="ACH_LAV_AD_M_Stinger";
 		count=8;
-		displayName="FIM-92F Stinger (8)";
-		displaynameshort="FIM-92F x8";
+		initSpeed=40;
 	};
 	// <<< ACH_LAV_AD magazines
 };
@@ -4760,4 +4963,40 @@ class CfgAmmo
 	{
 		model="\a3\Weapons_f\Data\bullettracer\tracer_yellow";
 	};
+	// >>> ACH_LAV_AD ammo
+	// ---- LAV-AD ----
+	class B_35mm_AA;
+	class ACH_LAV_AD_B_25mm_HEIT: B_35mm_AA
+	{
+		hit=42;
+		indirectHit=9;
+		indirectHitRange=1.6;
+		caliber=1.7;
+		explosive=0.5;
+		typicalSpeed=1040;
+		airFriction=-0.00068;
+		cost=30;
+		model="\A3\Weapons_f\Data\bullettracer\tracer_red";
+		tracerScale=1.5;
+		tracerStartTime=0.08;
+		tracerEndTime=3;
+		nvgOnly=0;
+	};
+	class M_Titan_AA_long;
+	class ACH_LAV_AD_M_Stinger: M_Titan_AA_long
+	{
+		muzzleEffect="";
+		effectsMissileInit="";
+		hit=90;
+		indirectHit=55;
+		indirectHitRange=5;
+		maxSpeed=750;
+		thrustTime=2.6;
+		timeToLive=17;
+		missileLockMaxDistance=4800;
+		missileLockMinDistance=200;
+		missileLockMaxSpeed=420;
+		cmImmunity=0.85;
+	};
+	// <<< ACH_LAV_AD ammo
 };

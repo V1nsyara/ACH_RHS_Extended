@@ -35,6 +35,7 @@ function load(arg) {
     noGameData: (j.noGameData || []).map(d => path.resolve(root, d)),   // папки образца: их файлы не должны попасть в мод
     strict: j.strict || [],                  // какие проверки с предупреждениями останавливают сборку
     install: j.install || null,
+    modelCfg: j.modelCfg || [],              // фрагменты model.cfg машин семейства, см. merge_modelcfg.js
     steps,
     models: fs.readdirSync(addon).filter(f => /\.p3d$/i.test(f)),
   };

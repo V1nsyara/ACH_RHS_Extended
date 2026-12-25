@@ -1,8 +1,9 @@
 // Этап 6: скелет и классы моделей LAV-AD в model.cfg семейства ACH_LAV. Берёт model.cfg, пишет его копию с добавленным.
 // node stage6_modelcfg.js <model.cfg семейства> <выход model.cfg>
 // В addons ничего не пишется: на этапе 6 результат лежит в песочнице; на этапе 7 тот же скрипт даёт файл для addons.
-// Скелет ACH_LAV_AD_Skeleton наследует ACH_LAV_25_Skeleton (его кости остаются, ODOL LAV-25 и HQ не меняются); классы ACH_LAV_AD_Stinger и
-// ACH_LAV_AD_Hydra повторяют анимации корпуса LAV-25, но без анимаций его башни, десанта и кормовых люков, плюс анимации башни LAV-AD.
+// Скелет ACH_LAV_AD_Skeleton наследует ACH_LAV_25_Skeleton (его кости остаются, ODOL LAV-25 и HQ не меняются); классы ACH_LAV_AD_Stinger
+// повторяет анимации корпуса LAV-25, но без анимаций его башни, десанта и кормовых люков, плюс анимации башни LAV-AD.
+// 2026-12-17: вариант Hydra убран (решение пользователя), остался один класс ACH_LAV_AD_Stinger.
 // Оси и пределы берутся из models/turret/axes.json (этапы 2–5), здесь не придумываются.
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -87,8 +88,8 @@ const common = [
   anim('seat_gunner', { type: 'translation', source: 'hatchgunner', selection: 'ad_seat_g', axis: 'ad_seat_g_axis', minValue: 0, maxValue: 1, offset0: 0, offset1: 1 }),
   anim('seat_commander', { type: 'translation', source: 'hatchcommander', selection: 'ad_seat_c', axis: 'ad_seat_c_axis', minValue: 0, maxValue: 1, offset0: 0, offset1: 1 }),
   // вращение блока стволов: источник config `revolving` = доля остатка магазина (1 полный, 0 пустой; так же у образца BI Test_Heli_01, angle1 = 'rad 2000*43').
-  // 8400 градусов на магазин: 12° на выстрел у HEI (700) и 28° у AP (300), меньше половины шага блока из 5 стволов (36°), чтобы вращение не казалось обратным
-  anim('ad_barrels', { type: 'rotation', source: 'ad_barrels_spin', selection: 'ad_barrels', axis: 'ad_barrels_axis', minValue: 0, maxValue: 1, angle0: 0, angle1: rad(8400) }),
+  // 5940 градусов на магазин: 12° на выстрел при магазине в 495 патронов (GAU-12 как у MDE, 2026-12-17), меньше половины шага блока из 5 стволов (36°), чтобы вращение не казалось обратным
+  anim('ad_barrels', { type: 'rotation', source: 'ad_barrels_spin', selection: 'ad_barrels', axis: 'ad_barrels_axis', minValue: 0, maxValue: 1, angle0: 0, angle1: rad(5940) }),
 ];
 // пропадание труб после пуска (этап 7: источник — остаток патронов, а не доля израсходованного).
 // Источник config `source = "ammo"` даёт число патронов в магазине оружия (так у RHS: at14_ammo_source у БМД, min 1 / max 2). Труба t (с 1) скрыта,
@@ -100,7 +101,6 @@ function hides(prefix, source, bones) {
 const stg = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => 'ad_stg' + (from + i));
 const VARIANTS = {
   Stinger: [...hides('ad_stg', 'ad_stinger_ammo', stg(1, 8))],
-  Hydra: [...hides('ad_stg', 'ad_stinger_ammo', stg(1, 4)), ...hides('ad_rkt', 'ad_rocket_ammo', Array.from({ length: 19 }, (_, i) => 'ad_rkt' + (i + 1)))],
 };
 
 function modelClass(variant) {
@@ -116,7 +116,6 @@ B('ad_link', 'otocvez');
 B('ad_barrels', 'otochlaven');
 B('ad_rod', 'otochlaven');
 for (let i = 1; i <= 8; i++) B('ad_stg' + i, 'otochlaven');
-for (let i = 1; i <= 19; i++) B('ad_rkt' + i, 'otochlaven');
 B('aerial_3', 'otocvez');
 B('ad_seat_g', 'otocvez');
 B('ad_seat_c', 'otocvez');
@@ -127,6 +126,6 @@ for (const re of [/\tclass ACH_LAV_AD_Skeleton: Default\n\t\{[\s\S]*?\n\t\};\n/,
 const hq = classBody(text, 'class ACH_LAV_25HQ_Skeleton');
 text = text.slice(0, hq.end) + '\n' + skeleton + text.slice(hq.end);
 const sc = text.indexOf('\tclass ACH_LAV_scope_7: Default');
-text = text.slice(0, sc) + modelClass('Stinger') + modelClass('Hydra') + text.slice(sc);
+text = text.slice(0, sc) + modelClass('Stinger') + text.slice(sc);
 fs.writeFileSync(OUT, text.replace(/\n/g, NL));
-console.log(`оставлено анимаций LAV-25: ${kept.length}, убрано: ${dropped.length} (${dropped.map(b => b.name).join(', ')}); добавлено своих: ${common.length + aerialAds.length}; Stinger +${VARIANTS.Stinger.length}, Hydra +${VARIANTS.Hydra.length}`);
+console.log(`оставлено анимаций LAV-25: ${kept.length}, убрано: ${dropped.length} (${dropped.map(b => b.name).join(', ')}); добавлено своих: ${common.length + aerialAds.length}; Stinger +${VARIANTS.Stinger.length}`);

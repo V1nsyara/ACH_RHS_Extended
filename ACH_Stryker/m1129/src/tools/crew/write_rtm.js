@@ -13,17 +13,8 @@ const TEMPLATE = path.join(rhs, 'stryker_m1126_gunner_in.rtm');
 const T = B.read(TEMPLATE);
 const names = T.names.map(n => n.toLowerCase());
 const face = (n) => /^(face_|eye)/.test(n);
+const { locals, write } = require(path.join(AN, 'bmtr_write.js')).writer(TEMPLATE);        // общее с ACH_HMMWV/hawkeye
 
-// глобальные матрицы из poses.json -> локальные в порядке костей шаблона; чего нет — как в шаблоне
-function locals(G) {
-  const g = {};
-  for (const [b, [R, t]] of Object.entries(G)) g[b] = { R, t };
-  return names.map((n, i) => {
-    const par = S.parent[n];
-    if (face(n) || !g[n] || (par && !g[par])) return { q: T.phases[0][i].q, t: T.phases[0][i].t };
-    return F.BFromLocal(par ? F.mul(F.inv(g[par]), g[n]) : g[n]);
-  });
-}
 // кадры чужого RTM в порядке костей шаблона
 function foreign(file) {
   const r = B.read(path.join(rhs, file));
@@ -31,20 +22,6 @@ function foreign(file) {
   return r.phases.map(ph => names.map((n, i) => (n in at ? { q: ph[at[n]].q, t: ph[at[n]].t } : { q: T.phases[0][i].q, t: T.phases[0][i].t })));
 }
 
-const toHalf = (v) => { const f = new Float32Array([v]), i = new Uint32Array(f.buffer)[0]; const s = (i >>> 16) & 0x8000; let e = ((i >>> 23) & 0xff) - 127 + 15, m = i & 0x7fffff;
-  if (e <= 0) { if (e < -10) return s; m = (m | 0x800000) >> (1 - e); return s | ((m + 0x1000) >> 13); } if (e >= 31) return s | 0x7c00; const hv = s | (e << 10) | (m >> 13); return (m & 0x1000) ? hv + 1 : hv; };
-function write(file, frames, times) {
-  const src = fs.readFileSync(TEMPLATE); let o = 4; const u32 = () => { const v = src.readUInt32LE(o); o += 4; return v; };
-  u32(); o++; o += 12; u32(); u32(); u32(); const nb = u32(); for (let i = 0; i < nb; i++) { while (src[o]) o++; o++; } u32(); u32();
-  const head = Buffer.from(src.subarray(0, o)); head.writeUInt32LE(frames.length, 21);
-  const tb = Buffer.alloc(5 + 4 * times.length); tb.writeUInt32LE(times.length, 0); times.forEach((t, i) => tb.writeFloatLE(t, 5 + 4 * i));
-  const body = frames.map((loc) => {
-    const arr = Buffer.alloc(5 + loc.length * 14); arr.writeUInt32LE(loc.length, 0);
-    loc.forEach((L, i) => { const p = 5 + i * 14; L.q.forEach((v, k) => arr.writeInt16LE(Math.max(-32767, Math.min(32767, Math.round(v * 16384))), p + 2 * k)); L.t.forEach((v, k) => arr.writeUInt16LE(toHalf(v), p + 8 + 2 * k)); });
-    return arr;
-  });
-  fs.writeFileSync(file, Buffer.concat([head, tb, ...body]));
-}
 const slerp = (a, b, s) => { let c = a[0] * b[0] + a[1] * b[1] + a[2] * b[2] + a[3] * b[3]; const bb = c < 0 ? b.map(v => -v) : b; c = Math.abs(c);
   if (c > 0.9995) { const q = a.map((v, k) => v + (bb[k] - v) * s); const n = Math.hypot(...q); return q.map(v => v / n); }
   const th = Math.acos(c), s1 = Math.sin((1 - s) * th) / Math.sin(th), s2 = Math.sin(s * th) / Math.sin(th); return a.map((v, k) => v * s1 + bb[k] * s2); };
@@ -128,9 +105,9 @@ crew.cfgmoves = {
   решение: 'свои состояния в CfgMovesMaleSdr >> States одним фиксированным блоком; первым — неиспользуемое ACH_Stryker_M1129_Anchor (схема ACH_Chaborz)',
   states_order: ['ACH_Stryker_M1129_Anchor', ...Object.values(crew.roles).flatMap(r => (r.states || []).map(x => x.state))],
   ManActions: {
-    ACH_Stryker_M1129_Gunner: 'ACH_Stryker_M1129_Gunner', ACH_Stryker_M1129_Gunner_In: 'ACH_Stryker_M1129_Gunner_In', ACH_Stryker_M1129_Gunner_Out: 'ACH_Stryker_M1129_Gunner_TurnOut',
-    ACH_Stryker_M1129_Loader: 'ACH_Stryker_M1129_Loader', ACH_Stryker_M1129_Loader_In: 'ACH_Stryker_M1129_Loader_In', ACH_Stryker_M1129_Loader_Out: 'ACH_Stryker_M1129_Loader_TurnOut',
-    ACH_Stryker_M1129_Cmdr: 'ACH_Stryker_M1129_Cmdr', ACH_Stryker_M1129_Cmdr_In: 'ACH_Stryker_M1129_Cmdr_In', ACH_Stryker_M1129_Cmdr_Out: 'ACH_Stryker_M1129_Cmdr_TurnOut',
+    ACH_Stryker_M1129_Gunner: 'ACH_Stryker_M1129_Gunner', ACH_Stryker_M1129_Gunner_In: 'ACH_Stryker_M1129_Gunner_In', ACH_Stryker_M1129_Gunner_Out: 'ACH_Stryker_M1129_Gunner',
+    ACH_Stryker_M1129_Loader: 'ACH_Stryker_M1129_Loader', ACH_Stryker_M1129_Loader_In: 'ACH_Stryker_M1129_Loader_In', ACH_Stryker_M1129_Loader_Out: 'ACH_Stryker_M1129_Loader',
+    ACH_Stryker_M1129_Cmdr: 'ACH_Stryker_M1129_Cmdr', ACH_Stryker_M1129_Cmdr_In: 'ACH_Stryker_M1129_Cmdr_In', ACH_Stryker_M1129_Cmdr_Out: 'ACH_Stryker_M1129_Cmdr',
     ACH_Stryker_M1129_Cargo5_In: 'ACH_Stryker_M1129_Cargo5_In',
   },
   Actions: {

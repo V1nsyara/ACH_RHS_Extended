@@ -7,8 +7,11 @@ STOCK = [['stock', None, None]]
 ARM = [['stock', None, None], ['Armored', '(?i)armor|cabin_1', '(?i)^base_?armor|cabin_0']]
 
 
-def V(id, bundle, prefabs, title, variants=STOCK):
-    return {'id': id, 'bundle': bundle, 'prefabs': prefabs, 'title': title, 'variants': variants}
+def V(id, bundle, prefabs, title, variants=STOCK, zoom=1.0):
+    d = {'id': id, 'bundle': bundle, 'prefabs': prefabs, 'title': title, 'variants': variants}
+    if zoom != 1.0:
+        d['zoom'] = zoom                                    # камера дальше: широкие «летающие крылья»
+    return d
 
 
 U, D2, D3 = 'units', 'dlc2', 'dlc3'
@@ -116,6 +119,88 @@ SHEETS = {
         V('mi26', U, ['Helicopters/RU_MI26'], 'Mi-26'),
         V('rah66', U, ['Helicopters/US_RAH66'], 'RAH-66'),
         V('oh58', U, ['Helicopters/US_OH58Kiowa'], 'OH-58'),
+    ],
+    # --- авиация (добавлено 2026-12-18; PORT_LIST.md разделы 6 и 7): то, чего нет на ports_helis.jpg, и все самолёты
+    'ports_helis_more.jpg': [
+        V('ah64l', U, ['Helicopters/US_AH64L'], 'AH-64L'),
+        V('mh60m_idap', U, ['Helicopters/US_MH60M_IDAP'], 'MH-60M IDAP'),
+        V('uh60m_dlc2', D2, ['DLC2/DLC2_UH60M'], 'UH-60M (DLC2: FN MAG / GMG)'),
+        V('mv22', U, ['Helicopters/US_MV-22_b'], 'MV-22 (compare V-22 of the pack)'),
+        V('cv22', U, ['Helicopters/US_CV-22_b'], 'CV-22'),
+        V('mi24k', U, ['Helicopters/RU_MI24K'], 'Mi-24K'),
+        V('mi24p', U, ['Helicopters/RU_MI24P'], 'Mi-24P'),
+        V('mi24v', U, ['Helicopters/RU_MI24V_VP'], 'Mi-24V / VP'),
+        V('mi35', U, ['Helicopters/RU_MI35'], 'Mi-35'),
+        V('mi8mtv2', U, ['Helicopters/RU_MI8MTV2'], 'Mi-8 MTV-2'),
+        V('mi8cargo', U, ['Helicopters/RU_Mi8Cargo'], 'Mi-8 Cargo'),
+        V('mi8amtsh', U, ['Helicopters/RU_Mi8_AMTSh'], 'Mi-8 AMTSh'),
+        V('mi8amtsh_vn', D3, ['DLC3/DLC3_Mi8_AMTSh_VN'], 'Mi-8 AMTSh-VN'),
+        V('ka226t_cargo', D3, ['DLC3/DLC3_KA226T_Cargo'], 'Ka-226T Cargo'),
+        V('ka60', D3, ['DLC3/DLC3_Ka60'], 'Ka-60'),
+        V('as365', D2, ['DLC2/DLC2_AS365_Dauphin'], 'AS365 Dauphin'),
+    ],
+    'ports_air_donor.jpg': [                                 # самолёты, у которых в RHS / паке есть планер
+        V('su25', U, ['Aircraft/RU_SU25'], 'Su-25'),
+        V('su25t', U, ['Aircraft/RU_SU25T'], 'Su-25T'),
+        V('mig29smt', U, ['Aircraft/RU_MIG29SMT'], 'MiG-29SMT'),
+        V('mig35', U, ['Aircraft/RU_MIG35'], 'MiG-35'),
+        V('mig29k', U, ['Aircraft/RU_MiG29K'], 'MiG-29K'),
+        V('yak130', D3, ['DLC3/DLC3_Yak130'], 'Yak-130'),
+        V('ac130u', U, ['Aircraft/US_AC130U'], 'AC-130U'),
+        V('mc130h', U, ['Aircraft/US_MC130H'], 'MC-130H'),
+        V('kc130', U, ['Aircraft/US_KC130_HarvestHawk'], 'KC-130 Harvest HAWK'),
+        V('c130sh', U, ['Aircraft/US_C130_SuperHercules'], 'C-130 Super Hercules'),
+        V('an72p', U, ['Aircraft/RU_AN72P'], 'An-72P'),
+        V('an26', D3, ['DLC3/DLC3_AN26'], 'An-26'),
+        V('il76md', U, ['Aircraft/RU_IL76MD'], 'Il-76MD'),
+    ],
+    'ports_air_us.jpg': [                                    # без донора
+        V('f15c', U, ['Aircraft/US_F15C'], 'F-15C'),
+        V('f15e', U, ['Aircraft/US_F15E'], 'F-15E'),
+        V('f15ex', U, ['Aircraft/US_F15EX'], 'F-15EX'),
+        V('f16b52', U, ['Aircraft/US_F16block52'], 'F-16 Block 52'),
+        V('f16b70', U, ['Aircraft/US_F16block70'], 'F-16 Block 70'),
+        V('f16cj', U, ['Aircraft/US_F16CJ'], 'F-16CJ'),
+        V('fa18c', U, ['DLC5/US_FA18C'], 'F/A-18C'),
+        V('fa18d', U, ['DLC5/US_FA18D'], 'F/A-18D'),
+        V('f35a', U, ['Aircraft/US_F35A'], 'F-35A'),
+        V('f35b', U, ['Aircraft/US_F35B'], 'F-35B'),
+        V('f117', U, ['Aircraft/US_F117'], 'F-117'),
+        V('av8b', U, ['Aircraft/US_AV8B_Plus'], 'AV-8B Plus'),
+        V('av8b_na', U, ['Aircraft/US_AV8B_NightAttack'], 'AV-8B Night Attack'),
+        V('ea6b', U, ['Aircraft/US_EA6B_Prowler'], 'EA-6B Prowler'),
+        V('b1b', U, ['Aircraft/US_B1B'], 'B-1B'),
+        V('b2', U, ['Aircraft/US_B2'], 'B-2', zoom=1.35),
+        V('b52h', U, ['Aircraft/US_B52H'], 'B-52H'),
+        V('c17', U, ['Aircraft/US_C17_GLOBEMASTER'], 'C-17'),
+        V('c27j', D2, ['DLC2/DLC2_C27J_Spartan'], 'C-27J (DLC2)'),
+    ],
+    'ports_air_ru.jpg': [                                    # без донора
+        V('su24m2', U, ['Aircraft/RU_SU24M2'], 'Su-24M2'),
+        V('su24mp', U, ['Aircraft/RU_SU24MP'], 'Su-24MP'),
+        V('su27sm', U, ['Aircraft/RU_SU27SM'], 'Su-27SM'),
+        V('su30sm', U, ['Aircraft/RU_SU30SM'], 'Su-30SM'),
+        V('su33', U, ['Aircraft/RU_SU33'], 'Su-33'),
+        V('su34', U, ['Aircraft/RU_SU34'], 'Su-34'),
+        V('su35', U, ['Aircraft/RU_SU35'], 'Su-35'),
+        V('mig31', D3, ['DLC3/DLC3_MIG31'], 'MiG-31'),
+        V('mig31k', D3, ['DLC3/DLC3_MIG31K'], 'MiG-31K'),
+        V('yak38m', U, ['Aircraft/RU_YAK38M'], 'Yak-38M'),
+        V('tu22m3', U, ['Aircraft/RU_TU22M3'], 'Tu-22M3'),
+        V('tu160', U, ['Aircraft/RU_TU160'], 'Tu-160'),
+        V('tu142', U, ['Aircraft/RU_TU142'], 'Tu-142'),
+    ],
+    'ports_drones.jpg': [
+        V('mq1b', U, ['Aircraft/US_MQ1B'], 'MQ-1B'),
+        V('mq1c', U, ['Aircraft/US_MQ1C'], 'MQ-1C'),
+        V('mq9', U, ['Aircraft/US_MQ9'], 'MQ-9'),
+        V('rq4b', U, ['DLC5/US_RQ4B'], 'RQ-4B'),
+        V('rq7', U, ['Aircraft/US_RQ7'], 'RQ-7'),
+        V('rq170', U, ['Aircraft/US_RQ170'], 'RQ-170', zoom=1.35),
+        V('orion', U, ['Aircraft/RU_Orion'], 'Orion'),
+        V('forpost', U, ['Aircraft/RU_Forpost'], 'Forpost'),
+        V('korsar', U, ['Aircraft/RU_Korsar'], 'Korsar'),
+        V('s70', D3, ['DLC3/DLC3_S70_Okhotnik'], 'S-70 Okhotnik', zoom=1.35),
     ],
     # --- без донора в RHS: раздел 9 PORT_LIST.md
     'ports_nodonor.jpg': [

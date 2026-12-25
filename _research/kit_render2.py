@@ -103,7 +103,7 @@ for name, veh in vehicles.items():
             centre.z = lo.z + (hi.z - lo.z) * 0.38
             size = max(hi.x - lo.x, hi.y - lo.y, (hi.z - lo.z) * 1.4)
             floor.location = Vector((centre.x, centre.y, lo.z))
-        cam.location = centre + Vector((0.78, -0.86, 0.46)).normalized() * ((hi - lo).length / 2) * 3.25
+        cam.location = centre + Vector((0.78, -0.86, 0.46)).normalized() * ((hi - lo).length / 2) * 3.25 * veh.get('zoom', 1.0)
         cam.rotation_euler = (centre - cam.location).to_track_quat('-Z', 'Y').to_euler()
         cam.data.lens = 62
         scene.render.filepath = os.path.join(out, '%s__%d.png' % (name, idx))

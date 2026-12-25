@@ -1,5 +1,6 @@
 // Этап 7: классы ACH_LAV_AD_* в config.cpp семейства. Вставляет блоки между маркерами (повторный запуск заменяет прежнее).
 // node stage7_config.js <config.cpp семейства>
+// 2026-12-17: вариант Hydra убран; пушка, магазины, Stinger, звуки и сенсоры — по MDE LAV-AD (автор thomasmeunier, разрешение получено).
 // Числа не придуманы: всё, что не взято из документов этапов 2–6, наследуется от LAV-25 / RHS или задано пользователем (STAGE7.md).
 'use strict';
 const fs = require('fs');
@@ -78,10 +79,8 @@ ${T(4)}gunnerCompartments="Compartment1";
 ${T(4)}weapons[]={"ACH_LAV_AD_weap_GAU12","ACH_LAV_AD_weap_Stinger"};
 ${T(4)}magazines[]=
 ${T(4)}{
-${T(5)}"ACH_LAV_AD_700Rnd_25mm_HEI",
-${T(5)}"ACH_LAV_AD_300Rnd_25mm_APFSDS",
-${T(5)}"ACH_LAV_AD_300Rnd_25mm_APFSDS",
-${T(5)}"ACH_LAV_AD_300Rnd_25mm_APFSDS",
+${T(5)}"ACH_LAV_AD_495Rnd_25mm_HEIT",
+${T(5)}"ACH_LAV_AD_495Rnd_25mm_HEIT",
 ${T(5)}"ACH_LAV_AD_8Rnd_stinger",
 ${T(5)}"ACH_LAV_AD_8Rnd_stinger"
 ${T(4)}};
@@ -91,6 +90,8 @@ ${T(4)}initTurn=0;
 ${T(4)}minElev=-8;
 ${T(4)}maxElev=65;
 ${T(4)}initElev=0;
+${T(4)}maxHorizontalRotSpeed=0.9;
+${T(4)}maxVerticalRotSpeed=0.8;
 ${T(4)}soundServo[]=
 ${T(4)}{
 ${T(5)}"A3\\Sounds_F\\vehicles\\armor\\APC\\noises\\servo_APC_gunner",
@@ -345,9 +346,14 @@ const cls = (n, head, body) => `${T(n)}class ${head}\n${T(n)}{\n${body}${T(n)}};
 const props = (n, list) => list.map(s => T(n) + s + ';\n').join('');
 const range = (n, name, r) => cls(n, name, props(n + 1, ['minRange=' + r, 'maxRange=' + r, 'objectDistanceLimitCoef=-1', 'viewDistanceLimitCoef=-1']));
 const radar = (n) => cls(n, 'ActiveRadarSensorComponent: SensorTemplateActiveRadar',
-  range(n + 1, 'AirTarget', 9000) + range(n + 1, 'GroundTarget', 6000)
+  range(n + 1, 'AirTarget', 8000) + range(n + 1, 'GroundTarget', 6000)
   + props(n + 1, ['typeRecognitionDistance=6000', 'angleRangeHorizontal=360', 'angleRangeVertical=100', 'aimDown=-45', 'maxTrackableSpeed=694.44397']))
   + cls(n, 'DataLinkSensorComponent: SensorTemplateDataLink', '');
+// ИК и визуальный сенсоры как у MDE LAV-AD (2026-12-17): воздух air, земля ground, сектор 50 × 35°, цель до 420 м/с, по оси орудия
+const sensor = (n, head, air, ground) => cls(n, head,
+  cls(n + 1, 'AirTarget', props(n + 2, ['minRange=500', 'maxRange=' + air, 'objectDistanceLimitCoef=-1', 'viewDistanceLimitCoef=1']))
+  + cls(n + 1, 'GroundTarget', props(n + 2, ['minRange=500', 'maxRange=' + ground, 'objectDistanceLimitCoef=1', 'viewDistanceLimitCoef=1']))
+  + props(n + 1, ['angleRangeHorizontal=50', 'angleRangeVertical=35', 'maxTrackableSpeed=420', 'animDirection="mainGun"', 'aimDown=0']));
 const sensorDisplay = (n) => cls(n, 'SensorDisplay', props(n + 1, ['componentType="SensorsDisplayComponent"', 'range[]={16000,8000,4000,2000}', 'resource="RscCustomInfoSensors"']));
 const displays = (n, seat) => cls(n, 'Components', ['Left', 'Right'].map(side =>
   cls(n + 1, 'VehicleSystemsDisplayManagerComponent' + side + ': VehicleSystemsTemplate' + side + seat,
@@ -368,27 +374,18 @@ ${T(2)}gunnerCanSee=31;
 ${T(2)}radarType=2;
 ${T(2)}reportRemoteTargets=1;
 ${T(2)}receiveRemoteTargets=1;
+${T(2)}// 2026-12-20: направление ракет у TankOrCar движок берёт отсюда (Samples Core cfgVehicles.hpp: «1st value is name of point in memory LOD,
+${T(2)}// if this point doesn't exist use 2nd one»). По умолчанию spice rakety / usti hlavne и konec rakety / konec hlavne — в нашей модели
+${T(2)}// их нет, weaponDirection Stinger был нулевым (0° при стволе 15,7°), захват шёл только у горизонта. Точки на otochlaven
+${T(2)}memoryPointMissile[]={"stinger_1_dir","muzzle_1"};
+${T(2)}memoryPointMissileDir[]={"stinger_1","chamber_1"};
 ${T(2)}class Components: Components
 ${T(2)}{
 ${T(3)}class SensorsManagerComponent
 ${T(3)}{
 ${T(4)}class Components
 ${T(4)}{
-${T(5)}class IRSensorComponent: SensorTemplateIR
-${T(5)}{
-${T(6)}class AirTarget
-${T(6)}{
-${T(7)}minRange=500;
-${T(7)}maxRange=4000;
-${T(7)}objectDistanceLimitCoef=-1;
-${T(7)}viewDistanceLimitCoef=1;
-${T(6)}};
-${T(6)}animDirection="mainGun";
-${T(5)}};
-${T(5)}class VisualSensorComponent: SensorTemplateVisual
-${T(5)}{
-${T(6)}animDirection="mainGun";
-${T(5)}};
+${sensor(5, 'IRSensorComponent: SensorTemplateIR', 7000, 4000)}${sensor(5, 'VisualSensorComponent: SensorTemplateVisual', 5000, 3500)}
 ${radar(5)}${T(4)}};
 ${T(3)}};
 ${T(2)}};
@@ -438,11 +435,6 @@ ${T(3)}{
 ${T(4)}source="ammo";
 ${T(4)}weapon="ACH_LAV_AD_weap_Stinger";
 ${T(3)}};
-${T(3)}class ad_rocket_ammo
-${T(3)}{
-${T(4)}source="ammo";
-${T(4)}weapon="ACH_LAV_AD_weap_Hydra";
-${T(3)}};
 ${T(2)}};
 ${T(2)}class EventHandlers: EventHandlers
 ${T(2)}{
@@ -465,17 +457,16 @@ ${T(2)}{
 ${T(3)}class LAVGunnerTurret: LAVGunnerTurret
 ${T(3)}{
 ${T(4)}weapons[]={${extraWeapons.map(w => `"${w}"`).join(',')}};
-${T(4)}missileBeg="${tube}_dir";
-${T(4)}missileEnd="${tube}";
+${T(4)}// 2026-12-20: направление ракеты (и головки при захвате) — по точкам ствола, а не труб: с ${tube}_dir / ${tube} головка не поднималась
+${T(4)}// с пушкой (захват только до ~7,5° над горизонтом). Трубы параллельны стволу; в трубу снаряд переносит fn_adFired.sqf
+${T(4)}missileBeg="muzzle_1";
+${T(4)}missileEnd="chamber_1";
 ${arr(4, 'magazines', mags)}${T(3)}};
 ${T(2)}};
 ${T(1)}};
 `;
-// HEI первым: ствол HE (список RHS M242) принимает и AP, магазин AP первым по списку мог встать в HE (проверка 2026-12-09)
-const GUN = ['ACH_LAV_AD_700Rnd_25mm_HEI', 'ACH_LAV_AD_300Rnd_25mm_APFSDS', 'ACH_LAV_AD_300Rnd_25mm_APFSDS', 'ACH_LAV_AD_300Rnd_25mm_APFSDS'];
-const variants = variantBase('Stinger', 'LAV-AD (2x4 Stinger)', '\\ACH_LAV\\ACH_LAV_AD_Stinger.p3d', 'stinger_1', ['ACH_LAV_AD_weap_GAU12', 'ACH_LAV_AD_weap_Stinger'], [...GUN, 'ACH_LAV_AD_8Rnd_stinger', 'ACH_LAV_AD_8Rnd_stinger'])
-  + variantBase('Hydra', 'LAV-AD (4 Stinger + 70 mm rockets)', '\\ACH_LAV\\ACH_LAV_AD_Hydra.p3d', 'hydra_1', ['ACH_LAV_AD_weap_GAU12', 'ACH_LAV_AD_weap_Stinger', 'ACH_LAV_AD_weap_Hydra'],
-    [...GUN, 'rhs_mag_4Rnd_stinger', 'rhs_mag_4Rnd_stinger', 'rhs_mag_M151_19', 'rhs_mag_M151_19']);
+const GUN = ['ACH_LAV_AD_495Rnd_25mm_HEIT', 'ACH_LAV_AD_495Rnd_25mm_HEIT'];   // 2 магазина по 495, как у MDE
+const variants = variantBase('Stinger', 'LAV-AD (2x4 Stinger)', '\\ACH_LAV\\ACH_LAV_AD_Stinger.p3d', 'stinger_1', ['ACH_LAV_AD_weap_GAU12', 'ACH_LAV_AD_weap_Stinger'], [...GUN, 'ACH_LAV_AD_8Rnd_stinger', 'ACH_LAV_AD_8Rnd_stinger']);
 
 // ---------- фракции (как у LAV-25) ----------
 const FACTIONS = [
@@ -513,44 +504,43 @@ ${T(3)}};
 ${T(2)}};
 ${T(1)}};
 `;
-const vehiclesBlock = base + variants + ['Stinger', 'Hydra'].map(v => FACTIONS.map(f => faction(v, f)).join('')).join('');
+const vehiclesBlock = base + variants + ['Stinger'].map(v => FACTIONS.map(f => faction(v, f)).join('')).join('');
 
-// ---------- оружие и магазины ----------
-const weapons = `	// ---- LAV-AD ----
-	// helper classes: forward declarations of the inherited muzzles and modes (CfgConvert needs them in the same file)
-	class ACH_LAV_AD_weap_GAU12_base1: ACH_LAV_weap_M242
-	{
-		scope=1;
-		class HE;
-		class AP;
-	};
-	class ACH_LAV_AD_weap_GAU12_base2: ACH_LAV_AD_weap_GAU12_base1
-	{
-		scope=1;
-		class HE: HE
+// ---------- оружие, магазины, боеприпасы: пушка и Stinger по MDE LAV-AD (автор thomasmeunier, разрешение получено; 2026-12-17) ----------
+const MODE = (n) => `		class ${n}: ${n}
 		{
-			class player;
-			class close;
-			class short;
-			class medium;
-			class far;
+			displayName="GAU-12/U 25 mm";
+			reloadTime=0.0333;
+			dispersion=0.0035;
+			sounds[]={"StandardSound"};
+			class StandardSound
+			{
+				soundSetShot[]={"ACH_LAV_AD_GAU12_Shot_SoundSet","ACH_LAV_AD_GAU12_Tail_SoundSet"};
+			};
+			soundContinuous=0;
+			soundBurst=0;
 		};
-		class AP: AP
-		{
-			class player;
-			class close;
-			class short;
-			class medium;
-			class far;
-		};
+`;
+const weapons = `	// ---- LAV-AD (пушка и Stinger по MDE LAV-AD, 2026-12-17) ----
+	class CannonCore;
+	class gatling_25mm: CannonCore
+	{
+		class manual;
+		class close;
+		class short;
+		class medium;
+		class far;
 	};
-	class ACH_LAV_AD_weap_GAU12: ACH_LAV_AD_weap_GAU12_base2
+	class ACH_LAV_AD_weap_GAU12: gatling_25mm
 	{
 		scope=2;
-		displayName="25mm GAU-12/U";
-		// СУО как у ванильной 35 мм зенитки: ручная дальность + метка упреждения; 330 м/с — предел цели ракеты RHS
-		ballisticsComputer="2 + 4";
-		FCSMaxLeadSpeed=330;
+		displayName="GAU-12/U 25 mm";
+		magazines[]={"ACH_LAV_AD_495Rnd_25mm_HEIT"};
+		magazineReloadTime=25;
+		canLock=0;
+		ballisticsComputer="2 + 4 + 16";
+		FCSMaxLeadSpeed=300;
+		FCSZeroingDelay=0.5;
 		class GunParticles
 		{
 			class Effect
@@ -560,130 +550,104 @@ const weapons = `	// ---- LAV-AD ----
 				directionName="chamber_1";
 			};
 		};
-		// 3600 rpm (reloadTime 0.016667), full auto, vanilla gatling_25mm sound; dispersion and AI modes as M242
-		class HE: HE
-		{
-			displayName="25mm GAU-12/U";
-			ballisticsComputer="2 + 4";
-			FCSMaxLeadSpeed=330;
-			magazines[]=
-			{
-				"ACH_LAV_AD_700Rnd_25mm_HEI",
-				"ACH_LAV_AD_300Rnd_25mm_APFSDS"
-			};
-			modes[]={"player","close","short","medium","far"};
-			class player: player
-			{
-				reloadTime=0.016667;
-				textureType="fullAuto";
-				sounds[]={"StandardSound"};
-				class StandardSound
-				{
-					begin1[]={"A3\\Sounds_F\\weapons\\30mm\\30mm_st_02",1.9952624,1,1500};
-					soundBegin[]={"begin1",1};
-				};
-			};
-			class close: close
-			{
-				reloadTime=0.016667;
-			};
-			class short: short
-			{
-				reloadTime=0.016667;
-			};
-			class medium: medium
-			{
-				reloadTime=0.016667;
-			};
-			class far: far
-			{
-				reloadTime=0.016667;
-			};
-		};
-		class AP: AP
-		{
-			displayName="25mm GAU-12/U - M919 APFSDS-T";
-			ballisticsComputer="2 + 4";
-			FCSMaxLeadSpeed=330;
-			magazines[]=
-			{
-				"ACH_LAV_AD_300Rnd_25mm_APFSDS"
-			};
-			class player: player
-			{
-				reloadTime=0.016667;
-				sounds[]={"StandardSound"};
-				class StandardSound
-				{
-					begin1[]={"A3\\Sounds_F\\weapons\\30mm\\30mm_st_02",1.9952624,1,1500};
-					soundBegin[]={"begin1",1};
-				};
-			};
-			class close: close
-			{
-				reloadTime=0.016667;
-			};
-			class short: short
-			{
-				reloadTime=0.016667;
-			};
-			class medium: medium
-			{
-				reloadTime=0.016667;
-			};
-			class far: far
-			{
-				reloadTime=0.016667;
-			};
-		};
+${['manual', 'close', 'short', 'medium', 'far'].map(MODE).join('')}	};
+	class MissileLauncher;
+	class missiles_titan: MissileLauncher
+	{
+		class Player;
 	};
-	class rhs_weap_stinger_Launcher;
-	class ACH_LAV_AD_weap_Stinger: rhs_weap_stinger_Launcher
+	class missiles_titan_AA: missiles_titan
+	{
+		class Player;
+	};
+	class ACH_LAV_AD_weap_Stinger: missiles_titan_AA
 	{
 		scope=2;
-		displayName="FIM-92F Stinger";
-		magazines[]=
+		displayName="FIM-92 Stinger";
+		magazines[]={"ACH_LAV_AD_8Rnd_stinger"};
+		modes[]={"Player"};
+		magazineReloadTime=60;
+		weaponLockDelay=2.5;
+		weaponLockSystem=2;
+		canLock=2;
+		lockingTargetSound[]={"\\ACH_LAV\\sounds\\ad_stinger_seek.ogg",2,1};
+		lockedTargetSound[]={"\\ACH_LAV\\sounds\\ad_stinger_track.ogg",2,1};
+		class Player: Player
 		{
-			"ACH_LAV_AD_8Rnd_stinger",
-			"rhs_mag_4Rnd_stinger",
-			"rhs_mag_2Rnd_stinger"
-		};
-	};
-	class rhs_weap_FFARLauncher;
-	class ACH_LAV_AD_weap_Hydra: rhs_weap_FFARLauncher
-	{
-		scope=2;
-		displayName="70mm Hydra (M151 HE)";
-		// у RHS 7 режимов игрока (1/2/4/8/12/24/ALL), F перебирал все: оставлен один (по одной ракете), Far_AI — для ИИ
-		modes[]={"Far_AI","Single"};
-		magazines[]=
-		{
-			"rhs_mag_M151_19",
-			"rhs_mag_M151_19_green"
+			displayName="FIM-92 Stinger";
+			reloadTime=1.5;
+			maxRange=4800;
+			sounds[]={"StandardSound"};
+			class StandardSound
+			{
+				soundSetShot[]={"ACH_LAV_AD_Stinger_Tail_SoundSet"};
+			};
 		};
 	};
 `;
 const magazines = `	// ---- LAV-AD ----
-	class rhs_mag_70Rnd_25mm_M242_APFSDS;
-	class rhs_mag_230Rnd_25mm_M242_HEI;
-	class ACH_LAV_AD_300Rnd_25mm_APFSDS: rhs_mag_70Rnd_25mm_M242_APFSDS
+	class 300Rnd_25mm_shells;
+	class ACH_LAV_AD_495Rnd_25mm_HEIT: 300Rnd_25mm_shells
 	{
-		count=300;
-		displayName="25x137mm M919 APFSDS-T (GAU-12)";
+		author="ACH (base: MDE LAV-AD)";
+		displayName="25 mm HEI-T";
+		displayNameShort="HEI-T";
+		ammo="ACH_LAV_AD_B_25mm_HEIT";
+		count=495;
+		initSpeed=1040;
+		maxLeadSpeed=300;
+		tracersEvery=1;
 	};
-	class ACH_LAV_AD_700Rnd_25mm_HEI: rhs_mag_230Rnd_25mm_M242_HEI
+	class 4Rnd_Titan_long_missiles;
+	class ACH_LAV_AD_8Rnd_stinger: 4Rnd_Titan_long_missiles
 	{
-		count=700;
-		displayName="25x137mm M792 HEI-T (GAU-12)";
-	};
-	class rhs_mag_4Rnd_stinger;
-	class ACH_LAV_AD_8Rnd_stinger: rhs_mag_4Rnd_stinger
-	{
+		author="ACH (base: MDE LAV-AD)";
+		displayName="FIM-92 Stinger";
+		displayNameShort="Stinger";
+		displayNameMFDFormat="STINGER";
+		descriptionShort="Infrared-homing surface-to-air missile";
+		ammo="ACH_LAV_AD_M_Stinger";
 		count=8;
-		displayName="FIM-92F Stinger (8)";
-		displaynameshort="FIM-92F x8";
+		initSpeed=40;
 	};
 `;
+const ammo = `	// ---- LAV-AD ----
+	class B_35mm_AA;
+	class ACH_LAV_AD_B_25mm_HEIT: B_35mm_AA
+	{
+		hit=42;
+		indirectHit=9;
+		indirectHitRange=1.6;
+		caliber=1.7;
+		explosive=0.5;
+		typicalSpeed=1040;
+		airFriction=-0.00068;
+		cost=30;
+		model="\\A3\\Weapons_f\\Data\\bullettracer\\tracer_red";
+		tracerScale=1.5;
+		tracerStartTime=0.08;
+		tracerEndTime=3;
+		nvgOnly=0;
+	};
+	class M_Titan_AA_long;
+	class ACH_LAV_AD_M_Stinger: M_Titan_AA_long
+	{
+		muzzleEffect="";
+		effectsMissileInit="";
+		hit=90;
+		indirectHit=55;
+		indirectHitRange=5;
+		maxSpeed=750;
+		thrustTime=2.6;
+		timeToLive=17;
+		missileLockMaxDistance=4800;
+		missileLockMinDistance=200;
+		missileLockMaxSpeed=420;
+		cmImmunity=0.85;
+	};
+`;
+const sounds = fs.readFileSync(require('path').join(__dirname, 'ad_sounds.cpp.txt'), 'utf8').replace(/\r\n/g, '\n');
+
 
 // CfgVehicles: перед закрывающей скобкой (она стоит сразу перед `class CfgWeapons`)
 function insertBefore(t, marker, anchorRe, block) {
@@ -702,6 +666,8 @@ text = insertBefore(text, 'externals', /class CfgVehicles\n/, externals);
 text = insertBefore(text, 'vehicles', /\};\nclass CfgWeapons\n/, vehiclesBlock);
 text = insertBefore(text, 'weapons', /\};\n\nclass CfgMagazines\n/, weapons);
 text = insertBefore(text, 'magazines', /\};\nclass CfgAmmo\n/, magazines);
+text = insertBefore(text, 'ammo', /\};\s*$/, ammo);
+text = insertBefore(text, 'sounds', /class CfgVehicles\n/, sounds);
 
 fs.writeFileSync(FILE, text.replace(/\n/g, EOL));
 console.log('классов AD:', (vehiclesBlock.match(/\n\tclass ACH_LAV_AD_/g) || []).length);

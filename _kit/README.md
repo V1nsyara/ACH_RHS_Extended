@@ -15,6 +15,7 @@ node _kit/vkit.js env                                   # найденные п�
 node _kit/vkit.js check ACH_Chaborz [--all]             # проверки без сборки
 node _kit/vkit.js build ACH_Chaborz [--work <папка>]    # проверки, Binarize, PBO
 node _kit/vkit.js build ACH_Chaborz --install           # плюс копия в addons мода из vehicle.json, без подписи
+node _kit/vkit.js modelcfg ACH_HMMWV [--out <файл>]      # сводный model.cfg аддона из фрагментов машин семейства
 node _kit/vkit.js verify <PBO | папка мода>              # модели в готовых PBO: все ли ODOL (MLOD в PBO — подвисание на спавне, вес ×N)
 node _kit/vkit.js info <файл.p3d>                       # LOD'ы, грани, масса, свойства
 node _kit/vkit.js sel <файл.p3d> <regex> [--points]     # где есть выделение, прокси, точка Memory
@@ -51,6 +52,7 @@ node _kit/vkit.js compare <папка А> <папка Б>           # побай
 | `noGameData` | папки образца (Broken Arrow): совпадающий с ними файл в моде останавливает сборку |
 | `strict` | id проверок с предупреждениями, которые должны останавливать сборку, например `["names"]` |
 | `install` | папка мода для `--install` |
+| `modelCfg` | фрагменты `model.cfg` машин семейства, по одному на модель: `vkit modelcfg` склеивает их в `model.cfg` аддона. Совпадающие имена классов и разный `class Default` — ошибка |
 
 Пример для модели RHS:
 
@@ -144,6 +146,7 @@ lib/stage.js     шаги над копиями моделей
 lib/refs.js      ссылки моделей и rvmat
 lib/cfg.js       config.cpp / model.cfg -> дерево классов (через CfgConvert)
 lib/checks.js    проверки
+lib/merge_modelcfg.js   сводный model.cfg семейства из фрагментов
 lib/build.js     песочница, Binarize, папка PBO, Addon Builder, установка
 lib/mlod.js, mlod_edit.js   чтение и правка MLOD (из ACH_Typhoon/src/tools)
 lib/mlod_mesh.js            LOD как редактируемая сетка (из ACH_Stryker/src/tools)

@@ -54,29 +54,39 @@ class CfgWeapons
 	};
 };
 
-// Решётки и экраны: свой тип брони для HitPoints с armorComponent (механизм RHS: CfgArmorSimulations, так сделаны решётки и ДЗ у Т-72).
-// Устроен как RHS_Composite_*: у целой и разбитой зоны одинаково (зоны — HitSlat_* в CfgVehicles), ослабляет кумулятивную струю. Числа: HEAT — как у RHS_SLAT (×0,3),
-// тандем — слабее, остальное без изменений. В игре не проверено
+// Навесная броня Спрута-СДМ — ДЗ-секции (2026-12-18, решение пользователя: решётки «плохо работали», заменить на ДЗ как у Bradley RHS и kgn25).
+// Свой тип брони, числа как у RHS_ERA_Arat1 (kgn25), кроме HEAT (×0,03 вместо ×0,1, см. ниже): наследник Armor_ERA_Heavy — движок ведёт его как ДЗ.
+// До этого был ACH_Sprut_Slat без базового класса (копия устройства RHS_Composite_*) — возможная причина «плохой работы» (в игре не проверено).
+// Свой класс, а не RHS_ERA_Arat1: Arat1 объявлен в rhsusf_main (USAF), а Спрут требует только AFRF.
+// Выбитая секция прячет свои плиты Fire Geometry (model.cfg), второй выстрел в то же место идёт в борт.
+// 2026-12-18, тест: РПГ в кормовые секции поджигал машину. HEAT ×0,1 (Arat1) оставлял струе PG-7VL (570 мм) ≈ 57 мм — она доходила
+// до борта корпуса (x ≈ 1,47), а сферы точек motor донора (x 1,31, radius 0,17) торчат за наружную плоскость борта слева: каждый удар
+// в борт за секциями l6 / l7 бил двигатель, ACE поджигал машину (engine → handleCookoff). HEAT ×0,03 (как RHS_ERA_MALACHIT):
+// у PG-7VL остаётся ≈ 17 мм, струя гаснет в плите навесной брони (ach_armor, 20 мм) и до борта не доходит
 class CfgArmorSimulations
 {
-	class ACH_Sprut_Slat
+	class Armor_ERA_Heavy;
+	class ACH_Sprut_ERA: Armor_ERA_Heavy
 	{
-		class Default
+		class AP
 		{
-			hit[] = {1};
+			hit[] = {2};
+			speed[] = {0.9, 1};
+		};
+		class HE
+		{
+			hit[] = {0.1, 1};
 			speed[] = {1};
 		};
-		class AP: Default {};
-		class HE: Default {};
 		class HEAT
 		{
-			hit[] = {1};
-			speed[] = {0.3, 0.3};
+			hit[] = {2};
+			speed[] = {0.03, 0.03};
 		};
 		class TandemHEAT
 		{
-			hit[] = {1};
-			speed[] = {0.6, 0.6};
+			hit[] = {3};
+			speed[] = {0.85, 1};
 		};
 	};
 };
@@ -143,7 +153,7 @@ class CfgVehicles
 		{
 			"rhsafrf\addons\rhs_sprut\data\sprut_hull_co.paa",
 			"ACH_Sprut\data\ach_sprut_turret_co.paa",
-			"rhsafrf\addons\rhs_bmd_34\data\rhs_bmd4m_w_co.paa",
+			"ACH_Sprut\data\ach_sprut_wheel_co.paa",	// катки БМД-4М без ржавчины (src/tools/stage10_wheel_texture.py)
 			"rhsafrf\addons\rhs_decals\Data\Labels\Misc\no_ca.paa",
 			"",
 			"",
@@ -161,7 +171,7 @@ class CfgVehicles
 				{
 					"rhsafrf\addons\rhs_sprut\data\sprut_hull_co.paa",
 					"ACH_Sprut\data\ach_sprut_turret_co.paa",
-					"rhsafrf\addons\rhs_bmd_34\data\rhs_bmd4m_w_co.paa"
+					"ACH_Sprut\data\ach_sprut_wheel_co.paa"
 				};
 				factions[] = {};
 			};
@@ -197,59 +207,347 @@ class CfgVehicles
 		};
 
 		// Живучесть (armor 200, armorStructural 500, HitHull minimalHit 0,54), crewVulnerable = 0 — как у донора, не менялись
-		// Навесная броня как броневые компоненты: 25 секций, у каждой своя зона (2026-12-09, решение пользователя «секциями, как ДЗ на Bradley RHS»).
-		// armorComponent, name и кость — одно выделение ach_sl_<id> в Fire Geometry и HitPoints (src/tools/stage9_slat_sections.js):
+		// Навесная броня — ДЗ-секции, как era_N_hitpoint у Bradley RHS и kgn25: 25 штук, у каждой свой хитпоинт.
+		// name = armorComponent = выделение ach_sl_<id> в Fire Geometry и HitPoints (src/tools/stage9_slat_sections.js), кость — то же имя.
 		// l1–l7 / r1–r7 — борта от носа к корме, lf / rf — клинья у носа, nl / nc / nr — нос, tl_ / tr_ — башня (a полка спереди, b скула, c бок).
-		// Числа — как у решёток RHS Т-72 (SLAT_*_hitpoint): прочность 60 абсолютная, minimalHit −0,5, explosionShielding 0,07, radius 0,16.
+		// Числа — как у ДЗ kgn25 (RHS_ERA_Arat1): armor −100, minimalHit −0,5, explosionShielding 0,007, radius 0,2. Эффекты взрыва (вспышка, звук, дым,
+		// осколки) — в точке Memory fx_<id> (src/tools/stage11_era_fx.js); классы эффектов — rhs_c_heavyweapons.
 		// Выбитая секция (урон ≥ 0,9): целая прячется вместе с плитой Fire Geometry, появляется разорванная (AnimationSources ниже).
-		// С ACE Vehicle Damage кумулятивная граната выбивает секцию с одного попадания (ace_vehicle_damage_slatHitpoints).
-		// Имена hitslat_* ACE при ремонте пропускает — выбитую секцию возвращает только полное восстановление машины
+		// ACE Vehicle Damage (код 3.21.4): HEAT, тандем и бронебойный ломают секцию одним попаданием, HEAT при целой секции дальше не идёт;
+		// фугас и пули — с шансом 5 %. Имена «era_*» ACE при ремонте пропускает — выбитую секцию возвращает только полное восстановление
 		class HitPoints: HitPoints
 		{
-			class HitSlat_L1
+			class era_l1_hitpoint
 			{
-				simulation = "ACH_Sprut_Slat";
-				armor = -60;
+				simulation = "ACH_Sprut_ERA";
+				armor = -100;
 				material = -1;
 				name = "ach_sl_l1";
 				armorComponent = "ach_sl_l1";
 				passThrough = 0;
 				minimalHit = -0.5;
-				explosionShielding = 0.07;
-				radius = 0.16;
+				explosionShielding = 0.007;
+				radius = 0.2;
 				visual = "-";
+				class DestructionEffects
+				{
+					ammoExplosionEffect = "";
+					effectRadius = 1;
+					ignoreFuel = 1;
+					class RHS_ERA_Flash {
+						simulation = "particles"; type = "RHS_ERA_Flash"; position = "fx_l1"; intensity = 0.5; interval = 1; lifeTime = 0.006;
+					};
+					class RHS_ERA_Sound
+					{
+						simulation = "sound"; type = "RHS_ERA_Explosion_Sound"; position = "fx_l1"; intensity = 1; interval = 1; lifeTime = 1;
+					};
+					class RHS_ERA_Smoke {
+						simulation = "particles"; type = "RHS_ERA_Smoke"; position = "fx_l1"; intensity = 0.1; interval = 1; lifeTime = 0.04;
+					};
+					class RHS_ERA_Shard {
+						simulation = "particles"; type = "RHS_ERA_Shard"; position = "fx_l1"; intensity = 1; interval = 1; lifeTime = 0.03;
+					};
+				};
 			};
-			class HitSlat_L2: HitSlat_L1 { name = "ach_sl_l2"; armorComponent = "ach_sl_l2"; };
-			class HitSlat_L3: HitSlat_L1 { name = "ach_sl_l3"; armorComponent = "ach_sl_l3"; };
-			class HitSlat_L4: HitSlat_L1 { name = "ach_sl_l4"; armorComponent = "ach_sl_l4"; };
-			class HitSlat_L5: HitSlat_L1 { name = "ach_sl_l5"; armorComponent = "ach_sl_l5"; };
-			class HitSlat_L6: HitSlat_L1 { name = "ach_sl_l6"; armorComponent = "ach_sl_l6"; };
-			class HitSlat_L7: HitSlat_L1 { name = "ach_sl_l7"; armorComponent = "ach_sl_l7"; };
-			class HitSlat_LF: HitSlat_L1 { name = "ach_sl_lf"; armorComponent = "ach_sl_lf"; };
-			class HitSlat_R1: HitSlat_L1 { name = "ach_sl_r1"; armorComponent = "ach_sl_r1"; };
-			class HitSlat_R2: HitSlat_L1 { name = "ach_sl_r2"; armorComponent = "ach_sl_r2"; };
-			class HitSlat_R3: HitSlat_L1 { name = "ach_sl_r3"; armorComponent = "ach_sl_r3"; };
-			class HitSlat_R4: HitSlat_L1 { name = "ach_sl_r4"; armorComponent = "ach_sl_r4"; };
-			class HitSlat_R5: HitSlat_L1 { name = "ach_sl_r5"; armorComponent = "ach_sl_r5"; };
-			class HitSlat_R6: HitSlat_L1 { name = "ach_sl_r6"; armorComponent = "ach_sl_r6"; };
-			class HitSlat_R7: HitSlat_L1 { name = "ach_sl_r7"; armorComponent = "ach_sl_r7"; };
-			class HitSlat_RF: HitSlat_L1 { name = "ach_sl_rf"; armorComponent = "ach_sl_rf"; };
-			class HitSlat_NL: HitSlat_L1 { name = "ach_sl_nl"; armorComponent = "ach_sl_nl"; };
-			class HitSlat_NC: HitSlat_L1 { name = "ach_sl_nc"; armorComponent = "ach_sl_nc"; };
-			class HitSlat_NR: HitSlat_L1 { name = "ach_sl_nr"; armorComponent = "ach_sl_nr"; };
-			class HitSlat_TLA: HitSlat_L1 { name = "ach_sl_tla"; armorComponent = "ach_sl_tla"; };
-			class HitSlat_TLB: HitSlat_L1 { name = "ach_sl_tlb"; armorComponent = "ach_sl_tlb"; };
-			class HitSlat_TLC: HitSlat_L1 { name = "ach_sl_tlc"; armorComponent = "ach_sl_tlc"; };
-			class HitSlat_TRA: HitSlat_L1 { name = "ach_sl_tra"; armorComponent = "ach_sl_tra"; };
-			class HitSlat_TRB: HitSlat_L1 { name = "ach_sl_trb"; armorComponent = "ach_sl_trb"; };
-			class HitSlat_TRC: HitSlat_L1 { name = "ach_sl_trc"; armorComponent = "ach_sl_trc"; };
+			class era_l2_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_l2";
+				armorComponent = "ach_sl_l2";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_l2"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_l2"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_l2"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_l2"; };
+				};
+			};
+			class era_l3_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_l3";
+				armorComponent = "ach_sl_l3";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_l3"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_l3"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_l3"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_l3"; };
+				};
+			};
+			class era_l4_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_l4";
+				armorComponent = "ach_sl_l4";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_l4"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_l4"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_l4"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_l4"; };
+				};
+			};
+			class era_l5_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_l5";
+				armorComponent = "ach_sl_l5";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_l5"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_l5"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_l5"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_l5"; };
+				};
+			};
+			class era_l6_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_l6";
+				armorComponent = "ach_sl_l6";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_l6"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_l6"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_l6"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_l6"; };
+				};
+			};
+			class era_l7_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_l7";
+				armorComponent = "ach_sl_l7";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_l7"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_l7"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_l7"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_l7"; };
+				};
+			};
+			class era_lf_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_lf";
+				armorComponent = "ach_sl_lf";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_lf"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_lf"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_lf"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_lf"; };
+				};
+			};
+			class era_r1_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_r1";
+				armorComponent = "ach_sl_r1";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_r1"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_r1"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_r1"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_r1"; };
+				};
+			};
+			class era_r2_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_r2";
+				armorComponent = "ach_sl_r2";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_r2"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_r2"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_r2"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_r2"; };
+				};
+			};
+			class era_r3_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_r3";
+				armorComponent = "ach_sl_r3";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_r3"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_r3"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_r3"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_r3"; };
+				};
+			};
+			class era_r4_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_r4";
+				armorComponent = "ach_sl_r4";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_r4"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_r4"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_r4"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_r4"; };
+				};
+			};
+			class era_r5_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_r5";
+				armorComponent = "ach_sl_r5";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_r5"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_r5"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_r5"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_r5"; };
+				};
+			};
+			class era_r6_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_r6";
+				armorComponent = "ach_sl_r6";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_r6"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_r6"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_r6"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_r6"; };
+				};
+			};
+			class era_r7_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_r7";
+				armorComponent = "ach_sl_r7";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_r7"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_r7"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_r7"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_r7"; };
+				};
+			};
+			class era_rf_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_rf";
+				armorComponent = "ach_sl_rf";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_rf"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_rf"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_rf"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_rf"; };
+				};
+			};
+			class era_nl_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_nl";
+				armorComponent = "ach_sl_nl";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_nl"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_nl"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_nl"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_nl"; };
+				};
+			};
+			class era_nc_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_nc";
+				armorComponent = "ach_sl_nc";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_nc"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_nc"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_nc"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_nc"; };
+				};
+			};
+			class era_nr_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_nr";
+				armorComponent = "ach_sl_nr";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_nr"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_nr"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_nr"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_nr"; };
+				};
+			};
+			class era_tla_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_tla";
+				armorComponent = "ach_sl_tla";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_tla"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_tla"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_tla"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_tla"; };
+				};
+			};
+			class era_tlb_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_tlb";
+				armorComponent = "ach_sl_tlb";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_tlb"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_tlb"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_tlb"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_tlb"; };
+				};
+			};
+			class era_tlc_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_tlc";
+				armorComponent = "ach_sl_tlc";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_tlc"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_tlc"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_tlc"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_tlc"; };
+				};
+			};
+			class era_tra_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_tra";
+				armorComponent = "ach_sl_tra";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_tra"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_tra"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_tra"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_tra"; };
+				};
+			};
+			class era_trb_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_trb";
+				armorComponent = "ach_sl_trb";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_trb"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_trb"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_trb"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_trb"; };
+				};
+			};
+			class era_trc_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_trc";
+				armorComponent = "ach_sl_trc";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_trc"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_trc"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_trc"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_trc"; };
+				};
+			};
 		};
-		// ACE Vehicle Damage: эти зоны — решётки (простой массив, без ACE его никто не читает)
-		ace_vehicle_damage_slatHitpoints[] =
+		// ACE Vehicle Damage: эти зоны — ДЗ (простой массив, без ACE его никто не читает)
+		ace_vehicle_damage_eraHitpoints[] =
 		{
-			"HitSlat_L1", "HitSlat_L2", "HitSlat_L3", "HitSlat_L4", "HitSlat_L5", "HitSlat_L6", "HitSlat_L7", "HitSlat_LF",
-			"HitSlat_R1", "HitSlat_R2", "HitSlat_R3", "HitSlat_R4", "HitSlat_R5", "HitSlat_R6", "HitSlat_R7", "HitSlat_RF",
-			"HitSlat_NL", "HitSlat_NC", "HitSlat_NR", "HitSlat_TLA", "HitSlat_TLB", "HitSlat_TLC", "HitSlat_TRA", "HitSlat_TRB", "HitSlat_TRC"
+			"era_l1_hitpoint", "era_l2_hitpoint", "era_l3_hitpoint", "era_l4_hitpoint",
+			"era_l5_hitpoint", "era_l6_hitpoint", "era_l7_hitpoint", "era_lf_hitpoint",
+			"era_r1_hitpoint", "era_r2_hitpoint", "era_r3_hitpoint", "era_r4_hitpoint",
+			"era_r5_hitpoint", "era_r6_hitpoint", "era_r7_hitpoint", "era_rf_hitpoint",
+			"era_nl_hitpoint", "era_nc_hitpoint", "era_nr_hitpoint", "era_tla_hitpoint",
+			"era_tlb_hitpoint", "era_tlc_hitpoint", "era_tra_hitpoint", "era_trb_hitpoint",
+			"era_trc_hitpoint"
 		};
 
 		// ACE: фары — дочерние к HitHull (у танка корпус — HitHull, а не HitBody), чтобы не удлинять полный ремонт;
@@ -276,31 +574,31 @@ class CfgVehicles
 				displayName = "Скрыть навесную броню (башня)";
 			};
 			// секции решёток: источник = урон своей зоны; на него ссылаются анимации ach_sl_<id>_hide / _wreck в model.cfg
-			class ach_sl_l1_source { source = "Hit"; hitpoint = "HitSlat_L1"; };
-			class ach_sl_l2_source { source = "Hit"; hitpoint = "HitSlat_L2"; };
-			class ach_sl_l3_source { source = "Hit"; hitpoint = "HitSlat_L3"; };
-			class ach_sl_l4_source { source = "Hit"; hitpoint = "HitSlat_L4"; };
-			class ach_sl_l5_source { source = "Hit"; hitpoint = "HitSlat_L5"; };
-			class ach_sl_l6_source { source = "Hit"; hitpoint = "HitSlat_L6"; };
-			class ach_sl_l7_source { source = "Hit"; hitpoint = "HitSlat_L7"; };
-			class ach_sl_lf_source { source = "Hit"; hitpoint = "HitSlat_LF"; };
-			class ach_sl_r1_source { source = "Hit"; hitpoint = "HitSlat_R1"; };
-			class ach_sl_r2_source { source = "Hit"; hitpoint = "HitSlat_R2"; };
-			class ach_sl_r3_source { source = "Hit"; hitpoint = "HitSlat_R3"; };
-			class ach_sl_r4_source { source = "Hit"; hitpoint = "HitSlat_R4"; };
-			class ach_sl_r5_source { source = "Hit"; hitpoint = "HitSlat_R5"; };
-			class ach_sl_r6_source { source = "Hit"; hitpoint = "HitSlat_R6"; };
-			class ach_sl_r7_source { source = "Hit"; hitpoint = "HitSlat_R7"; };
-			class ach_sl_rf_source { source = "Hit"; hitpoint = "HitSlat_RF"; };
-			class ach_sl_nl_source { source = "Hit"; hitpoint = "HitSlat_NL"; };
-			class ach_sl_nc_source { source = "Hit"; hitpoint = "HitSlat_NC"; };
-			class ach_sl_nr_source { source = "Hit"; hitpoint = "HitSlat_NR"; };
-			class ach_sl_tla_source { source = "Hit"; hitpoint = "HitSlat_TLA"; };
-			class ach_sl_tlb_source { source = "Hit"; hitpoint = "HitSlat_TLB"; };
-			class ach_sl_tlc_source { source = "Hit"; hitpoint = "HitSlat_TLC"; };
-			class ach_sl_tra_source { source = "Hit"; hitpoint = "HitSlat_TRA"; };
-			class ach_sl_trb_source { source = "Hit"; hitpoint = "HitSlat_TRB"; };
-			class ach_sl_trc_source { source = "Hit"; hitpoint = "HitSlat_TRC"; };
+			class ach_sl_l1_source { source = "Hit"; hitpoint = "era_l1_hitpoint"; };
+			class ach_sl_l2_source { source = "Hit"; hitpoint = "era_l2_hitpoint"; };
+			class ach_sl_l3_source { source = "Hit"; hitpoint = "era_l3_hitpoint"; };
+			class ach_sl_l4_source { source = "Hit"; hitpoint = "era_l4_hitpoint"; };
+			class ach_sl_l5_source { source = "Hit"; hitpoint = "era_l5_hitpoint"; };
+			class ach_sl_l6_source { source = "Hit"; hitpoint = "era_l6_hitpoint"; };
+			class ach_sl_l7_source { source = "Hit"; hitpoint = "era_l7_hitpoint"; };
+			class ach_sl_lf_source { source = "Hit"; hitpoint = "era_lf_hitpoint"; };
+			class ach_sl_r1_source { source = "Hit"; hitpoint = "era_r1_hitpoint"; };
+			class ach_sl_r2_source { source = "Hit"; hitpoint = "era_r2_hitpoint"; };
+			class ach_sl_r3_source { source = "Hit"; hitpoint = "era_r3_hitpoint"; };
+			class ach_sl_r4_source { source = "Hit"; hitpoint = "era_r4_hitpoint"; };
+			class ach_sl_r5_source { source = "Hit"; hitpoint = "era_r5_hitpoint"; };
+			class ach_sl_r6_source { source = "Hit"; hitpoint = "era_r6_hitpoint"; };
+			class ach_sl_r7_source { source = "Hit"; hitpoint = "era_r7_hitpoint"; };
+			class ach_sl_rf_source { source = "Hit"; hitpoint = "era_rf_hitpoint"; };
+			class ach_sl_nl_source { source = "Hit"; hitpoint = "era_nl_hitpoint"; };
+			class ach_sl_nc_source { source = "Hit"; hitpoint = "era_nc_hitpoint"; };
+			class ach_sl_nr_source { source = "Hit"; hitpoint = "era_nr_hitpoint"; };
+			class ach_sl_tla_source { source = "Hit"; hitpoint = "era_tla_hitpoint"; };
+			class ach_sl_tlb_source { source = "Hit"; hitpoint = "era_tlb_hitpoint"; };
+			class ach_sl_tlc_source { source = "Hit"; hitpoint = "era_tlc_hitpoint"; };
+			class ach_sl_tra_source { source = "Hit"; hitpoint = "era_tra_hitpoint"; };
+			class ach_sl_trb_source { source = "Hit"; hitpoint = "era_trb_hitpoint"; };
+			class ach_sl_trc_source { source = "Hit"; hitpoint = "era_trc_hitpoint"; };
 		};
 
 		class Turrets: Turrets
@@ -312,9 +610,11 @@ class CfgVehicles
 					class CommanderOptics: CommanderOptics
 					{
 						// Командир: дистанционный модуль с ПКТМ (кость ach_mod_gun, вращение obsturret / obsgun) и панорамный прицел.
-						// Камера оптики одна на башню: головка панорамы (кость ach_pano_turret, вращается по obsturret).
-						// Точка модуля ach_mod_view в конфиге не используется
-						memoryPointGunnerOptics = "ach_pano_view";
+						// Камера оптики одна на башню. До 2026-12-17 — головка панорамы (ach_pano_view): она на 1,37 м правее оси ПКТМ,
+						// очереди уходили левее перекрестия (тест в игре). Решение пользователя 2026-12-17: камера точно на оси ПКТМ —
+						// дульный срез usti hlavne3 (кость ach_mod_gun, поворот obsturret, наклон obsgun). Вспышки у ПКТМ нет (selectionFireAnim пуст).
+						// Точки ach_pano_view / ach_mod_view в конфиге не используются
+						memoryPointGunnerOptics = "usti hlavne3";
 						memoryPointGun = "usti hlavne3";
 						gunBeg = "usti hlavne3";
 						gunEnd = "konec hlavne3";

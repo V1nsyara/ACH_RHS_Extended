@@ -1,0 +1,210 @@
+{
+ "lods": [
+  {
+   "lod": "res 1",
+   "faces": [
+    42763,
+    42763
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    10,
+    10
+   ],
+   "misplacedInOdol": 0,
+   "windowAfterPaint": true
+  },
+  {
+   "lod": "res 2",
+   "faces": [
+    21635,
+    21635
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    10,
+    10
+   ],
+   "misplacedInOdol": 0,
+   "windowAfterPaint": true
+  },
+  {
+   "lod": "res 3",
+   "faces": [
+    10456,
+    10456
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    10,
+    10
+   ],
+   "misplacedInOdol": 0,
+   "windowAfterPaint": true
+  },
+  {
+   "lod": "res 4",
+   "faces": [
+    5437,
+    5437
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    10,
+    10
+   ],
+   "misplacedInOdol": 0,
+   "windowAfterPaint": true
+  },
+  {
+   "lod": "View Gunner",
+   "faces": [
+    42763,
+    42763
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    10,
+    10
+   ],
+   "misplacedInOdol": 0,
+   "windowAfterPaint": true
+  },
+  {
+   "lod": "View Pilot",
+   "faces": [
+    15280,
+    15280
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    10,
+    10
+   ],
+   "misplacedInOdol": 0,
+   "windowAfterPaint": true
+  },
+  {
+   "lod": "Shadow 10000",
+   "faces": [
+    16518,
+    16518
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ]
+  },
+  {
+   "lod": "Shadow 10010",
+   "faces": [
+    4429,
+    4429
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ]
+  },
+  {
+   "lod": "Geometry",
+   "faces": [
+    523,
+    523
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ]
+  },
+  {
+   "lod": "Geometry PhysX",
+   "faces": [
+    178,
+    178
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ]
+  },
+  {
+   "lod": "Memory",
+   "faces": [
+    0,
+    0
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ],
+   "points": {
+    "selections": 177,
+    "missing": 0,
+    "moved": 0
+   }
+  },
+  {
+   "lod": "LandContact",
+   "faces": [
+    0,
+    0
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ]
+  },
+  {
+   "lod": "HitPoints",
+   "faces": [
+    0,
+    0
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ],
+   "points": {
+    "selections": 17,
+    "missing": 0,
+    "moved": 0
+   }
+  },
+  {
+   "lod": "View Geometry",
+   "faces": [
+    630,
+    630
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    0,
+    0
+   ],
+   "misplacedInOdol": 0,
+   "windowAfterPaint": true
+  },
+  {
+   "lod": "Fire Geometry",
+   "faces": [
+    1202,
+    1202
+   ],
+   "lostSelections": 0,
+   "proxies": [
+    3,
+    3
+   ]
+  }
+ ],
+ "problems": [],
+ "animations": 78
+}

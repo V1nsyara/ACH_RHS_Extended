@@ -3841,6 +3841,8 @@ class CfgVehicles
 
 		// artillery computer (vanilla) + ACE artillery tables / gun laying / corrections
 		artilleryScanner=1;
+		// 2026-12-18: без этого поля машина не числится артиллерией в поддержке / Zeus «Огневая поддержка» (как у ACH_Stryker_M1129 и RHS 2B14)
+		availableForSupportTypes[]={"Artillery"};
 		ace_artillerytables_showRangetable=1;
 		ace_artillerytables_showGunLaying=1;
 		ace_artillerytables_applyCorrections=1;
@@ -4012,7 +4014,9 @@ class CfgVehicles
 				memoryPointGun="usti hlavne";
 				gunBeg="usti hlavne";
 				gunEnd="konec hlavne";
-				memoryPointGunnerOptics="gunnerview";
+				// 2026-12-17: камера вынесена за кожух башни (было "gunnerview": при подъёме ствола проходила сквозь стенку и крышу кожуха —
+				// полоса или закрытый кадр). Точку добавляет шаг сборки src/tools/drok_gunnerview.js (кость otochlaven, +0,14 м вперёд)
+				memoryPointGunnerOptics="ach_gunnerview_fwd";
 				selectionFireAnim="";
 				turretInfoType="RscWeaponRangeArtilleryAuto";
 				discreteDistance[]={};

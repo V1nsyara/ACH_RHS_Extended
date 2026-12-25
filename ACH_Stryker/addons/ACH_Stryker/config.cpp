@@ -398,8 +398,11 @@ class CfgWeapons
 // M1128. 2026-12-02: командир забирается внутрь. Свои RTM (anim\, src/tools/rtm_cmdr.js): сидит на площадке под люком, переходы
 // в обе стороны (21 кадр, как у RHS), поза снаружи — стоящий пулемётчик M2 RHS. Переходы идут по схеме водителя RHS:
 // «действие снаружи → переход → состояние». 2026-12-04: наводчик — своя поза под корзину (src/tools/rtm_gunner.js).
-// M1129. Свои RTM (m1129/src/tools/crew). gunnerAction "..._Out" -> переход "..._TurnOut" -> поза стоя; "забраться" из позы
-// стоя - действие "..._In" -> "..._TurnIn". Пятый номер высовывается штатной vehicle_turnout_2 (скрипт RHS), его
+// M1129. Свои RTM (m1129/src/tools/crew). Схема водителя RHS: в ManActions "..._Out" / "..._In" ведут в зацикленные позы
+// (стоя / сидя), переходы "..._TurnOut" / "..._TurnIn" - только из действий самих поз (..._In_actions / ..._actions).
+// ACH 2026-12-18: "..._Out" вёл в ManActions прямо в переход "..._TurnOut". Высовывая ИИ, движок ставит позу gunnerAction
+// напрямую: бот застревал в переходе (RPT: anim=..._gunner_turnout, isTurnedOut=false, "Unknown action TurnOut"),
+// и миномёт не стрелял по огневой задаче Zeus. Пятый номер высовывается штатной vehicle_turnout_2 (скрипт RHS), его
 // "забраться" - через FFV_BaseActions
 class CfgMovesBasic
 {
@@ -411,13 +414,13 @@ class CfgMovesBasic
 		ACH_Stryker_Cmdr_Out="ACH_Stryker_Cmdr_Out";
 		ACH_Stryker_M1129_Gunner="ACH_Stryker_M1129_Gunner";
 		ACH_Stryker_M1129_Gunner_In="ACH_Stryker_M1129_Gunner_In";
-		ACH_Stryker_M1129_Gunner_Out="ACH_Stryker_M1129_Gunner_TurnOut";
+		ACH_Stryker_M1129_Gunner_Out="ACH_Stryker_M1129_Gunner";
 		ACH_Stryker_M1129_Loader="ACH_Stryker_M1129_Loader";
 		ACH_Stryker_M1129_Loader_In="ACH_Stryker_M1129_Loader_In";
-		ACH_Stryker_M1129_Loader_Out="ACH_Stryker_M1129_Loader_TurnOut";
+		ACH_Stryker_M1129_Loader_Out="ACH_Stryker_M1129_Loader";
 		ACH_Stryker_M1129_Cmdr="ACH_Stryker_M1129_Cmdr";
 		ACH_Stryker_M1129_Cmdr_In="ACH_Stryker_M1129_Cmdr_In";
-		ACH_Stryker_M1129_Cmdr_Out="ACH_Stryker_M1129_Cmdr_TurnOut";
+		ACH_Stryker_M1129_Cmdr_Out="ACH_Stryker_M1129_Cmdr";
 		ACH_Stryker_M1129_Cargo5_In="ACH_Stryker_M1129_Cargo5_In";
 	};
 	class Actions
@@ -1587,6 +1590,12 @@ class CfgVehicles
 		driverRightLegAnimName="";
 		// ACH 2026-12-09: урон по машине не переходит на экипаж (RHS-wiki 08)
 		crewVulnerable=0;
+		// ACH 2026-12-18: у RHS hideProxyInCombat=1 ("ИИ прячется внутрь в бою", образец BI Core/cfgVehicles.hpp). Тогда ИИ в
+		// поведении AWARE движок не даёт высунуться: action "TurnOut" -> "Unknown action TurnOut" (RPT 2026-12-18 12:30, у игрока
+		// то же действие проходит). Расчёт миномёта стоит при открытых створках при любом поведении - позами управляет fn_watch.
+		// canHideDriver / canHideGunner по умолчанию берутся из hideProxyInCombat: заданы явно, чтобы люки остались у всех мест
+		hideProxyInCombat=0;
+		canHideDriver=1;
 		_generalMacro="ACH_Stryker_M1129_base";
 		author="ACH (base: RHS)";
 		scope=0;
@@ -1722,6 +1731,9 @@ class CfgVehicles
 				sound="RHS_HMMWV_Door";
 				soundPosition="mortar_hatches";
 			};
+			// люки наводчика и заряжающего (hatchGunner / hatchLoader) здесь НЕ объявлять: источник люка турели движок берёт из
+			// анимации model.cfg (hatch_stub_*), как hatchGunner / hatchCommander у M1128 и в образце BI (Core, NewTurret).
+			// Классы с source="door" (2026-12-18) не помогли: ИИ по-прежнему получал "Unknown action TurnOut"
 			class Hatch_Left
 			{
 				source="user";
@@ -1753,6 +1765,8 @@ class CfgVehicles
 			};
 		};
 
+		// ACH 2026-12-19: "в машине" - игрок или бот под его управлением из Zeus (ZEN и BIS ставят bis_fnc_moduleRemoteControl_unit);
+		// с одним player действия у бота под управлением Zeus не показывались
 		class UserActions: UserActions
 		{
 			class ACH_Stryker_M1129_HatchesClose
@@ -1763,13 +1777,13 @@ class CfgVehicles
 				priority=2;
 				showWindow=0;
 				onlyForplayer=1;
-				condition="alive this && {player in this} && {!(this getVariable ['ACH_Stryker_M1129_closed', (this animationSourcePhase 'ACH_Stryker_M1129_Hatches') < 0.5])}";
-				statement="this setVariable ['ACH_Stryker_M1129_closed', true, true]";
+				condition="alive this && {(call {private _u = missionNamespace getVariable ['bis_fnc_moduleRemoteControl_unit', objNull]; [_u, player] select (isNull _u)}) in this} && {!(this getVariable ['ACH_Stryker_M1129_closed', (this animationSourcePhase 'ACH_Stryker_M1129_Hatches') < 0.5])}";
+				statement="this setVariable ['ACH_Stryker_M1129_closed', true, true]; hint 'Створки закроются, когда миномёт повернётся стволом назад и расчёт сядет (до 30 с)'";
 			};
 			class ACH_Stryker_M1129_HatchesOpen: ACH_Stryker_M1129_HatchesClose
 			{
 				displayName="Открыть створки миномёта";
-				condition="alive this && {player in this} && {this getVariable ['ACH_Stryker_M1129_closed', (this animationSourcePhase 'ACH_Stryker_M1129_Hatches') < 0.5]}";
+				condition="alive this && {(call {private _u = missionNamespace getVariable ['bis_fnc_moduleRemoteControl_unit', objNull]; [_u, player] select (isNull _u)}) in this} && {this getVariable ['ACH_Stryker_M1129_closed', (this animationSourcePhase 'ACH_Stryker_M1129_Hatches') < 0.5]}";
 				statement="this setVariable ['ACH_Stryker_M1129_closed', false, true]";
 			};
 			class AdjustMap
@@ -1920,7 +1934,10 @@ class CfgVehicles
 				forceHideGunner=0;
 				canHideGunner=1;
 				castGunnerShadow=1;
-				inGunnerMayFire=0;
+				// ACH 2026-12-18: бот стоит в позе gunnerAction, а движок считает его внутри (isTurnedOut=false, TurnOut -
+				// "Unknown action"), и при 0 огневая задача Zeus не выполнялась. Огонь сидящему и при закрытых створках
+				// запрещает fn_watch: круг заперт, компьютер закрывается, Fired снимает мину (правило RHS-wiki 09, п. 7)
+				inGunnerMayFire=1;
 				outGunnerMayFire=1;
 				LODTurnedIn=1000;
 				LODTurnedOut=1;
@@ -2051,7 +2068,9 @@ class CfgVehicles
 				forceHideGunner=0;
 				canHideGunner=1;
 				castGunnerShadow=1;
-				inGunnerMayFire=0;
+				// ACH 2026-12-20: бот и бот под Zeus стоят у пулемёта с isTurnedOut = false (движок считает их внутри) - при 0
+				// не стреляли. Командира внутри запирает по носу fn_watch
+				inGunnerMayFire=1;
 				outGunnerMayFire=1;
 				LODTurnedIn=1000;
 				LODTurnedOut=1;
@@ -2202,6 +2221,8 @@ class CfgVehicles
 				memoryPointsGetInGunnerDir="pos cargo 2 dir";
 				gunnerDoor="Ramp";
 				animationSourceHatch="";
+				// при hideProxyInCombat=0 у машины значение по умолчанию (-1) запретило бы высовываться
+				canHideGunner=1;
 				rhs_hatch="Hatch_Front";
 				rhs_hatch_control=1;
 				enabledByAnimationSource="Hatch_Front";
