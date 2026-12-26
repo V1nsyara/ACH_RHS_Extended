@@ -226,6 +226,56 @@ function pintle(L, seg) {   // own PKP pintle: arm from the source swing-arm bra
   addMesh(L, box([c[0] - 0.035, c[1] - 0.035, c[2] - 0.05], [c[0] + 0.035, c[1] - 0.005, c[2] + 0.05]), { ...MAT.metal, sels: ['otocvez_pkp', 'zbytek'] });
 }
 
+// Wheel: only the tyre hides when the hit point is destroyed (wheel_X_Y_hide), the rim, disc and hub stay on wheel_X_Y
+// (2026-12-26, in game: a destroyed wheel vanished whole). Source tyre reaches r 0.411, everything else r <= 0.238.
+const RIM_R = 0.25;
+function splitWheel(mesh, w) {
+  const part = () => ({ p: mesh.p, f: [], n: [], uv: [] }), tyre = part(), rim = part();
+  let c = 0;
+  for (const f of mesh.f) {
+    const out = f.some(i => Math.hypot(mesh.p[i * 3 + 1] - w.c[1], mesh.p[i * 3 + 2] - w.c[2]) > RIM_R) ? tyre : rim;
+    out.f.push(f);
+    out.n.push(...mesh.n.slice(c * 3, (c + f.length) * 3)); out.uv.push(...mesh.uv.slice(c * 2, (c + f.length) * 2));
+    c += f.length;
+  }
+  if (!tyre.f.length || !rim.f.length) throw new Error('splitWheel: ' + w.name + ' tyre ' + tyre.f.length + ' rim ' + rim.f.length);
+  return { tyre, rim };
+}
+
+// Driver's windscreen at half height (2026-12-26, user: it blocked the first-person view). Bottom edge stays on the hood;
+// the sloped pane shrinks along its slope, the bolts (body islands on the pane) slide down with it, the lip keeps 60 %.
+// Full width: the pane sits between the cage tubes.
+const WS_K = 0.5, WS_BASE = [1.154, -1.115], WS_TOP = [1.330, -0.840];   // [y, z]
+function shrinkWindscreen(parts) {
+  const d = [WS_TOP[0] - WS_BASE[0], WS_TOP[1] - WS_BASE[1]], len = Math.hypot(...d), u = d.map(x => x / len), n = [u[1], -u[0]];
+  const along = (y, z) => ((y - WS_BASE[0]) * u[0] + (z - WS_BASE[1]) * u[1]) / len;
+  const slide = (p, i, t) => { const s = (1 - WS_K) * Math.max(t, 0) * len; p[i * 3 + 1] -= s * u[0]; p[i * 3 + 2] -= s * u[1]; };
+  const g = parts.glass.p;
+  for (let i = 0; i < g.length / 3; i++) {
+    const y = g[i * 3 + 1], z = g[i * 3 + 2];
+    if (y > WS_TOP[0] + 0.01) { slide(g, i, 1); g[i * 3 + 1] -= (y - WS_TOP[0]) * 0.4; }   // the upright lip
+    else slide(g, i, along(y, z));
+  }
+  const m = parts.body, key = (i) => [0, 1, 2].map(k => m.p[i * 3 + k].toFixed(3)).join();
+  const par = {}; const find = (a) => { while (par[a] !== a) a = par[a] = par[par[a]]; return a; };
+  for (let i = 0; i < m.p.length / 3; i++) { const k = key(i); par[k] = par[k] ?? k; }
+  for (const f of m.f) for (const i of f) par[find(key(i))] = find(key(f[0]));
+  const isl = new Map();
+  for (const i of new Set(m.f.flat())) { const r = find(key(i)); if (!isl.has(r)) isl.set(r, []); isl.get(r).push(i); }
+  let moved = 0;
+  for (const ids of isl.values()) {
+    const lo = [0, 1, 2].map(k => Math.min(...ids.map(i => m.p[i * 3 + k]))), hi = [0, 1, 2].map(k => Math.max(...ids.map(i => m.p[i * 3 + k])));
+    const c = lo.map((v, k) => (v + hi[k]) / 2), t = along(c[1], c[2]), h = (c[1] - WS_BASE[0]) * n[0] + (c[2] - WS_BASE[1]) * n[1];
+    // t > 0.1: the hood latch in the notch of the bottom edge stays
+    if (c[0] > -0.14 && c[0] < 0.66 && t > 0.1 && t < 1.2 && Math.abs(h) < 0.05 && Math.max(...hi.map((v, k) => v - lo[k])) < 0.3) {
+      for (const i of ids) slide(m.p, i, t);
+      moved++;
+    }
+  }
+  return moved;
+}
+console.log('windscreen: body islands moved per LOD', X.lods.map(l => shrinkWindscreen(l.parts)).join(' '));
+
 // ---------- visual LODs ----------
 const out = [];
 function visual(res, li, proxies) {
@@ -237,9 +287,15 @@ function visual(res, li, proxies) {
   addMesh(L, Pp.pkp_bracket, { ...MAT.body, sels: ['camo1', 'zbytek'] });
   if (Pp.steer) addMesh(L, Pp.steer, { ...MAT.body, sels: ['camo1', 'zbytek', 'drivewheel'] });   // turns with the steering (driver's hands on it)
   for (const w of X.wheels) {
-    // only the leaf bone (wheel_X_Y_hide, child of wheel_X_Y): a vertex in both got weight 200 (Binarize warning)
-    if (Pp[w.name]) addMesh(L, Pp[w.name], { ...MAT.body, sels: ['camo1', w.name + '_hide'] });
-    else addMesh(L, cylinderX(w.c, w.r, w.w, li === 3 ? 14 : 9), { ...MAT.wheelFar, sels: [w.name + '_hide'] });
+    // one bone per vertex: tyre on the leaf wheel_X_Y_hide, rim on its parent wheel_X_Y (both at once got weight 200)
+    if (Pp[w.name]) {
+      const { tyre, rim } = splitWheel(Pp[w.name], w);
+      addMesh(L, tyre, { ...MAT.body, sels: ['camo1', w.name + '_hide'] });
+      addMesh(L, rim, { ...MAT.body, sels: ['camo1', w.name] });
+    } else {
+      addMesh(L, cylinderX(w.c, w.r, w.w, li === 3 ? 14 : 9), { ...MAT.wheelFar, sels: [w.name + '_hide'] });
+      addMesh(L, cylinderX(w.c, 0.22, w.w * 0.8, li === 3 ? 10 : 7), { ...MAT.wheelFar, sels: [w.name] });
+    }
   }
   if (ARMED) pintle(L, li <= 2 ? 16 : 8);
   if (ARMED && J.dshkmArm) addMesh(L, box(J.dshkmArm.min, J.dshkmArm.max), { ...MAT.metal, sels: ['otocvez', 'zbytek'] });   // DShKM arm in front of the ring
@@ -265,7 +321,7 @@ for (const v of ['View Gunner', 'View Pilot', 'View Cargo']) out.push(visual(SPE
   for (const k of ['body', 'ring', 'pkp_bracket', 'cut']) addMesh(L, Pp[k], { sels: [] });
   addMesh(L, Pp.post, { sels: ARMED ? ['otocvez'] : [] });
   if (ARMED && J.dshkmArm) addMesh(L, box(J.dshkmArm.min, J.dshkmArm.max), { sels: ['otocvez'] });
-  for (const w of X.wheels) addMesh(L, Pp[w.name], { sels: [w.name + '_hide'] });
+  for (const w of X.wheels) { const { tyre, rim } = splitWheel(Pp[w.name], w); addMesh(L, tyre, { sels: [w.name + '_hide'] }); addMesh(L, rim, { sels: [w.name] }); }
   if (ARMED) {
     const d = dshkm('res 3'); addRhs(L, { ...d, tex: d.tex.map(() => ''), mat: d.mat.map(() => '') });
     const p = pkp('res 3'); addRhs(L, { ...p, tex: p.tex.map(() => ''), mat: p.mat.map(() => '') });

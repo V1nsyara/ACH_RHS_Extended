@@ -27,6 +27,21 @@ class CfgPatches
     };
 };
 
+// панель лётчика: как RHS_RscUnitInfoAirPlane плюс форсаж (скрипту нужен контрол с idc 8656)
+class RscPicture;
+class RscInGameUI
+{
+    class RHS_RscUnitInfoAirPlane;
+    class ACH_RscUnitInfo_Su34: RHS_RscUnitInfoAirPlane
+    {
+        onLoad = "['onLoad',_this,'RscUnitInfo','IGUI'] call (uinamespace getvariable 'BIS_fnc_initDisplay'); _this spawn RHS_fnc_randomRadio; _this call rhs_fnc_afterburner";
+        controls[] = {"RHS_Afterburner_handler", "CA_BackgroundVehicle", "CA_BackgroundVehicleTitle", "CA_BackgroundVehicleTitleDark", "CA_BackgroundFuel",
+            "CA_Vehicle", "CA_VehicleRole", "CA_HitZones", "CA_VehicleTogglesBackground", "CA_VehicleToggles", "CA_SpeedBackground", "CA_SpeedUnits",
+            "CA_Speed", "CA_ValueFuel", "CA_AltBackground", "CA_AltUnits", "CA_Alt", "WeaponInfoControlsGroupRight", "CA_Throttle"};
+        class RHS_Afterburner_handler: RscPicture { idc = 8656; };
+    };
+};
+
 class CfgFunctions
 {
     class ACH_Su34
@@ -38,6 +53,7 @@ class CfgFunctions
             class ejectUnit {};
             class ejectFX {};
             class ejectAI {};
+            class hearing { postInit = 1; };     // ACE: ГШ-30-1 не глушит свой экипаж
         };
     };
 };
@@ -284,6 +300,13 @@ class CfgVehicles
         draconicTorqueXCoef[] = {4.8, 5, 5.5, 6.2, 7, 7.7, 8.4, 10.1, 11, 12, 13};
         draconicTorqueYCoef[] = {12, 10, 6, 2, 0.2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
         fuelCapacity = 2540;
+
+        // форсаж, как у МиГ-29СМ RHS (rhs_fnc_afterburner): Shift при полном газе; запускает панель ACH_RscUnitInfo_Su34.
+        // Без форсажа 818 км/ч, с форсажем 1100 (замер 2026-12-26). Сила скрипта плавно гаснет от MaxSpeed до 1.1 MaxSpeed
+        // и начисляется каждый кадр, поэтому взята с запасом (Boost): иначе при низком FPS до 1100 не добирает.
+        RHS_AfterBurner_Boost = 150;
+        RHS_AfterBurner_MaxSpeed = 1030;
+        RHS_AfterBurner_FuelDrag = 0.3;
         gearRetracting = 1;
         gearUpTime = 4.5;
         gearDownTime = 3;
@@ -367,8 +390,9 @@ class CfgVehicles
         };
 
         // ---------------------------------------------------------------- вооружение лётчика
-        weapons[] = {"rhs_weap_MASTERSAFE", "rhs_weap_gsh301", "Laserdesignator_pilotCamera", "rhs_weap_CMFlareLauncher"};
-        magazines[] = {"rhs_mag_gsh30_mixed_150", "Laserbatteries", "120Rnd_CMFlare_Chaff_Magazine"};
+        // ЛТЦ — как у Як-130 (ванильный Plane_CAS_02): CMFlareLauncher, режимы «по одной паре» и «серия», 168 шт.
+        weapons[] = {"rhs_weap_MASTERSAFE", "rhs_weap_gsh301", "Laserdesignator_pilotCamera", "CMFlareLauncher"};
+        magazines[] = {"rhs_mag_gsh30_mixed_150", "Laserbatteries", "168Rnd_CMFlare_Chaff_Magazine"};
         weaponsGroup1 = 128;
         weaponsGroup4 = 64;
         gunAimDown = 0;
@@ -394,7 +418,7 @@ class CfgVehicles
         receiveRemoteTargets = 1;
         reportRemoteTargets = 1;
         reportOwnPosition = 1;
-        unitInfoType = "RHS_RscUnitInfoAirPlane";
+        unitInfoType = "ACH_RscUnitInfo_Su34";
         driverWeaponsInfoType = "RscOptics_CAS_01_TGP";
 
         // прицельная станция лётчика: узкое поле вперёд (пределы Су-25 RHS), дневной канал, лазер
@@ -477,6 +501,9 @@ class CfgVehicles
                 inGunnerMayFire = 1;
                 outGunnerMayFire = 1;
                 gunnerForceOptics = 0;
+                // камера смотрит на самолёт снаружи: в View Gunner только кабина, поэтому в прицеле — внешняя модель
+                LodOpticsIn = 0;
+                LodOpticsOut = 0;
                 minTurn = -180;
                 maxTurn = 180;
                 initTurn = 0;
@@ -760,9 +787,9 @@ class CfgVehicles
             };
         };
 
-        // ---------------------------------------------------------------- броня и повреждения: Plane_Fighter_02
-        armor = 65;
-        armorStructural = 2;
+        // ---------------------------------------------------------------- броня и повреждения: Plane_Fighter_02, усилено (бронекабина, живучесть Су-34)
+        armor = 110;
+        armorStructural = 3;
         armorLights = 1;
         damageResistance = 0.004;
         epeImpulseDamageCoef = 120;
@@ -776,9 +803,9 @@ class CfgVehicles
             {
                 name = "hithull";
                 visual = "zbytek";
-                armor = 3.5;
-                explosionShielding = 2.5;
-                passThrough = 1;
+                armor = 4;
+                explosionShielding = 1.5;
+                passThrough = 0.7;
                 radius = 0.5;
                 minimalHit = 0.05;
                 depends = "0";
@@ -788,9 +815,9 @@ class CfgVehicles
             {
                 name = "hitengine";
                 visual = "-";
-                armor = 2.5;
-                explosionShielding = 4;
-                passThrough = 0.8;
+                armor = 3;
+                explosionShielding = 2;
+                passThrough = 0.5;
                 radius = 0.6;
             };
             class HitEngine2: HitEngine
@@ -801,18 +828,18 @@ class CfgVehicles
             {
                 name = "hitavionics";
                 visual = "-";
-                armor = 2;
-                explosionShielding = 4;
-                passThrough = 0.4;
+                armor = 2.5;
+                explosionShielding = 2;
+                passThrough = 0.3;
                 radius = 0.3;
             };
             class HitFuel: HitHull
             {
                 name = "hitfuel";
                 visual = "-";
-                armor = 3.5;
-                explosionShielding = 3.5;
-                passThrough = 0.6;
+                armor = 4;
+                explosionShielding = 2;
+                passThrough = 0.4;
                 radius = 0.25;
                 minimalHit = 0.1;
             };
@@ -824,8 +851,8 @@ class CfgVehicles
             {
                 name = "hitglass1";
                 visual = "canopy";
-                armor = 1.5;
-                explosionShielding = 3;
+                armor = 2.5;
+                explosionShielding = 1.5;
                 passThrough = 0;
                 radius = 0.1;
                 minimalHit = 0.1;
@@ -837,16 +864,16 @@ class CfgVehicles
             class HitGlass3: HitGlass1
             {
                 name = "hitglass3";
-                armor = 1.7;
-                explosionShielding = 2.5;
+                armor = 2.7;
+                explosionShielding = 1.3;
             };
             class HitLAileron: HitHull
             {
                 name = "hitlaileron";
                 visual = "-";
-                armor = 2;
-                explosionShielding = 3;
-                passThrough = 0.3;
+                armor = 2.5;
+                explosionShielding = 1.8;
+                passThrough = 0.2;
                 radius = 0.3;
             };
             class HitRAileron: HitLAileron
@@ -857,9 +884,9 @@ class CfgVehicles
             {
                 name = "hitlcrudder";
                 visual = "-";
-                armor = 2;
-                explosionShielding = 3;
-                passThrough = 0.3;
+                armor = 2.5;
+                explosionShielding = 1.8;
+                passThrough = 0.2;
                 radius = 0.35;
             };
             class HitRRudder: HitLCRudder
@@ -896,6 +923,12 @@ class CfgVehicles
         // ---------------------------------------------------------------- источники анимаций
         class AnimationSources
         {
+            class afterburner_source      // факел в соплах (model.cfg) и признак форсажа для скрипта RHS
+            {
+                source = "user";
+                initPhase = 0;
+                animPeriod = 1.5;
+            };
             class damper_1_1_source
             {
                 source = "damper";
@@ -1088,7 +1121,6 @@ class CfgVehicles
         // ---------------------------------------------------------------- звуки, ИЛС
         attenuationEffectType = "PlaneAttenuation";
         #include "sounds.hpp"
-        defaultUserMFDvalues[] = {0.15, 1, 0.15, 0.8};      // цвет и яркость ИЛС
         #include "cfgHUD.hpp"
 
         // ---------------------------------------------------------------- события, ACE

@@ -207,9 +207,10 @@ class CfgVehicles
 		};
 
 		// Живучесть (armor 200, armorStructural 500, HitHull minimalHit 0,54), crewVulnerable = 0 — как у донора, не менялись
-		// Навесная броня — ДЗ-секции, как era_N_hitpoint у Bradley RHS и kgn25: 25 штук, у каждой свой хитпоинт.
+		// Навесная броня — ДЗ-секции, как era_N_hitpoint у Bradley RHS и kgn25: 28 штук, у каждой свой хитпоинт.
 		// name = armorComponent = выделение ach_sl_<id> в Fire Geometry и HitPoints (src/tools/stage9_slat_sections.js), кость — то же имя.
 		// l1–l7 / r1–r7 — борта от носа к корме, lf / rf — клинья у носа, nl / nc / nr — нос, tl_ / tr_ — башня (a полка спереди, b скула, c бок).
+		// gl / gc / gr — верхний лобовой лист (2026-12-26, src/tools/stage12_glacis_era.js).
 		// Числа — как у ДЗ kgn25 (RHS_ERA_Arat1): armor −100, minimalHit −0,5, explosionShielding 0,007, radius 0,2. Эффекты взрыва (вспышка, звук, дым,
 		// осколки) — в точке Memory fx_<id> (src/tools/stage11_era_fx.js); классы эффектов — rhs_c_heavyweapons.
 		// Выбитая секция (урон ≥ 0,9): целая прячется вместе с плитой Fire Geometry, появляется разорванная (AnimationSources ниже).
@@ -537,6 +538,42 @@ class CfgVehicles
 					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_trc"; };
 				};
 			};
+			class era_gl_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_gl";
+				armorComponent = "ach_sl_gl";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_gl"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_gl"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_gl"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_gl"; };
+				};
+			};
+			class era_gc_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_gc";
+				armorComponent = "ach_sl_gc";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_gc"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_gc"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_gc"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_gc"; };
+				};
+			};
+			class era_gr_hitpoint: era_l1_hitpoint
+			{
+				name = "ach_sl_gr";
+				armorComponent = "ach_sl_gr";
+				class DestructionEffects: DestructionEffects
+				{
+					class RHS_ERA_Flash: RHS_ERA_Flash { position = "fx_gr"; };
+					class RHS_ERA_Sound: RHS_ERA_Sound { position = "fx_gr"; };
+					class RHS_ERA_Smoke: RHS_ERA_Smoke { position = "fx_gr"; };
+					class RHS_ERA_Shard: RHS_ERA_Shard { position = "fx_gr"; };
+				};
+			};
 		};
 		// ACE Vehicle Damage: эти зоны — ДЗ (простой массив, без ACE его никто не читает)
 		ace_vehicle_damage_eraHitpoints[] =
@@ -547,7 +584,7 @@ class CfgVehicles
 			"era_r5_hitpoint", "era_r6_hitpoint", "era_r7_hitpoint", "era_rf_hitpoint",
 			"era_nl_hitpoint", "era_nc_hitpoint", "era_nr_hitpoint", "era_tla_hitpoint",
 			"era_tlb_hitpoint", "era_tlc_hitpoint", "era_tra_hitpoint", "era_trb_hitpoint",
-			"era_trc_hitpoint"
+			"era_trc_hitpoint", "era_gl_hitpoint", "era_gc_hitpoint", "era_gr_hitpoint"
 		};
 
 		// ACE: фары — дочерние к HitHull (у танка корпус — HitHull, а не HitBody), чтобы не удлинять полный ремонт;
@@ -599,6 +636,9 @@ class CfgVehicles
 			class ach_sl_tra_source { source = "Hit"; hitpoint = "era_tra_hitpoint"; };
 			class ach_sl_trb_source { source = "Hit"; hitpoint = "era_trb_hitpoint"; };
 			class ach_sl_trc_source { source = "Hit"; hitpoint = "era_trc_hitpoint"; };
+			class ach_sl_gl_source { source = "Hit"; hitpoint = "era_gl_hitpoint"; };
+			class ach_sl_gc_source { source = "Hit"; hitpoint = "era_gc_hitpoint"; };
+			class ach_sl_gr_source { source = "Hit"; hitpoint = "era_gr_hitpoint"; };
 		};
 
 		class Turrets: Turrets

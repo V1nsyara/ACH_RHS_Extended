@@ -3,7 +3,9 @@
 // usage: node gen_modelcfg.js <out model.cfg>
 'use strict';
 const fs = require('fs');
-const WHEELS = [['1_1', 'hitlfwheel'], ['1_2', 'hitlf2wheel'], ['2_1', 'hitrfwheel'], ['2_2', 'hitrf2wheel']];
+// Animation source names are crossed in Car_F AnimationSources: source HitLBWheel reads hit point HitLF2Wheel (wheel_X_2),
+// source HitLF2Wheel reads HitLBWheel (wheel_X_4). The Qilin model.cfg uses hitlbwheel on wheel_1_2 too.
+const WHEELS = [['1_1', 'hitlfwheel'], ['1_2', 'hitlbwheel'], ['2_1', 'hitrfwheel'], ['2_2', 'hitrbwheel']];
 const t = (n) => '\t'.repeat(n);
 const bones = [];
 for (const [w] of WHEELS) bones.push([`wheel_${w}_damper_land`, ''], [`wheel_${w}_damper`, `wheel_${w}_damper_land`], [`wheel_${w}_steering`, `wheel_${w}_damper`],
@@ -20,8 +22,9 @@ for (const [w, hit] of WHEELS) {
 A.push(anim('steering_1_1', { type: 'rotationY', source: 'drivingwheel', selection: 'wheel_1_1_steering', axis: 'wheel_1_1_steering_axis', minValue: -1.5707964, maxValue: 1.5707964, angle0: 1.0471976, angle1: -1.0471976 }));
 A.push(anim('steering_2_1', { selection: 'wheel_2_1_steering', axis: 'wheel_2_1_steering_axis' }, 'steering_1_1'));
 // steering wheel (rim normal axis): +-45 deg. The hands follow this bone by IK (driverLeft/RightHandAnimName), at the
-// Qilin +-80 deg the arms crossed over the hub at full lock (2026-11-17, in game)
-A.push(anim('drivingwheel', { type: 'rotation', source: 'drivingwheel', selection: 'drivewheel', axis: 'drivewheel_axis', minValue: -1, maxValue: 1, angle0: 0.7853982, angle1: -0.7853982 }));
+// Qilin +-80 deg the arms crossed over the hub at full lock (2026-11-17, in game). Signs are opposite to the BI sample:
+// drivewheel_axis points run centre -> driver here (sample: driver -> dashboard), with BI signs the rim turned mirrored.
+A.push(anim('drivingwheel', { type: 'rotation', source: 'drivingwheel', selection: 'drivewheel', axis: 'drivewheel_axis', minValue: -1, maxValue: 1, angle0: -0.7853982, angle1: 0.7853982 }));
 A.push(anim('reverse_light', { type: 'hide', source: 'gear', selection: 'reverse_light', minValue: -1, maxValue: 0, hideValue: 0.2 }));
 const COMMON = A.length;   // everything above is shared with the unarmed ACH_Chaborz_M6
 // DShKM on the ring: traverse about the ring axis, elevation about the RHS osahlavne

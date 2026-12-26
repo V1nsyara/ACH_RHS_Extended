@@ -444,6 +444,10 @@ class CfgVehicles
         gunnerCanSee = 31;
         threat[] = {0.4, 0.2, 1};
 
+        // ACE: при пуске вверх струя двигателя уходит в землю и «отражается» в наводчика (ace_overpressure,
+        // до 0,4 урона за пуск) — отражение для машины выключено; пехоту позади пуска струя по-прежнему задевает
+        ace_overpressure_noReflection = 1;
+
         // направление ракет и захвата у колёсной техники берётся отсюда (без этих точек захват только у горизонта)
         memoryPointMissile[] = {"stinger_1_dir", "usti hlavne"};
         memoryPointMissileDir[] = {"stinger_1", "konec hlavne"};
@@ -1015,8 +1019,10 @@ class CfgVehicles
             class ACH_HMMWV_Hawkeye_Stow: ACH_HMMWV_Hawkeye_Deploy
             {
                 displayName = "Сложить орудие";
-                condition = "alive this && {(call {private _u = missionNamespace getVariable ['bis_fnc_moduleRemoteControl_unit', objNull]; [_u, player] select (isNull _u)}) in this} && {this getVariable ['ACH_HMMWV_Hawkeye_deployed', (this animationSourcePhase 'ach_deploy') > 0.5]}";
-                statement = "this setVariable ['ACH_HMMWV_Hawkeye_deployed', false, true]; hint 'Орудие возвращается по носу, затем уйдут опоры'";
+                // водителю складывать нельзя; остальным — только если орудию есть кому вернуться (пустую турель движок
+                // не поворачивает) или оно уже по носу
+                condition = "alive this && {private _u = missionNamespace getVariable ['bis_fnc_moduleRemoteControl_unit', objNull]; if (isNull _u) then {_u = player}; _u in this && {_u != driver this}} && {this getVariable ['ACH_HMMWV_Hawkeye_deployed', (this animationSourcePhase 'ach_deploy') > 0.5]}";
+                statement = "private _g = this turretUnit [1]; if ((alive _g && {lifeState _g != 'INCAPACITATED'}) || {abs deg (this animationSourcePhase 'mainTurret') < 0.6 && {abs deg (this animationSourcePhase 'mainGun') < 0.6}}) then {this setVariable ['ACH_HMMWV_Hawkeye_deployed', false, true]; hint 'Орудие возвращается по носу, затем уйдут опоры'} else {hint 'Орудие не по носу, а наводчика нет: сложите его с места наводчика'}";
             };
             // вместо штатных «забраться внутрь / высунуться»: у этой машины «высунуться» движок не выполняет
             class ACH_HMMWV_Hawkeye_Sit: ACH_HMMWV_Hawkeye_Deploy

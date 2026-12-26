@@ -13,6 +13,7 @@ const nozzles = require('./stage6_nozzles.js');
 const nose = require('./stage7_nose.js');
 const pylons = require('./stage8_pylons.js');
 const bevel = require('./stage9_bevel.js');
+const burner = require('./stage11_afterburner.js');
 
 const PFX = 'ACH_Su34\\data\\';
 const CLEAR = '#(argb,8,8,3)color(0,0,0,0,ca)';
@@ -354,6 +355,7 @@ M.lods.splice(M.lods.indexOf(geo) + 1, 0, phx);
 
 fs.mkdirSync(ADDON, { recursive: true });
 console.log('фаски', JSON.stringify(bevel.bevelParts(M, E, sign)));                    // этап 9
+console.log('форсаж', JSON.stringify(burner.addAfterburner(M, E)));                   // этап 11
 E.write(M, path.join(ADDON, 'ACH_Su34.p3d'));
 
 // 7. обломки: та же замена путей

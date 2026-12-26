@@ -4,1245 +4,1305 @@ class MFD
 {
 	class AirplaneHUD
 	{
-		topLeft = "hud lh";
-		topRight = "hud ph";
-		bottomLeft = "hud ld";
-		borderLeft = 0;
-		borderRight = 0;
-		borderTop = 0;
-		borderBottom = 0;
-		enableParallax = 1;
+		topleft = "hud lh";
+		topright = "hud ph";
+		bottomleft = "hud ld";
+		enableparallax = 1;
+		borderleft = 0;
+		borderright = 0;
+		bordertop = 0;
+		borderbottom = 0;
+		color[] = {0, 1, 0, 0.1};
 		font = "rhs_digital_font_rus";
-		color[] = {0.15, 1, 0.15, 0.1};
+		turret[] = {-1};
+		class material
+		{
+			ambient[] = {10, 10, 10, 1};
+			diffuse[] = {10, 10, 10, 1};
+			emissive[] = {400, 200, 200, 1};
+		};
 		class Bones
 		{
-			class Boresight
+			class PlaneOrientation
 			{
 				type = "fixed";
-				pos[] = {0.5, 0.081};
+				refreshrate = 0.1;
+				pos[] = {0.5, 0.52999997};
 			};
-			class Limit
+			class ClimbFixed
 			{
-				type = "limit";
-				limits[] = {0.1, 0.06, 0.9, 0.86};
+				type = "fixed";
+				pos[] = {0.898, 0.69999999};
+			};
+			class ClimbRotate
+			{
+				type = "rotational";
+				source = "vspeed";
+				sourcescale = 1;
+				center[] = {0.88, 0.69999999};
+				min = -30;
+				max = 30;
+				minangle = -90;
+				maxangle = 90;
+				aspectratio = 1.01724;
+			};
+			class WeaponAim
+			{
+				type = "vector";
+				source = "weapon";
+				pos0[] = {0.5, 0.52999997};
+				pos10[] = {1.08, 1.12};
 			};
 			class Velocity
 			{
 				type = "vector";
 				source = "velocity";
-				pos0[] = {0.5, 0.081};
-				pos10[] = {1.47, 0.858};
+				pos0[] = {0.5, 0.52999997};
+				pos10[] = {1.08, 1.12};
 			};
-			class Target
+			class HorizonBankSource
 			{
-				type = "vector";
-				source = "target";
-				pos0[] = {0.5, 0.081};
-				pos10[] = {1.47, 0.858};
+				type = "rotational";
+				source = "HorizonBank";
+				center[] = {0.5, 0.52999997};
+				min = -6.2831001;
+				max = 6.2831001;
+				minangle = -360;
+				maxangle = 360;
+			};
+			class HorizonBankInverted
+			{
+				type = "rotational";
+				source = "HorizonBank";
+				center[] = {0.5, 0.52999997};
+				min = -6.2831001;
+				max = 6.2831001;
+				minangle = 360;
+				maxangle = -360;
+				refreshrate = 0.1;
+			};
+			class HorizonBankRotFull
+			{
+				type = "rotational";
+				source = "horizonBank";
+				center[] = {0, 0};
+				min = -3.1415999;
+				max = 3.1415999;
+				minangle = -180;
+				maxangle = 180;
+				aspectratio = 1;
+			};
+			class Level0
+			{
+				source = "horizonDive";
+				type = "linear";
+				angle = 0;
+				min = -3.4000001;
+				max = 3.4000001;
+				minpos[] = {0.5, 4.7800002};
+				maxpos[] = {0.5, -3.72};
+				refreshrate = 0.1;
+			};
+			class TerrainBone
+			{
+				type = "linear";
+				source = "altitudeAGL";
+				sourcescale = 1;
+				min = 0;
+				max = 200;
+				minpos[] = {0, 0.66600001};
+				maxpos[] = {0, 0.40000001};
 			};
 			class ImpactPoint
 			{
 				type = "vector";
 				source = "ImpactPoint";
-				pos0[] = {0.5, 0.081};
-				pos10[] = {1.47, 0.858};
+				pos0[] = {0.5, 0.52999997};
+				pos10[] = {1.08, 1.12};
 			};
 			class ImpactPointRelative
 			{
 				type = "vector";
 				source = "impactpointweaponRelative";
-				pos0[] = {0.5, 0.081};
-				pos10[] = {1.47, 0.858};
+				pos0[] = {0.5, 0.52999997};
+				pos10[] = {1.08, 1.12};
+			};
+			class Limit0109
+			{
+				type = "limit";
+				limits[] = {0.1, 0.1, 0.89999998, 0.89999998};
+			};
+			class Target
+			{
+				source = "target";
+				type = "vector";
+				pos0[] = {0.5, 0.52999997};
+				pos10[] = {1.08, 1.12};
+			};
+			class TargetingPodTarget
+			{
+				source = "pilotcamera";
+				type = "vector";
+				pos0[] = {0.5, 0.52999997};
+				pos10[] = {1.08, 1.12};
 			};
 			class WPPoint
 			{
 				type = "vector";
 				source = "WPPoint";
-				pos0[] = {0.5, 0.081};
-				pos10[] = {1.47, 0.858};
+				pos0[] = {0.5, 0.52999997};
+				pos10[] = {1.08, 1.12};
 			};
-			class PilotCamera
+			class MissileFlightTimeRot1
 			{
-				type = "vector";
-				source = "pilotcamera";
-				pos0[] = {0.5, 0.081};
-				pos10[] = {1.47, 0.858};
+				type = "rotational";
+				source = "MissileFlightTime";
+				sourcescale = 1;
+				center[] = {0, 0};
+				min = 0;
+				max = 0.5;
+				minangle = 0;
+				maxangle = 18;
+				aspectratio = 1.01724;
+			};
+			class MissileFlightTimeRot2: MissileFlightTimeRot1
+			{
+				maxangle = 37;
+				max = 2;
+			};
+			class MissileFlightTimeRot3: MissileFlightTimeRot1
+			{
+				maxangle = 55.5;
+				max = 3;
+			};
+			class MissileFlightTimeRot4: MissileFlightTimeRot1
+			{
+				maxangle = 74;
+				max = 4;
+			};
+			class MissileFlightTimeRot5: MissileFlightTimeRot1
+			{
+				maxangle = 92.5;
+				max = 5;
+			};
+			class MissileFlightTimeRot6: MissileFlightTimeRot1
+			{
+				maxangle = 111;
+				max = 6;
+			};
+			class MissileFlightTimeRot7: MissileFlightTimeRot1
+			{
+				maxangle = 129.5;
+				max = 7;
+			};
+			class MissileFlightTimeRot8: MissileFlightTimeRot1
+			{
+				maxangle = 148;
+				max = 8;
+			};
+			class MissileFlightTimeRot9: MissileFlightTimeRot1
+			{
+				maxangle = 166.5;
+				max = 9;
+			};
+			class MissileFlightTimeRot10: MissileFlightTimeRot1
+			{
+				maxangle = 185;
+				max = 10;
+			};
+			class MissileFlightTimeRot11: MissileFlightTimeRot1
+			{
+				maxangle = 203.5;
+				max = 11;
+			};
+			class MissileFlightTimeRot12: MissileFlightTimeRot1
+			{
+				maxangle = 222;
+				max = 12;
+			};
+			class MissileFlightTimeRot13: MissileFlightTimeRot1
+			{
+				maxangle = 240.5;
+				max = 13;
+			};
+			class MissileFlightTimeRot14: MissileFlightTimeRot1
+			{
+				maxangle = 259;
+				max = 14;
+			};
+			class MissileFlightTimeRot15: MissileFlightTimeRot1
+			{
+				maxangle = 277.5;
+				max = 15;
+			};
+			class MissileFlightTimeRot16: MissileFlightTimeRot1
+			{
+				maxangle = 296;
+				max = 16;
+			};
+			class MissileFlightTimeRot17: MissileFlightTimeRot1
+			{
+				maxangle = 314.5;
+				max = 17;
+			};
+			class MissileFlightTimeRot18: MissileFlightTimeRot1
+			{
+				maxangle = 333;
+				max = 18;
+			};
+			class MissileFlightTimeRot19: MissileFlightTimeRot1
+			{
+				maxangle = 351.5;
+				max = 19;
+			};
+			class MissileFlightTimeRot20: MissileFlightTimeRot1
+			{
+				maxangle = 370;
+				max = 20;
 			};
 			class Airport1
 			{
 				type = "vector";
 				source = "airportCorner1";
-				pos0[] = {0.5, 0.081};
-				pos10[] = {1.47, 0.858};
+				pos0[] = {0.5, 0.52999997};
+				pos10[] = {1.08, 1.12};
 			};
-			class Airport2
+			class Airport2: Airport1
 			{
-				type = "vector";
 				source = "airportCorner2";
-				pos0[] = {0.5, 0.081};
-				pos10[] = {1.47, 0.858};
 			};
-			class Airport3
+			class Airport3: Airport1
 			{
-				type = "vector";
 				source = "airportCorner3";
-				pos0[] = {0.5, 0.081};
-				pos10[] = {1.47, 0.858};
 			};
-			class Airport4
+			class Airport4: Airport1
 			{
-				type = "vector";
 				source = "airportCorner4";
-				pos0[] = {0.5, 0.081};
-				pos10[] = {1.47, 0.858};
 			};
 			class ILS_H
 			{
 				type = "ils";
-				pos0[] = {0.5, 0.081};
-				pos3[] = {0.791, 0.081};
+				pos0[] = {0.5, 0.52999997};
+				pos3[] = {0.67400002, 0.52999997};
 			};
 			class ILS_W: ILS_H
 			{
-				pos3[] = {0.5, 0.3141};
+				pos3[] = {0.5, 0.70700002};
 			};
-			class Level0
+			class LarAmmoMax
 			{
-				type = "horizon";
-				pos0[] = {0.5, 0.081};
-				pos10[] = {1.47, 0.858};
-				angle = 0;
+				type = "linear";
+				source = "LarAmmoMax";
+				sourcescale = 1;
+				min = 0;
+				max = 1;
+				minpos[] = {0, 1};
+				maxpos[] = {0, 0};
 			};
-			class LevelP5: Level0
+			class LarAmmoMin: LarAmmoMax
 			{
-				angle = 5;
+				source = "LarAmmoMin";
 			};
-			class LevelM5: Level0
+			class LarTargetDist: LarAmmoMax
 			{
-				angle = -5;
+				source = "LarTargetDist";
+				sourcescale = 0.64999998;
 			};
-			class LevelP10: Level0
+			class LarAmmoMGunMax
 			{
-				angle = 10;
+				type = "rotational";
+				source = "LarAmmoMax";
+				sourcescale = 1;
+				center[] = {0, 0};
+				min = 0;
+				max = 1;
+				minangle = -180;
+				maxangle = 180;
+				aspectratio = 1.01724;
 			};
-			class LevelM10: Level0
+			class LarAmmoMGunMin: LarAmmoMGunMax
 			{
-				angle = -10;
-			};
-			class LevelP15: Level0
-			{
-				angle = 15;
-			};
-			class LevelM15: Level0
-			{
-				angle = -15;
-			};
-			class LevelP20: Level0
-			{
-				angle = 20;
-			};
-			class LevelM20: Level0
-			{
-				angle = -20;
-			};
-			class LevelP25: Level0
-			{
-				angle = 25;
-			};
-			class LevelM25: Level0
-			{
-				angle = -25;
-			};
-			class LevelP30: Level0
-			{
-				angle = 30;
-			};
-			class LevelM30: Level0
-			{
-				angle = -30;
-			};
-			class LevelP40: Level0
-			{
-				angle = 40;
-			};
-			class LevelM40: Level0
-			{
-				angle = -40;
-			};
-			class LevelP50: Level0
-			{
-				angle = 50;
-			};
-			class LevelM50: Level0
-			{
-				angle = -50;
-			};
-			class LevelP60: Level0
-			{
-				angle = 60;
-			};
-			class LevelM60: Level0
-			{
-				angle = -60;
-			};
-			class LevelP70: Level0
-			{
-				angle = 70;
-			};
-			class LevelM70: Level0
-			{
-				angle = -70;
-			};
-			class LevelP80: Level0
-			{
-				angle = 80;
-			};
-			class LevelM80: Level0
-			{
-				angle = -80;
-			};
-			class LevelP90: Level0
-			{
-				angle = 90;
-			};
-			class LevelM90: Level0
-			{
-				angle = -90;
+				source = "LarAmmoMin";
 			};
 		};
 		class Draw
 		{
-			alpha = "user3";
-			color[] = {"user0", "user1", "user2"};
-			condition = "on";
-			class Cross
+			color[] = {0.15000001, 1, 0.15000001};
+			alpha = 1;
+			condition = "on-user3";
+			class Horizont
+			{
+				cliptl[] = {0.1, 0.38};
+				clipbr[] = {0.89999998, 0.77999997};
+				condition = "1-(bomb+mgun+atmissile+aamissile+rocket)*activeSensorsOn";
+				class Dimmed
+				{
+					class Level00
+					{
+						type = "line";
+						width = 5;
+						points[] =
+						{
+							{"Level0", {0.176, 0}, 1},
+							{"Level0", {-0.176, 0}, 1},
+							{}
+						};
+					};
+					class Level2M00: Level00
+					{
+						type = "line";
+						linetype = 0;
+						points[] =
+						{
+							{"Level0", {0.22400001, 0}, 1},
+							{"Level0", {0.18000001, 0}, 1}
+						};
+					};
+					class VALM2_1_00
+					{
+						type = "text";
+						source = "static";
+						text = "0";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, -0.035999998}, 1};
+						right[] = {"Level0", {0.23999999, -0.035999998}, 1};
+						down[] = {"Level0", {0.2, -0.0040000002}, 1};
+					};
+					class Level2M10: Level00
+					{
+						type = "line";
+						linetype = 0;
+						points[] =
+						{
+							{"Level0", {0.22400001, -0.218519}, 1},
+							{"Level0", {0.18000001, -0.218519}, 1}
+						};
+					};
+					class VALM2_1_10
+					{
+						type = "text";
+						source = "static";
+						text = "10";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, -0.25451899}, 1};
+						right[] = {"Level0", {0.23999999, -0.25451899}, 1};
+						down[] = {"Level0", {0.2, -0.222519}, 1};
+					};
+					class Level2P10: Level00
+					{
+						type = "line";
+						linetype = 2;
+						points[] =
+						{
+							{"Level0", {0.22400001, 0.218519}, 1},
+							{"Level0", {0.18000001, 0.218519}, 1}
+						};
+					};
+					class VALP2_1_10
+					{
+						type = "text";
+						source = "static";
+						text = "-10";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, 0.182519}, 1};
+						right[] = {"Level0", {0.23999999, 0.182519}, 1};
+						down[] = {"Level0", {0.2, 0.21451899}, 1};
+					};
+					class Level2M20: Level00
+					{
+						type = "line";
+						linetype = 0;
+						points[] =
+						{
+							{"Level0", {0.22400001, -0.43703699}, 1},
+							{"Level0", {0.18000001, -0.43703699}, 1}
+						};
+					};
+					class VALM2_1_20
+					{
+						type = "text";
+						source = "static";
+						text = "20";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, -0.473037}, 1};
+						right[] = {"Level0", {0.23999999, -0.473037}, 1};
+						down[] = {"Level0", {0.2, -0.441037}, 1};
+					};
+					class Level2P20: Level00
+					{
+						type = "line";
+						linetype = 2;
+						points[] =
+						{
+							{"Level0", {0.22400001, 0.43703699}, 1},
+							{"Level0", {0.18000001, 0.43703699}, 1}
+						};
+					};
+					class VALP2_1_20
+					{
+						type = "text";
+						source = "static";
+						text = "-20";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, 0.40103701}, 1};
+						right[] = {"Level0", {0.23999999, 0.40103701}, 1};
+						down[] = {"Level0", {0.2, 0.43303701}, 1};
+					};
+					class Level2M30: Level00
+					{
+						type = "line";
+						linetype = 0;
+						points[] =
+						{
+							{"Level0", {0.22400001, -0.65555602}, 1},
+							{"Level0", {0.18000001, -0.65555602}, 1}
+						};
+					};
+					class VALM2_1_30
+					{
+						type = "text";
+						source = "static";
+						text = "30";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, -0.69155598}, 1};
+						right[] = {"Level0", {0.23999999, -0.69155598}, 1};
+						down[] = {"Level0", {0.2, -0.65955597}, 1};
+					};
+					class Level2P30: Level00
+					{
+						type = "line";
+						linetype = 2;
+						points[] =
+						{
+							{"Level0", {0.22400001, 0.65555602}, 1},
+							{"Level0", {0.18000001, 0.65555602}, 1}
+						};
+					};
+					class VALP2_1_30
+					{
+						type = "text";
+						source = "static";
+						text = "-30";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, 0.61955601}, 1};
+						right[] = {"Level0", {0.23999999, 0.61955601}, 1};
+						down[] = {"Level0", {0.2, 0.65155602}, 1};
+					};
+					class Level2M40: Level00
+					{
+						type = "line";
+						linetype = 0;
+						points[] =
+						{
+							{"Level0", {0.22400001, -0.87407398}, 1},
+							{"Level0", {0.18000001, -0.87407398}, 1}
+						};
+					};
+					class VALM2_1_40
+					{
+						type = "text";
+						source = "static";
+						text = "40";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, -0.910074}, 1};
+						right[] = {"Level0", {0.23999999, -0.910074}, 1};
+						down[] = {"Level0", {0.2, -0.87807399}, 1};
+					};
+					class Level2P40: Level00
+					{
+						type = "line";
+						linetype = 2;
+						points[] =
+						{
+							{"Level0", {0.22400001, 0.87407398}, 1},
+							{"Level0", {0.18000001, 0.87407398}, 1}
+						};
+					};
+					class VALP2_1_40
+					{
+						type = "text";
+						source = "static";
+						text = "-40";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, 0.83807403}, 1};
+						right[] = {"Level0", {0.23999999, 0.83807403}, 1};
+						down[] = {"Level0", {0.2, 0.87007397}, 1};
+					};
+					class Level2M50: Level00
+					{
+						type = "line";
+						linetype = 0;
+						points[] =
+						{
+							{"Level0", {0.22400001, -1.09259}, 1},
+							{"Level0", {0.18000001, -1.09259}, 1}
+						};
+					};
+					class VALM2_1_50
+					{
+						type = "text";
+						source = "static";
+						text = "50";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, -1.12859}, 1};
+						right[] = {"Level0", {0.23999999, -1.12859}, 1};
+						down[] = {"Level0", {0.2, -1.09659}, 1};
+					};
+					class Level2P50: Level00
+					{
+						type = "line";
+						linetype = 2;
+						points[] =
+						{
+							{"Level0", {0.22400001, 1.09259}, 1},
+							{"Level0", {0.18000001, 1.09259}, 1}
+						};
+					};
+					class VALP2_1_50
+					{
+						type = "text";
+						source = "static";
+						text = "-50";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, 1.05659}, 1};
+						right[] = {"Level0", {0.23999999, 1.05659}, 1};
+						down[] = {"Level0", {0.2, 1.08859}, 1};
+					};
+					class Level2M60: Level00
+					{
+						type = "line";
+						linetype = 0;
+						points[] =
+						{
+							{"Level0", {0.22400001, -1.31111}, 1},
+							{"Level0", {0.18000001, -1.31111}, 1}
+						};
+					};
+					class VALM2_1_60
+					{
+						type = "text";
+						source = "static";
+						text = "60";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, -1.34711}, 1};
+						right[] = {"Level0", {0.23999999, -1.34711}, 1};
+						down[] = {"Level0", {0.2, -1.31511}, 1};
+					};
+					class Level2P60: Level00
+					{
+						type = "line";
+						linetype = 2;
+						points[] =
+						{
+							{"Level0", {0.22400001, 1.31111}, 1},
+							{"Level0", {0.18000001, 1.31111}, 1}
+						};
+					};
+					class VALP2_1_60
+					{
+						type = "text";
+						source = "static";
+						text = "-60";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, 1.27511}, 1};
+						right[] = {"Level0", {0.23999999, 1.27511}, 1};
+						down[] = {"Level0", {0.2, 1.30711}, 1};
+					};
+					class Level2M70: Level00
+					{
+						type = "line";
+						linetype = 0;
+						points[] =
+						{
+							{"Level0", {0.22400001, -1.5296299}, 1},
+							{"Level0", {0.18000001, -1.5296299}, 1}
+						};
+					};
+					class VALM2_1_70
+					{
+						type = "text";
+						source = "static";
+						text = "70";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, -1.56563}, 1};
+						right[] = {"Level0", {0.23999999, -1.56563}, 1};
+						down[] = {"Level0", {0.2, -1.53363}, 1};
+					};
+					class Level2P70: Level00
+					{
+						type = "line";
+						linetype = 2;
+						points[] =
+						{
+							{"Level0", {0.22400001, 1.5296299}, 1},
+							{"Level0", {0.18000001, 1.5296299}, 1}
+						};
+					};
+					class VALP2_1_70
+					{
+						type = "text";
+						source = "static";
+						text = "-70";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, 1.4936301}, 1};
+						right[] = {"Level0", {0.23999999, 1.4936301}, 1};
+						down[] = {"Level0", {0.2, 1.52563}, 1};
+					};
+					class Level2M80: Level00
+					{
+						type = "line";
+						linetype = 0;
+						points[] =
+						{
+							{"Level0", {0.22400001, -1.74815}, 1},
+							{"Level0", {0.18000001, -1.74815}, 1}
+						};
+					};
+					class VALM2_1_80
+					{
+						type = "text";
+						source = "static";
+						text = "80";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, -1.78415}, 1};
+						right[] = {"Level0", {0.23999999, -1.78415}, 1};
+						down[] = {"Level0", {0.2, -1.7521501}, 1};
+					};
+					class Level2P80: Level00
+					{
+						type = "line";
+						linetype = 2;
+						points[] =
+						{
+							{"Level0", {0.22400001, 1.74815}, 1},
+							{"Level0", {0.18000001, 1.74815}, 1}
+						};
+					};
+					class VALP2_1_80
+					{
+						type = "text";
+						source = "static";
+						text = "-80";
+						align = "center";
+						scale = 1;
+						sourcescale = 1;
+						pos[] = {"Level0", {0.2, 1.71215}, 1};
+						right[] = {"Level0", {0.23999999, 1.71215}, 1};
+						down[] = {"Level0", {0.2, 1.74415}, 1};
+					};
+				};
+				class BankDetailed
+				{
+					condition = "1-(bomb+mgun+atmissile+aamissile+rocket+missilelocked + missilelocking+activeSensorsOn)";
+					class Level00
+					{
+						type = "line";
+						width = 5;
+						points[] =
+						{
+							{"PlaneOrientation", {-0.144889, 0.039492201}, 1},
+							{"PlaneOrientation", {-0.164207, 0.044757899}, 1},
+							{},
+							{"PlaneOrientation", {-0.129904, 0.076293103}, 1},
+							{"PlaneOrientation", {-0.164545, 0.096637897}, 1},
+							{},
+							{"PlaneOrientation", {-0.106066, 0.107895}, 1},
+							{"PlaneOrientation", {-0.120208, 0.122281}, 1},
+							{},
+							{"PlaneOrientation", {-0.075000003, 0.132144}, 1},
+							{"PlaneOrientation", {-0.094999999, 0.167382}, 1},
+							{},
+							{"PlaneOrientation", {0.144889, 0.039492201}, 1},
+							{"PlaneOrientation", {0.164207, 0.044757798}, 1},
+							{},
+							{"PlaneOrientation", {0.129904, 0.076293103}, 1},
+							{"PlaneOrientation", {0.164545, 0.096637897}, 1},
+							{},
+							{"PlaneOrientation", {0.106066, 0.107895}, 1},
+							{"PlaneOrientation", {0.120208, 0.122281}, 1},
+							{},
+							{"PlaneOrientation", {0.075000003, 0.132144}, 1},
+							{"PlaneOrientation", {0.094999999, 0.167382}, 1},
+							{}
+						};
+					};
+				};
+			};
+			class PlaneOrientationCrosshair
 			{
 				type = "line";
 				width = 3;
 				points[] =
 				{
-					{"Boresight", {-0.03, 0}, 1},
-					{"Boresight", {-0.01, 0}, 1},
+					{"HorizonBankInverted", {-0.1375, 0}, 1},
+					{"HorizonBankInverted", {-0.041666701, 0}, 1},
 					{},
-					{"Boresight", {0.01, 0}, 1},
-					{"Boresight", {0.03, 0}, 1},
+					{"HorizonBankInverted", {-0.083333299, 0}, 1},
+					{"HorizonBankInverted", {-0.083333299, -0.025}, 1},
 					{},
-					{"Boresight", {0, 0.01}, 1},
-					{"Boresight", {0, 0.03}, 1}
+					{"HorizonBankInverted", {0.041666701, 0}, 1},
+					{"HorizonBankInverted", {0.1375, 0}, 1},
+					{},
+					{"HorizonBankInverted", {0.083333299, 0}, 1},
+					{"HorizonBankInverted", {0.083333299, -0.025}, 1},
+					{},
+					{"HorizonBankInverted", {-0, 0.033333302}, 1},
+					{"HorizonBankInverted", {-0, 0.075000003}, 1},
+					{},
+					{"PlaneOrientation", {-0.17083301, 0}, 1},
+					{"PlaneOrientation", {-0.145833, 0}, 1},
+					{},
+					{"PlaneOrientation", {0.145833, 0}, 1},
+					{"PlaneOrientation", {0.17083301, 0}, 1},
+					{}
 				};
 			};
-			class FlightPath
+			class GunCross
+			{
+				condition = "1-mgun*impactDistance*(altitudeAGL>=5)";
+				class Cross
+				{
+					type = "line";
+					width = 3;
+					points[] =
+					{
+						{"PlaneOrientation", {0, -0.029999999}, 1},
+						{"PlaneOrientation", {0, -0.0099999998}, 1},
+						{},
+						{"PlaneOrientation", {0, 0.029999999}, 1},
+						{"PlaneOrientation", {0, 0.0099999998}, 1},
+						{},
+						{"PlaneOrientation", {-0.029999999, 0}, 1},
+						{"PlaneOrientation", {-0.0099999998, 0}, 1},
+						{},
+						{"PlaneOrientation", {0.029999999, 0}, 1},
+						{"PlaneOrientation", {0.0099999998, 0}, 1},
+						{}
+					};
+				};
+			};
+			class MissileLocked
+			{
+				condition = "missilelocked";
+				class LaunchReady
+				{
+					type = "text";
+					source = "static";
+					text = "ПР";
+					align = "center";
+					scale = 1;
+					pos[] = {{0.5, "0.49+0.19"}, 1};
+					right[] = {{0.57999998, "0.49+0.19"}, 1};
+					down[] = {{0.5, 0.75}, 1};
+				};
+			};
+			class MissileLocking
+			{
+				condition = "missilelocking";
+				blinkingpattern[] = {0.2, 0.5};
+				blinkingstartson = 1;
+				class LaunchReady
+				{
+					type = "text";
+					source = "static";
+					text = "ПР";
+					align = "center";
+					scale = 1;
+					pos[] = {{0.5, "0.49+0.19"}, 1};
+					right[] = {{0.57999998, "0.49+0.19"}, 1};
+					down[] = {{0.5, 0.75}, 1};
+				};
+			};
+			class SpeedNumber0
+			{
+				type = "text";
+				source = "static";
+				text = "0";
+				align = "left";
+				scale = 1;
+				pos[] = {{0.31, "0.09+0.19"}, 1};
+				right[] = {{0.375, "0.09+0.19"}, 1};
+				down[] = {{0.31, 0.34999999}, 1};
+			};
+			class SpeedNumber: SpeedNumber0
+			{
+				source = "speed";
+				sourcescale = 0.36000001;
+				pos[] = {{0.27500001, "0.09+0.19"}, 1};
+				right[] = {{0.34, "0.09+0.19"}, 1};
+				down[] = {{0.27500001, 0.34999999}, 1};
+			};
+			class AccelerationLine
 			{
 				type = "line";
 				width = 4;
 				points[] =
 				{
-					{"Velocity", 1, "Limit", 1, {0, -0.01762}, 1},
-					{"Velocity", 1, "Limit", 1, {0.011, -0.01526}, 1},
-					{"Velocity", 1, "Limit", 1, {0.01905, -0.00881}, 1},
-					{"Velocity", 1, "Limit", 1, {0.022, 0}, 1},
-					{"Velocity", 1, "Limit", 1, {0.01905, 0.00881}, 1},
-					{"Velocity", 1, "Limit", 1, {0.011, 0.01526}, 1},
-					{"Velocity", 1, "Limit", 1, {0, 0.01762}, 1},
-					{"Velocity", 1, "Limit", 1, {-0.011, 0.01526}, 1},
-					{"Velocity", 1, "Limit", 1, {-0.01905, 0.00881}, 1},
-					{"Velocity", 1, "Limit", 1, {-0.022, 0}, 1},
-					{"Velocity", 1, "Limit", 1, {-0.01905, -0.00881}, 1},
-					{"Velocity", 1, "Limit", 1, {-0.011, -0.01526}, 1},
-					{"Velocity", 1, "Limit", 1, {0, -0.01762}, 1},
-					{},
-					{"Velocity", 1, "Limit", 1, {-0.06, 0}, 1},
-					{"Velocity", 1, "Limit", 1, {-0.022, 0}, 1},
-					{},
-					{"Velocity", 1, "Limit", 1, {0.022, 0}, 1},
-					{"Velocity", 1, "Limit", 1, {0.06, 0}, 1},
-					{},
-					{"Velocity", 1, "Limit", 1, {0, -0.03605}, 1},
-					{"Velocity", 1, "Limit", 1, {0, -0.01762}, 1}
+					{{0.22, 0.34999999}, 1},
+					{{0.28999999, 0.34999999}, 1}
 				};
 			};
-			class Horizon
+			class Acceleration0Group
 			{
-				clipTL[] = {0, 0.17};
-				clipBR[] = {1, 0.8};
-				class Dimmed
+				condition = "1-abs(gmeterZ)";
+				class Acceleration
 				{
-					class Level0
+					type = "line";
+					width = 2;
+					points[] =
 					{
-						type = "line";
-						width = 3;
-						points[] =
-						{
-							{"Level0", {-0.3, 0}, 1},
-							{"Level0", {-0.08, 0}, 1},
-							{},
-							{"Level0", {0.08, 0}, 1},
-							{"Level0", {0.3, 0}, 1}
-						};
-					};
-					class LevelP5
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP5", {-0.2, 0.03}, 1},
-							{"LevelP5", {-0.2, 0}, 1},
-							{"LevelP5", {-0.08, 0}, 1},
-							{},
-							{"LevelP5", {0.2, 0.03}, 1},
-							{"LevelP5", {0.2, 0}, 1},
-							{"LevelP5", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP5
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "5";
-						pos[] = {"LevelP5", {0.21, -0.02}, 1};
-						right[] = {"LevelP5", {0.254, -0.02}, 1};
-						down[] = {"LevelP5", {0.21, 0.02}, 1};
-					};
-					class LevelM5
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM5", {-0.2, -0.03}, 1},
-							{"LevelM5", {-0.2, 0}, 1},
-							{"LevelM5", {-0.16, 0}, 1},
-							{},
-							{"LevelM5", {-0.14, 0}, 1},
-							{"LevelM5", {-0.11, 0}, 1},
-							{},
-							{"LevelM5", {-0.1, 0}, 1},
-							{"LevelM5", {-0.08, 0}, 1},
-							{},
-							{"LevelM5", {0.2, -0.03}, 1},
-							{"LevelM5", {0.2, 0}, 1},
-							{"LevelM5", {0.16, 0}, 1},
-							{},
-							{"LevelM5", {0.14, 0}, 1},
-							{"LevelM5", {0.11, 0}, 1},
-							{},
-							{"LevelM5", {0.1, 0}, 1},
-							{"LevelM5", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM5
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "5";
-						pos[] = {"LevelM5", {0.21, -0.02}, 1};
-						right[] = {"LevelM5", {0.254, -0.02}, 1};
-						down[] = {"LevelM5", {0.21, 0.02}, 1};
-					};
-					class LevelP10
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP10", {-0.2, 0.03}, 1},
-							{"LevelP10", {-0.2, 0}, 1},
-							{"LevelP10", {-0.08, 0}, 1},
-							{},
-							{"LevelP10", {0.2, 0.03}, 1},
-							{"LevelP10", {0.2, 0}, 1},
-							{"LevelP10", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP10
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "10";
-						pos[] = {"LevelP10", {0.21, -0.02}, 1};
-						right[] = {"LevelP10", {0.254, -0.02}, 1};
-						down[] = {"LevelP10", {0.21, 0.02}, 1};
-					};
-					class LevelM10
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM10", {-0.2, -0.03}, 1},
-							{"LevelM10", {-0.2, 0}, 1},
-							{"LevelM10", {-0.16, 0}, 1},
-							{},
-							{"LevelM10", {-0.14, 0}, 1},
-							{"LevelM10", {-0.11, 0}, 1},
-							{},
-							{"LevelM10", {-0.1, 0}, 1},
-							{"LevelM10", {-0.08, 0}, 1},
-							{},
-							{"LevelM10", {0.2, -0.03}, 1},
-							{"LevelM10", {0.2, 0}, 1},
-							{"LevelM10", {0.16, 0}, 1},
-							{},
-							{"LevelM10", {0.14, 0}, 1},
-							{"LevelM10", {0.11, 0}, 1},
-							{},
-							{"LevelM10", {0.1, 0}, 1},
-							{"LevelM10", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM10
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "10";
-						pos[] = {"LevelM10", {0.21, -0.02}, 1};
-						right[] = {"LevelM10", {0.254, -0.02}, 1};
-						down[] = {"LevelM10", {0.21, 0.02}, 1};
-					};
-					class LevelP15
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP15", {-0.2, 0.03}, 1},
-							{"LevelP15", {-0.2, 0}, 1},
-							{"LevelP15", {-0.08, 0}, 1},
-							{},
-							{"LevelP15", {0.2, 0.03}, 1},
-							{"LevelP15", {0.2, 0}, 1},
-							{"LevelP15", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP15
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "15";
-						pos[] = {"LevelP15", {0.21, -0.02}, 1};
-						right[] = {"LevelP15", {0.254, -0.02}, 1};
-						down[] = {"LevelP15", {0.21, 0.02}, 1};
-					};
-					class LevelM15
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM15", {-0.2, -0.03}, 1},
-							{"LevelM15", {-0.2, 0}, 1},
-							{"LevelM15", {-0.16, 0}, 1},
-							{},
-							{"LevelM15", {-0.14, 0}, 1},
-							{"LevelM15", {-0.11, 0}, 1},
-							{},
-							{"LevelM15", {-0.1, 0}, 1},
-							{"LevelM15", {-0.08, 0}, 1},
-							{},
-							{"LevelM15", {0.2, -0.03}, 1},
-							{"LevelM15", {0.2, 0}, 1},
-							{"LevelM15", {0.16, 0}, 1},
-							{},
-							{"LevelM15", {0.14, 0}, 1},
-							{"LevelM15", {0.11, 0}, 1},
-							{},
-							{"LevelM15", {0.1, 0}, 1},
-							{"LevelM15", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM15
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "15";
-						pos[] = {"LevelM15", {0.21, -0.02}, 1};
-						right[] = {"LevelM15", {0.254, -0.02}, 1};
-						down[] = {"LevelM15", {0.21, 0.02}, 1};
-					};
-					class LevelP20
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP20", {-0.2, 0.03}, 1},
-							{"LevelP20", {-0.2, 0}, 1},
-							{"LevelP20", {-0.08, 0}, 1},
-							{},
-							{"LevelP20", {0.2, 0.03}, 1},
-							{"LevelP20", {0.2, 0}, 1},
-							{"LevelP20", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP20
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "20";
-						pos[] = {"LevelP20", {0.21, -0.02}, 1};
-						right[] = {"LevelP20", {0.254, -0.02}, 1};
-						down[] = {"LevelP20", {0.21, 0.02}, 1};
-					};
-					class LevelM20
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM20", {-0.2, -0.03}, 1},
-							{"LevelM20", {-0.2, 0}, 1},
-							{"LevelM20", {-0.16, 0}, 1},
-							{},
-							{"LevelM20", {-0.14, 0}, 1},
-							{"LevelM20", {-0.11, 0}, 1},
-							{},
-							{"LevelM20", {-0.1, 0}, 1},
-							{"LevelM20", {-0.08, 0}, 1},
-							{},
-							{"LevelM20", {0.2, -0.03}, 1},
-							{"LevelM20", {0.2, 0}, 1},
-							{"LevelM20", {0.16, 0}, 1},
-							{},
-							{"LevelM20", {0.14, 0}, 1},
-							{"LevelM20", {0.11, 0}, 1},
-							{},
-							{"LevelM20", {0.1, 0}, 1},
-							{"LevelM20", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM20
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "20";
-						pos[] = {"LevelM20", {0.21, -0.02}, 1};
-						right[] = {"LevelM20", {0.254, -0.02}, 1};
-						down[] = {"LevelM20", {0.21, 0.02}, 1};
-					};
-					class LevelP25
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP25", {-0.2, 0.03}, 1},
-							{"LevelP25", {-0.2, 0}, 1},
-							{"LevelP25", {-0.08, 0}, 1},
-							{},
-							{"LevelP25", {0.2, 0.03}, 1},
-							{"LevelP25", {0.2, 0}, 1},
-							{"LevelP25", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP25
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "25";
-						pos[] = {"LevelP25", {0.21, -0.02}, 1};
-						right[] = {"LevelP25", {0.254, -0.02}, 1};
-						down[] = {"LevelP25", {0.21, 0.02}, 1};
-					};
-					class LevelM25
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM25", {-0.2, -0.03}, 1},
-							{"LevelM25", {-0.2, 0}, 1},
-							{"LevelM25", {-0.16, 0}, 1},
-							{},
-							{"LevelM25", {-0.14, 0}, 1},
-							{"LevelM25", {-0.11, 0}, 1},
-							{},
-							{"LevelM25", {-0.1, 0}, 1},
-							{"LevelM25", {-0.08, 0}, 1},
-							{},
-							{"LevelM25", {0.2, -0.03}, 1},
-							{"LevelM25", {0.2, 0}, 1},
-							{"LevelM25", {0.16, 0}, 1},
-							{},
-							{"LevelM25", {0.14, 0}, 1},
-							{"LevelM25", {0.11, 0}, 1},
-							{},
-							{"LevelM25", {0.1, 0}, 1},
-							{"LevelM25", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM25
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "25";
-						pos[] = {"LevelM25", {0.21, -0.02}, 1};
-						right[] = {"LevelM25", {0.254, -0.02}, 1};
-						down[] = {"LevelM25", {0.21, 0.02}, 1};
-					};
-					class LevelP30
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP30", {-0.2, 0.03}, 1},
-							{"LevelP30", {-0.2, 0}, 1},
-							{"LevelP30", {-0.08, 0}, 1},
-							{},
-							{"LevelP30", {0.2, 0.03}, 1},
-							{"LevelP30", {0.2, 0}, 1},
-							{"LevelP30", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP30
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "30";
-						pos[] = {"LevelP30", {0.21, -0.02}, 1};
-						right[] = {"LevelP30", {0.254, -0.02}, 1};
-						down[] = {"LevelP30", {0.21, 0.02}, 1};
-					};
-					class LevelM30
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM30", {-0.2, -0.03}, 1},
-							{"LevelM30", {-0.2, 0}, 1},
-							{"LevelM30", {-0.16, 0}, 1},
-							{},
-							{"LevelM30", {-0.14, 0}, 1},
-							{"LevelM30", {-0.11, 0}, 1},
-							{},
-							{"LevelM30", {-0.1, 0}, 1},
-							{"LevelM30", {-0.08, 0}, 1},
-							{},
-							{"LevelM30", {0.2, -0.03}, 1},
-							{"LevelM30", {0.2, 0}, 1},
-							{"LevelM30", {0.16, 0}, 1},
-							{},
-							{"LevelM30", {0.14, 0}, 1},
-							{"LevelM30", {0.11, 0}, 1},
-							{},
-							{"LevelM30", {0.1, 0}, 1},
-							{"LevelM30", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM30
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "30";
-						pos[] = {"LevelM30", {0.21, -0.02}, 1};
-						right[] = {"LevelM30", {0.254, -0.02}, 1};
-						down[] = {"LevelM30", {0.21, 0.02}, 1};
-					};
-					class LevelP40
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP40", {-0.2, 0.03}, 1},
-							{"LevelP40", {-0.2, 0}, 1},
-							{"LevelP40", {-0.08, 0}, 1},
-							{},
-							{"LevelP40", {0.2, 0.03}, 1},
-							{"LevelP40", {0.2, 0}, 1},
-							{"LevelP40", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP40
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "40";
-						pos[] = {"LevelP40", {0.21, -0.02}, 1};
-						right[] = {"LevelP40", {0.254, -0.02}, 1};
-						down[] = {"LevelP40", {0.21, 0.02}, 1};
-					};
-					class LevelM40
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM40", {-0.2, -0.03}, 1},
-							{"LevelM40", {-0.2, 0}, 1},
-							{"LevelM40", {-0.16, 0}, 1},
-							{},
-							{"LevelM40", {-0.14, 0}, 1},
-							{"LevelM40", {-0.11, 0}, 1},
-							{},
-							{"LevelM40", {-0.1, 0}, 1},
-							{"LevelM40", {-0.08, 0}, 1},
-							{},
-							{"LevelM40", {0.2, -0.03}, 1},
-							{"LevelM40", {0.2, 0}, 1},
-							{"LevelM40", {0.16, 0}, 1},
-							{},
-							{"LevelM40", {0.14, 0}, 1},
-							{"LevelM40", {0.11, 0}, 1},
-							{},
-							{"LevelM40", {0.1, 0}, 1},
-							{"LevelM40", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM40
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "40";
-						pos[] = {"LevelM40", {0.21, -0.02}, 1};
-						right[] = {"LevelM40", {0.254, -0.02}, 1};
-						down[] = {"LevelM40", {0.21, 0.02}, 1};
-					};
-					class LevelP50
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP50", {-0.2, 0.03}, 1},
-							{"LevelP50", {-0.2, 0}, 1},
-							{"LevelP50", {-0.08, 0}, 1},
-							{},
-							{"LevelP50", {0.2, 0.03}, 1},
-							{"LevelP50", {0.2, 0}, 1},
-							{"LevelP50", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP50
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "50";
-						pos[] = {"LevelP50", {0.21, -0.02}, 1};
-						right[] = {"LevelP50", {0.254, -0.02}, 1};
-						down[] = {"LevelP50", {0.21, 0.02}, 1};
-					};
-					class LevelM50
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM50", {-0.2, -0.03}, 1},
-							{"LevelM50", {-0.2, 0}, 1},
-							{"LevelM50", {-0.16, 0}, 1},
-							{},
-							{"LevelM50", {-0.14, 0}, 1},
-							{"LevelM50", {-0.11, 0}, 1},
-							{},
-							{"LevelM50", {-0.1, 0}, 1},
-							{"LevelM50", {-0.08, 0}, 1},
-							{},
-							{"LevelM50", {0.2, -0.03}, 1},
-							{"LevelM50", {0.2, 0}, 1},
-							{"LevelM50", {0.16, 0}, 1},
-							{},
-							{"LevelM50", {0.14, 0}, 1},
-							{"LevelM50", {0.11, 0}, 1},
-							{},
-							{"LevelM50", {0.1, 0}, 1},
-							{"LevelM50", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM50
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "50";
-						pos[] = {"LevelM50", {0.21, -0.02}, 1};
-						right[] = {"LevelM50", {0.254, -0.02}, 1};
-						down[] = {"LevelM50", {0.21, 0.02}, 1};
-					};
-					class LevelP60
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP60", {-0.2, 0.03}, 1},
-							{"LevelP60", {-0.2, 0}, 1},
-							{"LevelP60", {-0.08, 0}, 1},
-							{},
-							{"LevelP60", {0.2, 0.03}, 1},
-							{"LevelP60", {0.2, 0}, 1},
-							{"LevelP60", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP60
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "60";
-						pos[] = {"LevelP60", {0.21, -0.02}, 1};
-						right[] = {"LevelP60", {0.254, -0.02}, 1};
-						down[] = {"LevelP60", {0.21, 0.02}, 1};
-					};
-					class LevelM60
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM60", {-0.2, -0.03}, 1},
-							{"LevelM60", {-0.2, 0}, 1},
-							{"LevelM60", {-0.16, 0}, 1},
-							{},
-							{"LevelM60", {-0.14, 0}, 1},
-							{"LevelM60", {-0.11, 0}, 1},
-							{},
-							{"LevelM60", {-0.1, 0}, 1},
-							{"LevelM60", {-0.08, 0}, 1},
-							{},
-							{"LevelM60", {0.2, -0.03}, 1},
-							{"LevelM60", {0.2, 0}, 1},
-							{"LevelM60", {0.16, 0}, 1},
-							{},
-							{"LevelM60", {0.14, 0}, 1},
-							{"LevelM60", {0.11, 0}, 1},
-							{},
-							{"LevelM60", {0.1, 0}, 1},
-							{"LevelM60", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM60
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "60";
-						pos[] = {"LevelM60", {0.21, -0.02}, 1};
-						right[] = {"LevelM60", {0.254, -0.02}, 1};
-						down[] = {"LevelM60", {0.21, 0.02}, 1};
-					};
-					class LevelP70
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP70", {-0.2, 0.03}, 1},
-							{"LevelP70", {-0.2, 0}, 1},
-							{"LevelP70", {-0.08, 0}, 1},
-							{},
-							{"LevelP70", {0.2, 0.03}, 1},
-							{"LevelP70", {0.2, 0}, 1},
-							{"LevelP70", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP70
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "70";
-						pos[] = {"LevelP70", {0.21, -0.02}, 1};
-						right[] = {"LevelP70", {0.254, -0.02}, 1};
-						down[] = {"LevelP70", {0.21, 0.02}, 1};
-					};
-					class LevelM70
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM70", {-0.2, -0.03}, 1},
-							{"LevelM70", {-0.2, 0}, 1},
-							{"LevelM70", {-0.16, 0}, 1},
-							{},
-							{"LevelM70", {-0.14, 0}, 1},
-							{"LevelM70", {-0.11, 0}, 1},
-							{},
-							{"LevelM70", {-0.1, 0}, 1},
-							{"LevelM70", {-0.08, 0}, 1},
-							{},
-							{"LevelM70", {0.2, -0.03}, 1},
-							{"LevelM70", {0.2, 0}, 1},
-							{"LevelM70", {0.16, 0}, 1},
-							{},
-							{"LevelM70", {0.14, 0}, 1},
-							{"LevelM70", {0.11, 0}, 1},
-							{},
-							{"LevelM70", {0.1, 0}, 1},
-							{"LevelM70", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM70
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "70";
-						pos[] = {"LevelM70", {0.21, -0.02}, 1};
-						right[] = {"LevelM70", {0.254, -0.02}, 1};
-						down[] = {"LevelM70", {0.21, 0.02}, 1};
-					};
-					class LevelP80
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP80", {-0.2, 0.03}, 1},
-							{"LevelP80", {-0.2, 0}, 1},
-							{"LevelP80", {-0.08, 0}, 1},
-							{},
-							{"LevelP80", {0.2, 0.03}, 1},
-							{"LevelP80", {0.2, 0}, 1},
-							{"LevelP80", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP80
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "80";
-						pos[] = {"LevelP80", {0.21, -0.02}, 1};
-						right[] = {"LevelP80", {0.254, -0.02}, 1};
-						down[] = {"LevelP80", {0.21, 0.02}, 1};
-					};
-					class LevelM80
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM80", {-0.2, -0.03}, 1},
-							{"LevelM80", {-0.2, 0}, 1},
-							{"LevelM80", {-0.16, 0}, 1},
-							{},
-							{"LevelM80", {-0.14, 0}, 1},
-							{"LevelM80", {-0.11, 0}, 1},
-							{},
-							{"LevelM80", {-0.1, 0}, 1},
-							{"LevelM80", {-0.08, 0}, 1},
-							{},
-							{"LevelM80", {0.2, -0.03}, 1},
-							{"LevelM80", {0.2, 0}, 1},
-							{"LevelM80", {0.16, 0}, 1},
-							{},
-							{"LevelM80", {0.14, 0}, 1},
-							{"LevelM80", {0.11, 0}, 1},
-							{},
-							{"LevelM80", {0.1, 0}, 1},
-							{"LevelM80", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM80
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "80";
-						pos[] = {"LevelM80", {0.21, -0.02}, 1};
-						right[] = {"LevelM80", {0.254, -0.02}, 1};
-						down[] = {"LevelM80", {0.21, 0.02}, 1};
-					};
-					class LevelP90
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelP90", {-0.2, 0.03}, 1},
-							{"LevelP90", {-0.2, 0}, 1},
-							{"LevelP90", {-0.08, 0}, 1},
-							{},
-							{"LevelP90", {0.2, 0.03}, 1},
-							{"LevelP90", {0.2, 0}, 1},
-							{"LevelP90", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelP90
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "90";
-						pos[] = {"LevelP90", {0.21, -0.02}, 1};
-						right[] = {"LevelP90", {0.254, -0.02}, 1};
-						down[] = {"LevelP90", {0.21, 0.02}, 1};
-					};
-					class LevelM90
-					{
-						type = "line";
-						width = 2;
-						points[] =
-						{
-							{"LevelM90", {-0.2, -0.03}, 1},
-							{"LevelM90", {-0.2, 0}, 1},
-							{"LevelM90", {-0.16, 0}, 1},
-							{},
-							{"LevelM90", {-0.14, 0}, 1},
-							{"LevelM90", {-0.11, 0}, 1},
-							{},
-							{"LevelM90", {-0.1, 0}, 1},
-							{"LevelM90", {-0.08, 0}, 1},
-							{},
-							{"LevelM90", {0.2, -0.03}, 1},
-							{"LevelM90", {0.2, 0}, 1},
-							{"LevelM90", {0.16, 0}, 1},
-							{},
-							{"LevelM90", {0.14, 0}, 1},
-							{"LevelM90", {0.11, 0}, 1},
-							{},
-							{"LevelM90", {0.1, 0}, 1},
-							{"LevelM90", {0.08, 0}, 1}
-						};
-					};
-					class ValLevelM90
-					{
-						type = "text";
-						source = "static";
-						align = "right";
-						scale = 1;
-						sourceScale = 1;
-						text = "90";
-						pos[] = {"LevelM90", {0.21, -0.02}, 1};
-						right[] = {"LevelM90", {0.254, -0.02}, 1};
-						down[] = {"LevelM90", {0.21, 0.02}, 1};
+						{{0.249, 0.36199999}, 1},
+						{{0.255, 0.34999999}, 1},
+						{{0.26100001, 0.36199999}, 1},
+						{{0.249, 0.36199999}, 1}
 					};
 				};
 			};
-			class Speed
+			class AccelerationPlusGroup
 			{
-				type = "text";
-				source = "speed";
-				align = "right";
-				scale = 1;
-				sourceScale = 3.6;
-				pos[] = {{0.02, 0.17}, 1};
-				right[] = {{0.0805, 0.17}, 1};
-				down[] = {{0.02, 0.225}, 1};
+				condition = "gmeterZ>=0.5";
+				class Acceleration
+				{
+					type = "line";
+					width = 2;
+					points[] =
+					{
+						{{0.27900001, 0.36199999}, 1},
+						{{0.285, 0.34999999}, 1},
+						{{0.29100001, 0.36199999}, 1},
+						{{0.27900001, 0.36199999}, 1}
+					};
+				};
 			};
-			class MachText
+			class AccelerationMinusGroup
+			{
+				condition = "gmeterZ<=-0.5";
+				class Acceleration
+				{
+					type = "line";
+					width = 2;
+					points[] =
+					{
+						{{0.219, 0.36199999}, 1},
+						{{0.22499999, 0.34999999}, 1},
+						{{0.23100001, 0.36199999}, 1},
+						{{0.219, 0.36199999}, 1}
+					};
+				};
+			};
+			class AltitudeNumber0
 			{
 				type = "text";
 				source = "static";
-				align = "right";
+				text = "0";
+				align = "left";
 				scale = 1;
-				sourceScale = 1;
-				text = "М";
-				pos[] = {{0.02, 0.235}, 1};
-				right[] = {{0.0695, 0.235}, 1};
-				down[] = {{0.02, 0.28}, 1};
+				pos[] = {{0.81999999, "0.09+0.19"}, 1};
+				right[] = {{0.88499999, "0.09+0.19"}, 1};
+				down[] = {{0.81999999, 0.34999999}, 1};
 			};
-			class Mach
+			class AltitudeNumber: AltitudeNumber0
 			{
-				type = "text";
-				source = "speed";
-				align = "right";
-				scale = 1;
-				sourceScale = 0.00294;
-				sourceLength = 1;
-				sourcePrecision = 2;
-				pos[] = {{0.08, 0.235}, 1};
-				right[] = {{0.1295, 0.235}, 1};
-				down[] = {{0.08, 0.28}, 1};
-			};
-			class Altitude
-			{
-				type = "text";
 				source = "altitudeASL";
-				align = "left";
-				scale = 1;
-				sourceScale = 1;
-				pos[] = {{0.98, 0.17}, 1};
-				right[] = {{1.0405, 0.17}, 1};
-				down[] = {{0.98, 0.225}, 1};
+				sourcescale = 0.1;
+				sourcelength = 1;
+				pos[] = {{0.78500003, "0.09+0.19"}, 1};
+				right[] = {{0.85000002, "0.09+0.19"}, 1};
+				down[] = {{0.78500003, 0.34999999}, 1};
 			};
-			class RadarAlt
+			class RadarOnGroup
 			{
-				type = "text";
-				source = "altitudeAGL";
-				align = "left";
-				scale = 1;
-				sourceScale = 1;
-				pos[] = {{0.92, 0.235}, 1};
-				right[] = {{0.9695, 0.235}, 1};
-				down[] = {{0.92, 0.28}, 1};
-			};
-			class RadarAltText
-			{
-				type = "text";
-				source = "static";
-				align = "left";
-				scale = 1;
-				sourceScale = 1;
-				text = "Р";
-				pos[] = {{0.98, 0.235}, 1};
-				right[] = {{1.0295, 0.235}, 1};
-				down[] = {{0.98, 0.28}, 1};
-			};
-			class Climb
-			{
-				type = "text";
-				source = "vspeed";
-				align = "left";
-				scale = 1;
-				sourceScale = 1;
-				pos[] = {{0.98, 0.29}, 1};
-				right[] = {{1.0295, 0.29}, 1};
-				down[] = {{0.98, 0.335}, 1};
-			};
-			class GText
-			{
-				type = "text";
-				source = "static";
-				align = "right";
-				scale = 1;
-				sourceScale = 1;
-				text = "П";
-				pos[] = {{0.02, 0.29}, 1};
-				right[] = {{0.0695, 0.29}, 1};
-				down[] = {{0.02, 0.335}, 1};
-			};
-			class G
-			{
-				type = "text";
-				source = "gmeter";
-				align = "right";
-				scale = 1;
-				sourceScale = 1;
-				sourceLength = 1;
-				sourcePrecision = 1;
-				pos[] = {{0.08, 0.29}, 1};
-				right[] = {{0.1295, 0.29}, 1};
-				down[] = {{0.08, 0.335}, 1};
-			};
-			class HeadingScale
-			{
-				type = "scale";
-				horizontal = 1;
-				source = "heading";
-				sourceScale = 0.1;
-				width = 3;
-				NeverEatSeaWeed = 1;
-				top = 0.25;
-				center = 0.5;
-				bottom = 0.75;
-				lineXleft = 0.925;
-				lineYright = 0.915;
-				lineXleftMajor = 0.925;
-				lineYrightMajor = 0.905;
-				majorLineEach = 2;
-				numberEach = 2;
-				step = 0.5;
-				stepSize = 0.0431;
-				align = "center";
-				scale = 1;
-				pos[] = {0.25, 0.93};
-				right[] = {0.3, 0.93};
-				down[] = {0.25, 0.975};
-			};
-			class HeadingMark
-			{
-				type = "line";
-				width = 3;
-				points[] =
-				{
-					{{0.485, 0.885}, 1},
-					{{0.5, 0.9}, 1},
-					{{0.515, 0.885}, 1}
-				};
-			};
-			class GunGroup
-			{
-				type = "group";
-				condition = "mgun";
-				class GunName
+				condition = "activeSensorsOn";
+				class RadarText
 				{
 					type = "text";
 					source = "static";
-					align = "right";
+					text = "РЛ";
+					align = "left";
 					scale = 1;
-					sourceScale = 1;
-					text = "ГШ";
-					pos[] = {{0.02, 0.8}, 1};
-					right[] = {{0.07, 0.8}, 1};
-					down[] = {{0.02, 0.85}, 1};
+					pos[] = {{0.18000001, 0.44999999}, 1};
+					right[] = {{0.23, 0.44999999}, 1};
+					down[] = {{0.18000001, 0.5}, 1};
 				};
 			};
 			class PylonGroup
 			{
 				type = "group";
-				condition = "1-mgun";
+				condition = "bomb+mgun+atmissile+aamissile+rocket";
+				class Pylon1
+				{
+					condition = "1-pylonSelected1";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.2265, 0.78}, 1},
+							{{0.2565, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon1Selected
+				{
+					condition = "pylonSelected1";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.2265, 0.745}, 1},
+							{{0.2565, 0.745}, 1}
+						};
+					};
+				};
+				class Pylon3
+				{
+					condition = "1-pylonSelected3";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.2735, 0.78}, 1},
+							{{0.3035, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon3Selected
+				{
+					condition = "pylonSelected3";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.2735, 0.745}, 1},
+							{{0.3035, 0.745}, 1}
+						};
+					};
+				};
+				class Pylon5
+				{
+					condition = "1-pylonSelected5";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.3205, 0.78}, 1},
+							{{0.3505, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon5Selected
+				{
+					condition = "pylonSelected5";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.3205, 0.745}, 1},
+							{{0.3505, 0.745}, 1}
+						};
+					};
+				};
+				class Pylon7
+				{
+					condition = "1-pylonSelected7";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.3675, 0.78}, 1},
+							{{0.3975, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon7Selected
+				{
+					condition = "pylonSelected7";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.3675, 0.745}, 1},
+							{{0.3975, 0.745}, 1}
+						};
+					};
+				};
+				class Pylon9
+				{
+					condition = "1-pylonSelected9";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.4145, 0.78}, 1},
+							{{0.4445, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon9Selected
+				{
+					condition = "pylonSelected9";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.4145, 0.745}, 1},
+							{{0.4445, 0.745}, 1}
+						};
+					};
+				};
+				class Pylon11
+				{
+					condition = "1-pylonSelected11";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.4615, 0.78}, 1},
+							{{0.4915, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon11Selected
+				{
+					condition = "pylonSelected11";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.4615, 0.745}, 1},
+							{{0.4915, 0.745}, 1}
+						};
+					};
+				};
+				class Pylon12
+				{
+					condition = "1-pylonSelected12";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.5085, 0.78}, 1},
+							{{0.5385, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon12Selected
+				{
+					condition = "pylonSelected12";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.5085, 0.745}, 1},
+							{{0.5385, 0.745}, 1}
+						};
+					};
+				};
+				class Pylon10
+				{
+					condition = "1-pylonSelected10";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.5555, 0.78}, 1},
+							{{0.5855, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon10Selected
+				{
+					condition = "pylonSelected10";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.5555, 0.745}, 1},
+							{{0.5855, 0.745}, 1}
+						};
+					};
+				};
+				class Pylon8
+				{
+					condition = "1-pylonSelected8";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.6025, 0.78}, 1},
+							{{0.6325, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon8Selected
+				{
+					condition = "pylonSelected8";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.6025, 0.745}, 1},
+							{{0.6325, 0.745}, 1}
+						};
+					};
+				};
+				class Pylon6
+				{
+					condition = "1-pylonSelected6";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.6495, 0.78}, 1},
+							{{0.6795, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon6Selected
+				{
+					condition = "pylonSelected6";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.6495, 0.745}, 1},
+							{{0.6795, 0.745}, 1}
+						};
+					};
+				};
+				class Pylon4
+				{
+					condition = "1-pylonSelected4";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.6965, 0.78}, 1},
+							{{0.7265, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon4Selected
+				{
+					condition = "pylonSelected4";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.6965, 0.745}, 1},
+							{{0.7265, 0.745}, 1}
+						};
+					};
+				};
+				class Pylon2
+				{
+					condition = "1-pylonSelected2";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.7435, 0.78}, 1},
+							{{0.7735, 0.78}, 1}
+						};
+					};
+				};
+				class Pylon2Selected
+				{
+					condition = "pylonSelected2";
+					class PylonLine
+					{
+						type = "line";
+						width = 6;
+						points[] =
+						{
+							{{0.7435, 0.745}, 1},
+							{{0.7735, 0.745}, 1}
+						};
+					};
+				};
 				class PylonName1
 				{
 					type = "pylonicon";
-					name = "rhs_rus_ammoname_right";
-					pos[] = {{0.025, 0.78}, 1};
+					pos[] = {{0.74, 0.73}, 1};
 					pylon = 1;
+					name = "rhs_rus_ammoname";
 				};
 				class PylonName2: PylonName1
 				{
@@ -1289,461 +1349,745 @@ class MFD
 					pylon = 12;
 				};
 			};
-			class Ammo
+			class ILS
 			{
-				type = "text";
-				source = "ammo";
-				align = "right";
-				scale = 1;
-				sourceScale = 1;
-				pos[] = {{0.02, 0.855}, 1};
-				right[] = {{0.07, 0.855}, 1};
-				down[] = {{0.02, 0.905}, 1};
-			};
-			class CMText
-			{
-				type = "text";
-				source = "static";
-				align = "left";
-				scale = 1;
-				sourceScale = 1;
-				text = "ЛТЦ";
-				pos[] = {{0.98, 0.8}, 1};
-				right[] = {{1.03, 0.8}, 1};
-				down[] = {{0.98, 0.85}, 1};
-			};
-			class CMAmmo
-			{
-				type = "text";
-				source = "cmammo";
-				align = "left";
-				scale = 1;
-				sourceScale = 1;
-				pos[] = {{0.98, 0.855}, 1};
-				right[] = {{1.03, 0.855}, 1};
-				down[] = {{0.98, 0.905}, 1};
-			};
-			class RadarOn
-			{
-				type = "group";
-				condition = "activeSensorsOn";
-				class RadarOnText
+				condition = "ils";
+				class Glideslope
 				{
-					type = "text";
-					source = "static";
-					align = "right";
-					scale = 1;
-					sourceScale = 1;
-					text = "РЛ";
-					pos[] = {{0.02, 0.35}, 1};
-					right[] = {{0.07, 0.35}, 1};
-					down[] = {{0.02, 0.4}, 1};
-				};
-			};
-			class GunCCIP
-			{
-				type = "group";
-				condition = "-2+(mgun+rocket)*ImpactDistance";
-				class Circle
-				{
-					type = "line";
-					width = 4;
-					points[] =
+					cliptl[] = {0, 0};
+					clipbr[] = {1, 1};
+					class ILS
 					{
-						{"ImpactPointRelative", {0, -0.04806}, 1},
-						{"ImpactPointRelative", {0.01553, -0.04642}, 1},
-						{"ImpactPointRelative", {0.03, -0.04162}, 1},
-						{"ImpactPointRelative", {0.04243, -0.03398}, 1},
-						{"ImpactPointRelative", {0.05196, -0.02403}, 1},
-						{"ImpactPointRelative", {0.05796, -0.01244}, 1},
-						{"ImpactPointRelative", {0.06, 0}, 1},
-						{"ImpactPointRelative", {0.05796, 0.01244}, 1},
-						{"ImpactPointRelative", {0.05196, 0.02403}, 1},
-						{"ImpactPointRelative", {0.04243, 0.03398}, 1},
-						{"ImpactPointRelative", {0.03, 0.04162}, 1},
-						{"ImpactPointRelative", {0.01553, 0.04642}, 1},
-						{"ImpactPointRelative", {0, 0.04806}, 1},
-						{"ImpactPointRelative", {-0.01553, 0.04642}, 1},
-						{"ImpactPointRelative", {-0.03, 0.04162}, 1},
-						{"ImpactPointRelative", {-0.04243, 0.03398}, 1},
-						{"ImpactPointRelative", {-0.05196, 0.02403}, 1},
-						{"ImpactPointRelative", {-0.05796, 0.01244}, 1},
-						{"ImpactPointRelative", {-0.06, 0}, 1},
-						{"ImpactPointRelative", {-0.05796, -0.01244}, 1},
-						{"ImpactPointRelative", {-0.05196, -0.02403}, 1},
-						{"ImpactPointRelative", {-0.04243, -0.03398}, 1},
-						{"ImpactPointRelative", {-0.03, -0.04162}, 1},
-						{"ImpactPointRelative", {-0.01553, -0.04642}, 1},
-						{"ImpactPointRelative", {0, -0.04806}, 1},
-						{},
-						{"ImpactPointRelative", {-0.005, 0}, 1},
-						{"ImpactPointRelative", {0.005, 0}, 1},
-						{},
-						{"ImpactPointRelative", {0, -0.00401}, 1},
-						{"ImpactPointRelative", {0, 0.00401}, 1}
+						type = "line";
+						points[] =
+						{
+							{"ILS_W", {-0.23999999, 0}, 1},
+							{"ILS_W", {0.23999999, 0}, 1},
+							{},
+							{"ILS_W", {-0.23999999, -0.0244138}, 1},
+							{"ILS_W", {-0.23999999, 0.0244138}, 1},
+							{},
+							{"ILS_W", {-0.12, -0.018310299}, 1},
+							{"ILS_W", {-0.12, 0.018310299}, 1},
+							{},
+							{"ILS_W", {0, -0.0244138}, 1},
+							{"ILS_W", {0, 0.0244138}, 1},
+							{},
+							{"ILS_W", {0.12, -0.018310299}, 1},
+							{"ILS_W", {0.12, 0.018310299}, 1},
+							{},
+							{"ILS_W", {0.23999999, -0.0244138}, 1},
+							{"ILS_W", {0.23999999, 0.0244138}, 1},
+							{},
+							{"ILS_H", {0, -0.244138}, 1},
+							{"ILS_H", {0, 0.244138}, 1},
+							{},
+							{"ILS_H", {-0.024, -0.244138}, 1},
+							{"ILS_H", {0.024, -0.244138}, 1},
+							{},
+							{"ILS_H", {-0.017999999, -0.122069}, 1},
+							{"ILS_H", {0.017999999, -0.122069}, 1},
+							{},
+							{"ILS_H", {-0.024, 0}, 1},
+							{"ILS_H", {0.024, 0}, 1},
+							{},
+							{"ILS_H", {-0.017999999, 0.122069}, 1},
+							{"ILS_H", {0.017999999, 0.122069}, 1},
+							{},
+							{"ILS_H", {-0.024, 0.244138}, 1},
+							{"ILS_H", {0.024, 0.244138}, 1}
+						};
 					};
-				};
-				class Distance
-				{
-					type = "text";
-					source = "ImpactDistance";
-					align = "center";
-					scale = 1;
-					sourceScale = 0.001;
-					sourcePrecision = 1;
-					max = 15;
-					pos[] = {"ImpactPointRelative", {0, 0.065}, 1};
-					right[] = {"ImpactPointRelative", {0.045, 0.065}, 1};
-					down[] = {"ImpactPointRelative", {0, 0.11}, 1};
-				};
-			};
-			class BombCCIP
-			{
-				type = "group";
-				condition = "bomb";
-				class Circle
-				{
-					type = "line";
-					width = 4;
-					points[] =
+					class airport
 					{
-						{"ImpactPoint", {0, -0.06408}, 1},
-						{"ImpactPoint", {0.02071, -0.0619}, 1},
-						{"ImpactPoint", {0.04, -0.0555}, 1},
-						{"ImpactPoint", {0.05657, -0.04531}, 1},
-						{"ImpactPoint", {0.06928, -0.03204}, 1},
-						{"ImpactPoint", {0.07727, -0.01659}, 1},
-						{"ImpactPoint", {0.08, 0}, 1},
-						{"ImpactPoint", {0.07727, 0.01659}, 1},
-						{"ImpactPoint", {0.06928, 0.03204}, 1},
-						{"ImpactPoint", {0.05657, 0.04531}, 1},
-						{"ImpactPoint", {0.04, 0.0555}, 1},
-						{"ImpactPoint", {0.02071, 0.0619}, 1},
-						{"ImpactPoint", {0, 0.06408}, 1},
-						{"ImpactPoint", {-0.02071, 0.0619}, 1},
-						{"ImpactPoint", {-0.04, 0.0555}, 1},
-						{"ImpactPoint", {-0.05657, 0.04531}, 1},
-						{"ImpactPoint", {-0.06928, 0.03204}, 1},
-						{"ImpactPoint", {-0.07727, 0.01659}, 1},
-						{"ImpactPoint", {-0.08, 0}, 1},
-						{"ImpactPoint", {-0.07727, -0.01659}, 1},
-						{"ImpactPoint", {-0.06928, -0.03204}, 1},
-						{"ImpactPoint", {-0.05657, -0.04531}, 1},
-						{"ImpactPoint", {-0.04, -0.0555}, 1},
-						{"ImpactPoint", {-0.02071, -0.0619}, 1},
-						{"ImpactPoint", {0, -0.06408}, 1},
-						{},
-						{"ImpactPoint", {-0.02, 0}, 1},
-						{"ImpactPoint", {0.02, 0}, 1},
-						{},
-						{"ImpactPoint", {0, -0.01602}, 1},
-						{"ImpactPoint", {0, 0.01602}, 1},
-						{},
-						{"Velocity", 1, "Limit", 1, {0, 0.01762}, 1},
-						{"ImpactPoint", {0, -0.06408}, 1}
-					};
-				};
-				class Distance
-				{
-					type = "text";
-					source = "ImpactDistance";
-					align = "center";
-					scale = 1;
-					sourceScale = 0.001;
-					sourcePrecision = 1;
-					max = 15;
-					pos[] = {"ImpactPoint", {0, 0.08}, 1};
-					right[] = {"ImpactPoint", {0.045, 0.08}, 1};
-					down[] = {"ImpactPoint", {0, 0.125}, 1};
-				};
-			};
-			class AAMissile
-			{
-				type = "group";
-				condition = "AAmissile";
-				class Circle
-				{
-					type = "line";
-					width = 4;
-					points[] =
-					{
-						{"Boresight", {0, -0.05607}, 1},
-						{"Boresight", {0.01812, -0.05416}, 1},
-						{"Boresight", {0.035, -0.04856}, 1},
-						{"Boresight", {0.0495, -0.03965}, 1},
-						{"Boresight", {0.06062, -0.02804}, 1},
-						{"Boresight", {0.06761, -0.01451}, 1},
-						{"Boresight", {0.07, 0}, 1},
-						{"Boresight", {0.06761, 0.01451}, 1},
-						{"Boresight", {0.06062, 0.02804}, 1},
-						{"Boresight", {0.0495, 0.03965}, 1},
-						{"Boresight", {0.035, 0.04856}, 1},
-						{"Boresight", {0.01812, 0.05416}, 1},
-						{"Boresight", {0, 0.05607}, 1},
-						{"Boresight", {-0.01812, 0.05416}, 1},
-						{"Boresight", {-0.035, 0.04856}, 1},
-						{"Boresight", {-0.0495, 0.03965}, 1},
-						{"Boresight", {-0.06062, 0.02804}, 1},
-						{"Boresight", {-0.06761, 0.01451}, 1},
-						{"Boresight", {-0.07, 0}, 1},
-						{"Boresight", {-0.06761, -0.01451}, 1},
-						{"Boresight", {-0.06062, -0.02804}, 1},
-						{"Boresight", {-0.0495, -0.03965}, 1},
-						{"Boresight", {-0.035, -0.04856}, 1},
-						{"Boresight", {-0.01812, -0.05416}, 1},
-						{"Boresight", {0, -0.05607}, 1}
+						type = "line";
+						points[] =
+						{
+							{"airport1", 1},
+							{"airport2", 1},
+							{"airport4", 1},
+							{"airport3", 1},
+							{"airport1", 1}
+						};
 					};
 				};
 			};
-			class ATMissile
-			{
-				type = "group";
-				condition = "ATmissile";
-				class Corners
-				{
-					type = "line";
-					width = 4;
-					points[] =
-					{
-						{"Boresight", {-0.045, -0.05607}, 1},
-						{"Boresight", {-0.07, -0.05607}, 1},
-						{"Boresight", {-0.07, -0.03605}, 1},
-						{},
-						{"Boresight", {0.045, -0.05607}, 1},
-						{"Boresight", {0.07, -0.05607}, 1},
-						{"Boresight", {0.07, -0.03605}, 1},
-						{},
-						{"Boresight", {0.045, 0.05607}, 1},
-						{"Boresight", {0.07, 0.05607}, 1},
-						{"Boresight", {0.07, 0.03605}, 1},
-						{},
-						{"Boresight", {-0.045, 0.05607}, 1},
-						{"Boresight", {-0.07, 0.05607}, 1},
-						{"Boresight", {-0.07, 0.03605}, 1}
-					};
-				};
-			};
-			class TargetGroup
-			{
-				type = "group";
-				condition = "TargetHeight>=1";
-				class Box
-				{
-					type = "line";
-					width = 4;
-					points[] =
-					{
-						{"Target", 1, "Limit", 1, {0, -0.03605}, 1},
-						{"Target", 1, "Limit", 1, {0.045, 0}, 1},
-						{"Target", 1, "Limit", 1, {0, 0.03605}, 1},
-						{"Target", 1, "Limit", 1, {-0.045, 0}, 1},
-						{"Target", 1, "Limit", 1, {0, -0.03605}, 1}
-					};
-				};
-			};
-			class Locking
-			{
-				type = "group";
-				condition = "missilelocking";
-				blinkingPattern[] = {0.2, 0.5};
-				blinkingStartsOn = 1;
-				class Text
-				{
-					type = "text";
-					source = "static";
-					align = "center";
-					scale = 1;
-					sourceScale = 1;
-					text = "ПР";
-					pos[] = {{0.5, 0.7}, 1};
-					right[] = {{0.56, 0.7}, 1};
-					down[] = {{0.5, 0.76}, 1};
-				};
-			};
-			class Locked
-			{
-				type = "group";
-				condition = "missilelocked";
-				class Text
-				{
-					type = "text";
-					source = "static";
-					align = "center";
-					scale = 1;
-					sourceScale = 1;
-					text = "ПР";
-					pos[] = {{0.5, 0.7}, 1};
-					right[] = {{0.56, 0.7}, 1};
-					down[] = {{0.5, 0.76}, 1};
-				};
-			};
-			class Incoming
-			{
-				type = "group";
-				condition = "incomingmissile";
-				blinkingPattern[] = {0.2, 0.5};
-				blinkingStartsOn = 1;
-				class Text
-				{
-					type = "text";
-					source = "static";
-					align = "center";
-					scale = 1;
-					sourceScale = 1;
-					text = "РАКЕТА";
-					pos[] = {{0.5, 0.36}, 1};
-					right[] = {{0.56, 0.36}, 1};
-					down[] = {{0.5, 0.42}, 1};
-				};
-			};
-			class Stall
-			{
-				type = "group";
-				condition = "stall";
-				blinkingPattern[] = {0.2, 0.5};
-				blinkingStartsOn = 1;
-				class Text
-				{
-					type = "text";
-					source = "static";
-					align = "center";
-					scale = 1;
-					sourceScale = 1;
-					text = "СКОРОСТЬ";
-					pos[] = {{0.5, 0.43}, 1};
-					right[] = {{0.555, 0.43}, 1};
-					down[] = {{0.5, 0.485}, 1};
-				};
-			};
-			class PilotCamera
+			class HeadingArrow
 			{
 				type = "line";
-				width = 2;
+				width = 3;
 				points[] =
 				{
-					{"PilotCamera", 1, "Limit", 1, {-0.02, -0.01602}, 1},
-					{"PilotCamera", 1, "Limit", 1, {-0.02, 0.01602}, 1},
-					{},
-					{"PilotCamera", 1, "Limit", 1, {0.02, -0.01602}, 1},
-					{"PilotCamera", 1, "Limit", 1, {0.02, 0.01602}, 1}
+					{{0.47999999, 0.36500001}, 1},
+					{{0.5, 0.345}, 1},
+					{{0.51999998, 0.36500001}, 1},
+					{{0.47999999, 0.36500001}, 1}
 				};
 			};
-			class Waypoint
+			class HeadingLine
 			{
-				type = "group";
-				condition = "wpvalid";
-				class Mark
+				type = "line";
+				width = 4;
+				points[] =
 				{
-					type = "line";
-					width = 2;
-					points[] =
-					{
-						{"WPPoint", 1, "Limit", 1, {-0.02, -0.035}, 1},
-						{"WPPoint", 1, "Limit", 1, {0, 0}, 1},
-						{"WPPoint", 1, "Limit", 1, {0.02, -0.035}, 1}
-					};
+					{{0.34999999, 0.34}, 1},
+					{{0.64999998, 0.34}, 1}
 				};
-				class Dist
+			};
+			class HeadingScale
+			{
+				type = "scale";
+				horizontal = 1;
+				source = "heading";
+				sourcescale = 0.1;
+				width = 4;
+				nevereatseaweed = 0;
+				refreshrate = 0.1;
+				top = 0.34999999;
+				center = 0.5;
+				bottom = 0.64999998;
+				linexleft = 0.338;
+				lineyright = 0.32800001;
+				linexleftmajor = 0.338;
+				lineyrightmajor = 0.31799999;
+				majorlineeach = 2;
+				numbereach = 2;
+				step = 0.5;
+				stepsize = 0.052631602;
+				align = "center";
+				scale = 1;
+				pos[] = {0.34999999, 0.27000001};
+				right[] = {0.40000001, 0.27000001};
+				down[] = {0.34999999, 0.31};
+			};
+			class MarchGroup
+			{
+				condition = "1-(bomb+mgun+atmissile+aamissile+rocket)";
+				class MarchText
+				{
+					type = "text";
+					source = "static";
+					text = "МРШ";
+					scale = 1;
+					sourcescale = 1;
+					align = "center";
+					pos[] = {{0.18000001, 0.75}, 1};
+					right[] = {{0.23, 0.75}, 1};
+					down[] = {{0.18000001, 0.80000001}, 1};
+				};
+				class SpeedNumber0
 				{
 					type = "text";
 					source = "WPDist";
+					sourcescale = 0.001;
+					sourceprecision = 1;
 					align = "center";
 					scale = 1;
-					sourceScale = 0.001;
-					sourcePrecision = 1;
-					pos[] = {{0.5, 0.83}, 1};
-					right[] = {{0.545, 0.83}, 1};
-					down[] = {{0.5, 0.875}, 1};
+					pos[] = {{0.5, 0.75}, 1};
+					right[] = {{0.55000001, 0.75}, 1};
+					down[] = {{0.5, 0.80000001}, 1};
+				};
+				class WP
+				{
+					condition = "wpvalid";
+					class shape
+					{
+						type = "line";
+						width = 4;
+						points[] =
+						{
+							{"WPPoint", {0, -0.040689699}, 1},
+							{"WPPoint", {0.0069439998, -0.040071201}, 1},
+							{"WPPoint", {0.01368, -0.0382361}, 1},
+							{"WPPoint", {0.02, -0.035237201}, 1},
+							{"WPPoint", {0.025712, -0.031168301}, 1},
+							{"WPPoint", {0.03064, -0.0261553}, 1},
+							{"WPPoint", {0.034639999, -0.020344799}, 1},
+							{"WPPoint", {0.037588, -0.0139159}, 1},
+							{"WPPoint", {0.039391998, -0.0070637199}, 1},
+							{"WPPoint", {0.039999999, 0}, 1},
+							{"WPPoint", {0.039391998, 0.0070637199}, 1},
+							{"WPPoint", {0.037588, 0.0139159}, 1},
+							{"WPPoint", {0.034639999, 0.020344799}, 1},
+							{"WPPoint", {0.03064, 0.0261553}, 1},
+							{"WPPoint", {0.025712, 0.031168301}, 1},
+							{"WPPoint", {0.02, 0.035237201}, 1},
+							{"WPPoint", {0.01368, 0.0382361}, 1},
+							{"WPPoint", {0.0069439998, 0.040071201}, 1},
+							{"WPPoint", {0, 0.040689699}, 1},
+							{"WPPoint", {-0.0069439998, 0.040071201}, 1},
+							{"WPPoint", {-0.01368, 0.0382361}, 1},
+							{"WPPoint", {-0.02, 0.035237201}, 1},
+							{"WPPoint", {-0.025712, 0.031168301}, 1},
+							{"WPPoint", {-0.03064, 0.0261553}, 1},
+							{"WPPoint", {-0.034639999, 0.020344799}, 1},
+							{"WPPoint", {-0.037588, 0.0139159}, 1},
+							{"WPPoint", {-0.039391998, 0.0070637199}, 1},
+							{"WPPoint", {-0.039999999, 0}, 1},
+							{"WPPoint", {-0.039391998, -0.0070637199}, 1},
+							{"WPPoint", {-0.037588, -0.0139159}, 1},
+							{"WPPoint", {-0.034639999, -0.020344799}, 1},
+							{"WPPoint", {-0.03064, -0.0261553}, 1},
+							{"WPPoint", {-0.025712, -0.031168301}, 1},
+							{"WPPoint", {-0.02, -0.035237201}, 1},
+							{"WPPoint", {-0.01368, -0.0382361}, 1},
+							{"WPPoint", {-0.0069439998, -0.040071201}, 1},
+							{"WPPoint", {0, -0.040689699}, 1},
+							{}
+						};
+					};
 				};
 			};
-			class Flaps
+			class HelmetModeGroup
 			{
-				type = "group";
-				condition = "flaps";
-				class Text
+				condition = "user2*(bomb+mgun+atmissile+aamissile+rocket)";
+				class HelmetText
 				{
 					type = "text";
 					source = "static";
-					align = "left";
+					text = "ШЛМ";
 					scale = 1;
-					sourceScale = 1;
-					text = "ЗАКР";
-					pos[] = {{0.98, 0.74}, 1};
-					right[] = {{1.03, 0.74}, 1};
-					down[] = {{0.98, 0.79}, 1};
+					sourcescale = 1;
+					align = "center";
+					pos[] = {{0.18000001, 0.75}, 1};
+					right[] = {{0.23, 0.75}, 1};
+					down[] = {{0.18000001, 0.80000001}, 1};
 				};
-			};
-			class Landing
-			{
-				type = "group";
-				condition = "ils";
-				class Gear
+				class BWBText
 				{
 					type = "text";
 					source = "static";
+					text = "БВБ";
+					scale = 1;
+					sourcescale = 1;
+					align = "center";
+					pos[] = {{0.18000001, 0.79000002}, 1};
+					right[] = {{0.23, 0.79000002}, 1};
+					down[] = {{0.18000001, 0.83999997}, 1};
+				};
+			};
+			class MGun
+			{
+				condition = "mgun";
+				class AmmoBox
+				{
+					type = "line";
+					width = 3;
+					points[] =
+					{
+						{{0.75700003, 0.74800003}, 1},
+						{{0.75700003, 0.78200001}, 1},
+						{{0.72299999, 0.78200001}, 1},
+						{{0.72299999, 0.74800003}, 1},
+						{{0.75700003, 0.74800003}, 1},
+						{}
+					};
+				};
+				class Full
+				{
+					condition = "ammo>=113";
+					class AmmoText
+					{
+						type = "text";
+						source = "static";
+						text = "4";
+						scale = 1;
+						sourcescale = 1;
+						align = "center";
+						pos[] = {{0.74000001, 0.745}, 1};
+						right[] = {{0.78500003, 0.745}, 1};
+						down[] = {{0.74000001, 0.79000002}, 1};
+					};
+				};
+				class AlmostFull
+				{
+					condition = "(ammo>=75)*(ammo<=112)";
+					class AmmoText
+					{
+						type = "text";
+						source = "static";
+						text = "3";
+						scale = 1;
+						sourcescale = 1;
+						align = "center";
+						pos[] = {{0.74000001, 0.74000001}, 1};
+						right[] = {{0.78500003, 0.74000001}, 1};
+						down[] = {{0.74000001, 0.78500003}, 1};
+					};
+				};
+				class Half
+				{
+					condition = "(ammo>=38)*(ammo<=74)";
+					class AmmoText
+					{
+						type = "text";
+						source = "static";
+						text = "2";
+						scale = 1;
+						sourcescale = 1;
+						align = "center";
+						pos[] = {{0.74000001, 0.74000001}, 1};
+						right[] = {{0.78500003, 0.74000001}, 1};
+						down[] = {{0.74000001, 0.78500003}, 1};
+					};
+				};
+				class AlmostEmpty
+				{
+					condition = "(ammo>=1)*(ammo<=37)";
+					class AmmoText
+					{
+						type = "text";
+						source = "static";
+						text = "1";
+						scale = 1;
+						sourcescale = 1;
+						align = "center";
+						pos[] = {{0.74000001, 0.745}, 1};
+						right[] = {{0.78500003, 0.745}, 1};
+						down[] = {{0.74000001, 0.79000002}, 1};
+					};
+				};
+				class Empty
+				{
+					condition = "ammo<=0";
+					class AmmoText
+					{
+						type = "text";
+						source = "static";
+						text = "0";
+						scale = 1;
+						sourcescale = 1;
+						align = "center";
+						pos[] = {{0.74000001, 0.745}, 1};
+						right[] = {{0.78500003, 0.745}, 1};
+						down[] = {{0.74000001, 0.79000002}, 1};
+					};
+				};
+				class CrossCondition
+				{
+					condition = "impactDistance*(altitudeAGL>=5)";
+					class Cross
+					{
+						type = "line";
+						width = 3;
+						points[] =
+						{
+							{"ImpactPointRelative", {0, -0.025431}, 1},
+							{"ImpactPointRelative", {0, -0.0152586}, 1},
+							{},
+							{"ImpactPointRelative", {0, 0.025431}, 1},
+							{"ImpactPointRelative", {0, 0.0152586}, 1},
+							{},
+							{"ImpactPointRelative", {-0.025, 0}, 1},
+							{"ImpactPointRelative", {-0.015, 0}, 1},
+							{},
+							{"ImpactPointRelative", {0.025, 0}, 1},
+							{"ImpactPointRelative", {0.015, 0}, 1},
+							{},
+							{"ImpactPointRelative", {0, -0.0020000001}, 1},
+							{"ImpactPointRelative", {0, 0.0020000001}, 1},
+							{},
+							{"ImpactPointRelative", {-0.0020000001, 0}, 1},
+							{"ImpactPointRelative", {0.0020000001, 0}, 1},
+							{}
+						};
+					};
+					class Circle
+					{
+						type = "line";
+						width = 4;
+						points[] =
+						{
+							{"ImpactPointRelative", {0, -0.0260414}, 1},
+							{"ImpactPointRelative", {0, -0.032551698}, 1},
+							{"MissileFlightTimeRot1", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot2", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot3", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot4", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot5", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot6", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot7", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot8", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot9", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot10", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot11", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot12", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot13", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot14", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot15", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot16", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot17", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot18", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot19", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot20", {0, 0.032000002}, 1, "ImpactPointRelative", 1},
+							{"MissileFlightTimeRot20", {0, 0.025599999}, 1, "ImpactPointRelative", 1}
+						};
+					};
+				};
+			};
+			class BombCrosshairGroup
+			{
+				type = "group";
+				condition = "bomb+rocket*impactDistance";
+				class BombCrosshair
+				{
+					type = "line";
+					width = 4;
+					points[] =
+					{
+						{"ImpactPoint", {0, -0.040689699}, 1},
+						{"ImpactPoint", {0.0069439998, -0.040071201}, 1},
+						{"ImpactPoint", {0.01368, -0.0382361}, 1},
+						{"ImpactPoint", {0.02, -0.035237201}, 1},
+						{"ImpactPoint", {0.025712, -0.031168301}, 1},
+						{"ImpactPoint", {0.03064, -0.0261553}, 1},
+						{"ImpactPoint", {0.034639999, -0.020344799}, 1},
+						{"ImpactPoint", {0.037588, -0.0139159}, 1},
+						{"ImpactPoint", {0.039391998, -0.0070637199}, 1},
+						{"ImpactPoint", {0.039999999, 0}, 1},
+						{"ImpactPoint", {0.039391998, 0.0070637199}, 1},
+						{"ImpactPoint", {0.037588, 0.0139159}, 1},
+						{"ImpactPoint", {0.034639999, 0.020344799}, 1},
+						{"ImpactPoint", {0.03064, 0.0261553}, 1},
+						{"ImpactPoint", {0.025712, 0.031168301}, 1},
+						{"ImpactPoint", {0.02, 0.035237201}, 1},
+						{"ImpactPoint", {0.01368, 0.0382361}, 1},
+						{"ImpactPoint", {0.0069439998, 0.040071201}, 1},
+						{"ImpactPoint", {0, 0.040689699}, 1},
+						{"ImpactPoint", {-0.0069439998, 0.040071201}, 1},
+						{"ImpactPoint", {-0.01368, 0.0382361}, 1},
+						{"ImpactPoint", {-0.02, 0.035237201}, 1},
+						{"ImpactPoint", {-0.025712, 0.031168301}, 1},
+						{"ImpactPoint", {-0.03064, 0.0261553}, 1},
+						{"ImpactPoint", {-0.034639999, 0.020344799}, 1},
+						{"ImpactPoint", {-0.037588, 0.0139159}, 1},
+						{"ImpactPoint", {-0.039391998, 0.0070637199}, 1},
+						{"ImpactPoint", {-0.039999999, 0}, 1},
+						{"ImpactPoint", {-0.039391998, -0.0070637199}, 1},
+						{"ImpactPoint", {-0.037588, -0.0139159}, 1},
+						{"ImpactPoint", {-0.034639999, -0.020344799}, 1},
+						{"ImpactPoint", {-0.03064, -0.0261553}, 1},
+						{"ImpactPoint", {-0.025712, -0.031168301}, 1},
+						{"ImpactPoint", {-0.02, -0.035237201}, 1},
+						{"ImpactPoint", {-0.01368, -0.0382361}, 1},
+						{"ImpactPoint", {-0.0069439998, -0.040071201}, 1},
+						{"ImpactPoint", {0, -0.040689699}, 1},
+						{},
+						{},
+						{"ImpactPoint", {0, 0.0049999999}, 1},
+						{"ImpactPoint", {0.0049999999, -0}, 1},
+						{"ImpactPoint", {0, -0.0049999999}, 1},
+						{"ImpactPoint", {-0.0049999999, -0}, 1},
+						{"ImpactPoint", {0, 0.0049999999}, 1}
+					};
+				};
+			};
+			class AAMissilesGroup
+			{
+				type = "group";
+				condition = "aamissile";
+				class PPSGroup
+				{
+					condition = "1";
+					class GText
+					{
+						type = "text";
+						source = "static";
+						text = "ППС";
+						align = "left";
+						scale = 1;
+						pos[] = {{0.18000001, 0.38999999}, 1};
+						right[] = {{0.23, 0.38999999}, 1};
+						down[] = {{0.18000001, 0.44}, 1};
+					};
+				};
+				class ZPSGroup: PPSGroup
+				{
+					condition = "0";
+					class GText: GText
+					{
+						text = "ЗПС";
+					};
+				};
+			};
+			class TargetDiamond
+			{
+				class shape
+				{
+					type = "line";
+					width = 4;
+					points[] =
+					{
+						{"Target", 1, "Limit0109", 1, {0, -0.015}, 1},
+						{"Target", 1, "Limit0109", 1, {-0.0074999998, 0}, 1},
+						{"Target", 1, "Limit0109", 1, {0, 0.0125}, 1},
+						{"Target", 1, "Limit0109", 1, {0.0074999998, 0}, 1},
+						{"Target", 1, "Limit0109", 1, {0, -0.0125}, 1}
+					};
+				};
+			};
+			class TargetLocked
+			{
+				condition = "TargetHeight>=1";
+				class TargetSquare
+				{
+					type = "line";
+					width = 4;
+					points[] =
+					{
+						{"Target", 1, "Limit0109", 1, {0, -0.0508621}, 1},
+						{"Target", 1, "Limit0109", 1, {0.050000001, 0}, 1},
+						{"Target", 1, "Limit0109", 1, {0, 0.0508621}, 1},
+						{"Target", 1, "Limit0109", 1, {-0.050000001, 0}, 1},
+						{"Target", 1, "Limit0109", 1, {0, -0.0508621}, 1}
+					};
+				};
+				class TargetSpeed0
+				{
+					type = "text";
+					source = "static";
+					text = "0";
 					align = "left";
 					scale = 1;
-					sourceScale = 1;
-					text = "ШАССИ";
-					pos[] = {{0.98, 0.68}, 1};
-					right[] = {{1.03, 0.68}, 1};
-					down[] = {{0.98, 0.73}, 1};
+					pos[] = {{0.31, "0.09+0.15"}, 1};
+					right[] = {{0.34999999, "0.09+0.15"}, 1};
+					down[] = {{0.31, 0.285}, 1};
 				};
-				class Glideslope
+				class TargetSpeed: SpeedNumber0
+				{
+					source = "LarTargetSpeed";
+					sourcescale = 0.36000001;
+					pos[] = {{0.28999999, "0.09+0.15"}, 1};
+					right[] = {{0.33000001, "0.09+0.15"}, 1};
+					down[] = {{0.28999999, 0.285}, 1};
+				};
+				class TargetHeight0
+				{
+					type = "text";
+					source = "static";
+					text = "0";
+					align = "left";
+					scale = 1;
+					pos[] = {{0.81999999, "0.09+0.15"}, 1};
+					right[] = {{0.86000001, "0.09+0.15"}, 1};
+					down[] = {{0.81999999, 0.285}, 1};
+				};
+				class TargetHeight: AltitudeNumber0
+				{
+					source = "TargetHeight";
+					sourcescale = 0.1;
+					sourcelength = 1;
+					pos[] = {{0.80000001, "0.09+0.15"}, 1};
+					right[] = {{0.83999997, "0.09+0.15"}, 1};
+					down[] = {{0.80000001, 0.285}, 1};
+				};
+			};
+			class LAR
+			{
+				type = "group";
+				condition = "bomb+mgun+atmissile+aamissile+rocket";
+				class Lines
 				{
 					type = "line";
-					width = 2;
+					width = 3;
 					points[] =
 					{
-						{"ILS_W", {-0.24, 0}, 1},
-						{"ILS_W", {0.24, 0}, 1},
+						{{0.23999999, 0.375}, 1},
+						{{0.25999999, 0.375}, 1},
+						{{0.25999999, 0.69499999}, 1},
+						{{0.23999999, 0.69499999}, 1},
 						{},
-						{"ILS_W", {-0.24, -0.01602}, 1},
-						{"ILS_W", {-0.24, 0.01602}, 1},
+						{{0.23999999, 0.63099998}, 1},
+						{{0.25999999, 0.63099998}, 1},
 						{},
-						{"ILS_W", {-0.12, -0.01602}, 1},
-						{"ILS_W", {-0.12, 0.01602}, 1},
+						{{0.23999999, 0.56699997}, 1},
+						{{0.25999999, 0.56699997}, 1},
 						{},
-						{"ILS_W", {0, -0.01602}, 1},
-						{"ILS_W", {0, 0.01602}, 1},
+						{{0.23999999, 0.50300002}, 1},
+						{{0.25999999, 0.50300002}, 1},
 						{},
-						{"ILS_W", {0.12, -0.01602}, 1},
-						{"ILS_W", {0.12, 0.01602}, 1},
+						{{0.23999999, 0.43900001}, 1},
+						{{0.25999999, 0.43900001}, 1},
 						{},
-						{"ILS_W", {0.24, -0.01602}, 1},
-						{"ILS_W", {0.24, 0.01602}, 1},
-						{},
-						{"ILS_H", {0, -0.19225}, 1},
-						{"ILS_H", {0, 0.19225}, 1},
-						{},
-						{"ILS_H", {-0.02, -0.19225}, 1},
-						{"ILS_H", {0.02, -0.19225}, 1},
-						{},
-						{"ILS_H", {-0.02, -0.09612}, 1},
-						{"ILS_H", {0.02, -0.09612}, 1},
-						{},
-						{"ILS_H", {-0.02, 0}, 1},
-						{"ILS_H", {0.02, 0}, 1},
-						{},
-						{"ILS_H", {-0.02, 0.09612}, 1},
-						{"ILS_H", {0.02, 0.09612}, 1},
-						{},
-						{"ILS_H", {-0.02, 0.19225}, 1},
-						{"ILS_H", {0.02, 0.19225}, 1}
+						{"LarTargetDist", -0.31999999, {0.27200001, 0.70700002}, 1},
+						{"LarTargetDist", -0.31999999, {0.25999999, 0.69499999}, 1},
+						{"LarTargetDist", -0.31999999, {0.27200001, 0.68300003}, 1},
+						{"LarTargetDist", -0.31999999, {0.27200001, 0.69199997}, 1},
+						{"LarTargetDist", -0.31999999, {0.28200001, 0.69199997}, 1},
+						{"LarTargetDist", -0.31999999, {0.28200001, 0.69800001}, 1},
+						{"LarTargetDist", -0.31999999, {0.27200001, 0.69800001}, 1},
+						{"LarTargetDist", -0.31999999, {0.27200001, 0.70700002}, 1}
 					};
 				};
-				class Runway
+				class RadarSearch
 				{
-					type = "line";
-					width = 2;
+					condition = "activeSensorsOn - missilelocked - missilelocking";
+					class Shape
+					{
+						type = "line";
+						width = 3;
+						points[] =
+						{
+							{{0.72500002, 0.375}, 1},
+							{{0.74000001, 0.375}, 1},
+							{{0.74000001, 0.69499999}, 1},
+							{{0.72500002, 0.69499999}, 1},
+							{},
+							{{0.74000001, 0.53500003}, 1},
+							{{0.72500002, 0.53500003}, 1},
+							{},
+							{{0.75999999, 0.51899999}, 1},
+							{{0.75999999, 0.551}, 1},
+							{},
+							{{0.755, 0.52219999}, 1},
+							{{0.74000001, 0.52219999}, 1},
+							{},
+							{{0.74000001, 0.5478}, 1},
+							{{0.755, 0.5478}, 1},
+							{},
+							{{0.47, 0.71499997}, 1},
+							{{0.52999997, 0.71499997}, 1}
+						};
+					};
+					class RadarTopText
+					{
+						type = "text";
+						source = "static";
+						text = "60";
+						scale = 1;
+						sourcescale = 1;
+						align = "center";
+						pos[] = {{"0.96-0.26", 0.35624999}, 1};
+						right[] = {{0.73500001, 0.35624999}, 1};
+						down[] = {{"0.96-0.26", 0.39125001}, 1};
+					};
+					class RadarElevText
+					{
+						type = "text";
+						source = "static";
+						text = "0";
+						scale = 1;
+						sourcescale = 1;
+						align = "center";
+						pos[] = {{"1.035-0.26", 0.51899999}, 1};
+						right[] = {{0.81, 0.51899999}, 1};
+						down[] = {{"1.035-0.26", 0.55400002}, 1};
+					};
+				};
+				class Poly
+				{
+					type = "polygon";
 					points[] =
 					{
-						{"Airport1", 1},
-						{"Airport2", 1},
-						{"Airport4", 1},
-						{"Airport3", 1},
-						{"Airport1", 1}
+						{{"LarAmmoMin", -0.31999999, {0.26100001, 0.69499999}, 1}, {"LarAmmoMin", -0.31999999, {0.26100001, 0.69999999}, 1}, {"LarAmmoMin", -0.31999999, {0.27200001, 0.69999999}, 1}, {"LarAmmoMin", -0.31999999, {0.27200001, 0.69499999}, 1}},
+						{{"LarAmmoMin", -0.31999999, {0.26100001, 0.62}, 1}, {"LarAmmoMin", -0.31999999, {0.26100001, 0.63}, 1}, {"LarAmmoMin", -0.31999999, {0.27200001, 0.63}, 1}, {"LarAmmoMin", -0.31999999, {0.27200001, 0.62}, 1}},
+						{{"LarAmmoMax", -0.31999999, {0.26100001, 0.78500003}, 1}, {"LarAmmoMax", -0.31999999, {0.26100001, 0.79000002}, 1}, {"LarAmmoMax", -0.31999999, {0.27200001, 0.79000002}, 1}, {"LarAmmoMax", -0.31999999, {0.27200001, 0.78500003}, 1}}
 					};
+				};
+				class LARText1
+				{
+					type = "text";
+					source = "LarTop";
+					sourcescale = "0.001*1.5";
+					scale = 1;
+					pos[] = {{0.235, 0.361}, 1};
+					right[] = {{0.27000001, 0.361}, 1};
+					down[] = {{0.235, 0.389}, 1};
+					align = "left";
+				};
+				class LARText2: LARText1
+				{
+					source = "LarTop";
+					sourceprecision = -1;
+					sourcescale = "0.0008*1.5";
+					pos[] = {{0.235, 0.42500001}, 1};
+					right[] = {{0.27000001, 0.42500001}, 1};
+					down[] = {{0.235, 0.45300001}, 1};
+				};
+				class LARText3: LARText1
+				{
+					source = "LarTop";
+					sourceprecision = -1;
+					sourcescale = "0.0006*1.5";
+					pos[] = {{0.235, 0.48899999}, 1};
+					right[] = {{0.27000001, 0.48899999}, 1};
+					down[] = {{0.235, 0.51700002}, 1};
+				};
+				class LARText4: LARText1
+				{
+					source = "LarTop";
+					sourceprecision = -1;
+					sourcescale = "0.0004*1.5";
+					pos[] = {{0.235, 0.55299997}, 1};
+					right[] = {{0.27000001, 0.55299997}, 1};
+					down[] = {{0.235, 0.58099997}, 1};
+				};
+				class LARText5: LARText1
+				{
+					source = "LarTop";
+					sourceprecision = -1;
+					sourcescale = "0.0002*1.5";
+					pos[] = {{0.235, 0.61699998}, 1};
+					right[] = {{0.27000001, 0.61699998}, 1};
+					down[] = {{0.235, 0.64499998}, 1};
+				};
+				class LARText6: LARText1
+				{
+					source = "static";
+					text = "0";
+					sourceprecision = -1;
+					sourcescale = "0.0002*1.5";
+					pos[] = {{0.235, 0.68099999}, 1};
+					right[] = {{0.27000001, 0.68099999}, 1};
+					down[] = {{0.235, 0.70899999}, 1};
+				};
+			};
+			class RadarBoxes
+			{
+				type = "radar";
+				pos0[] = {0.5, 0.52999997};
+				pos10[] = {1.08, 1.12};
+				width = 4;
+				points[] =
+				{
+					{{0, -0.040689699}, 1},
+					{{0.0069439998, -0.040071201}, 1},
+					{{0.01368, -0.0382361}, 1},
+					{{0.02, -0.035237201}, 1},
+					{{0.025712, -0.031168301}, 1},
+					{{0.03064, -0.0261553}, 1},
+					{{0.034639999, -0.020344799}, 1},
+					{{0.037588, -0.0139159}, 1},
+					{{0.039391998, -0.0070637199}, 1},
+					{{0.039999999, 0}, 1},
+					{{0.039391998, 0.0070637199}, 1},
+					{{0.037588, 0.0139159}, 1},
+					{{0.034639999, 0.020344799}, 1},
+					{{0.03064, 0.0261553}, 1},
+					{{0.025712, 0.031168301}, 1},
+					{{0.02, 0.035237201}, 1},
+					{{0.01368, 0.0382361}, 1},
+					{{0.0069439998, 0.040071201}, 1},
+					{{0, 0.040689699}, 1},
+					{{-0.0069439998, 0.040071201}, 1},
+					{{-0.01368, 0.0382361}, 1},
+					{{-0.02, 0.035237201}, 1},
+					{{-0.025712, 0.031168301}, 1},
+					{{-0.03064, 0.0261553}, 1},
+					{{-0.034639999, 0.020344799}, 1},
+					{{-0.037588, 0.0139159}, 1},
+					{{-0.039391998, 0.0070637199}, 1},
+					{{-0.039999999, 0}, 1},
+					{{-0.039391998, -0.0070637199}, 1},
+					{{-0.037588, -0.0139159}, 1},
+					{{-0.034639999, -0.020344799}, 1},
+					{{-0.03064, -0.0261553}, 1},
+					{{-0.025712, -0.031168301}, 1},
+					{{-0.02, -0.035237201}, 1},
+					{{-0.01368, -0.0382361}, 1},
+					{{-0.0069439998, -0.040071201}, 1},
+					{{0, -0.040689699}, 1},
+					{}
 				};
 			};
 		};
@@ -1759,6 +2103,7 @@ class MFD
 		borderBottom = 0;
 		enableParallax = 0;
 		font = "rhs_digital_font_rus";
+		turret[] = {-1};
 		color[] = {0.15, 1, 0.15, 1};
 		class Bones
 		{
@@ -2286,6 +2631,7 @@ class MFD
 		borderBottom = 0;
 		enableParallax = 0;
 		font = "rhs_digital_font_rus";
+		turret[] = {-1};
 		color[] = {0.15, 1, 0.15, 1};
 		class Bones
 		{

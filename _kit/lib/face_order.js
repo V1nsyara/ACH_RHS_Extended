@@ -42,8 +42,10 @@ function misplaced(L, refLod, opts) {
   // достаточно, чтобы куски материалов шли в порядке эталона (часть кусков могла исчезнуть)
   if (opts && opts.keepRuns && isSubsequence(runs(faces, keyer(opts)), runs(ref, key))) return 0;
   const rk = ranker(refLod, opts);
+  // opts.floating: материалы, чьё место задано намеренно и по эталону не сверяется (плоскость antiwater — после своих граней)
+  const free = opts && opts.floating ? new RegExp(opts.floating, 'i') : null;
   let max = 0, n = 0;
-  for (const f of faces) { const r = rk(f); if (r < max) n++; else max = r; }
+  for (const f of faces) { if (free && free.test(key(f))) continue; const r = rk(f); if (r < max) n++; else max = r; }
   return n;
 }
 

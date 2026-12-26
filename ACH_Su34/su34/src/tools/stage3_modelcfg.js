@@ -77,6 +77,15 @@ add('damageHideCanopy', hide('canopy', 'damage', 1));            // раньше
 // вспышка пушки: случайный поворот вокруг оси ствола на каждый выстрел
 add('muzzle_flash_rot', { type: 'rotation', source: 'muzzle_flash_source', selection: 'zasleh', begin: 'chamber_1', end: 'chamber_1_dir', sourceAddress: 'loop', minValue: 0, maxValue: 1, angle0: 0, angle1: 6.2831855 });
 
+// этап 11: факел форсажа, как на МиГ-29СМ RHS — виден от afterburner_source, хвост вытягивается, развёртка крутится
+bones.push(['ach_ab', ''], ['ach_ab_l', 'ach_ab'], ['ach_ab_l_end', 'ach_ab_l'], ['ach_ab_r', 'ach_ab'], ['ach_ab_r_end', 'ach_ab_r']);
+add('ach_ab_hide', { type: 'hide', source: 'afterburner_source', selection: 'ach_ab', minValue: 0, maxValue: 1, hideValue: 0, unHideValue: 0.1 });
+add('ach_ab_dead', hide('ach_ab', 'damage', 1));
+for (const s of ['l', 'r']) {
+  add(`ach_ab_${s}_spin`, { type: 'rotationZ', source: 'time', selection: `ach_ab_${s}`, axis: `ach_ab_${s}_axis`, sourceAddress: 'loop', minValue: 0, maxValue: 0.2, angle0: 0, angle1: 6.2831855 });
+  add(`ach_ab_${s}_grow`, { type: 'translation', source: 'afterburner_source', selection: `ach_ab_${s}_end`, axis: `ach_ab_${s}_axis`, minValue: 0, maxValue: 1, offset0: 1, offset1: 0 });
+}
+
 // камеры: как в образце BI Test_Plane_01 (pilotCamera) и у турелей (mainTurret / mainGun)
 const R = 6.2831855;
 add('PilotCamera_H', { type: 'rotationY', source: 'pilotCameraRotX', selection: 'pilotcamera_h', axis: 'pilotcamera_roth_axis', minValue: -R, maxValue: R, angle0: -R, angle1: R });

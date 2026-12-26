@@ -104,6 +104,18 @@ class CfgMagazines
 		author="ACH";
 		count=6;
 	};
+	// ОФ: фугасный M393A3 из RHS (в игре и в RHS нет готового магазина под него)
+	class ACH_Stryker_6Rnd_105mm_HE: 20Rnd_105mm_HEAT_MP_T_Red
+	{
+		author="ACH";
+		displayName="105 мм M393A3 ОФ";
+		displayNameShort="ОФ";
+		displayNameMFDFormat="HE";
+		descriptionShort="105-мм осколочно-фугасный выстрел M393A3";
+		ammo="rhs_ammo_M393A3";
+		initSpeed=750;
+		count=6;
+	};
 	// ---- M1129
 	class 8Rnd_82mm_Mo_shells;
 	class 8Rnd_82mm_Mo_Smoke_white;
@@ -238,7 +250,7 @@ class CfgWeapons
 	{
 		displayName="M68A2 105 мм";
 		author="ACH";
-		magazines[]={"ACH_Stryker_12Rnd_105mm_APFSDS","ACH_Stryker_6Rnd_105mm_HEAT"};
+		magazines[]={"ACH_Stryker_12Rnd_105mm_APFSDS","ACH_Stryker_6Rnd_105mm_HEAT","ACH_Stryker_6Rnd_105mm_HE"};
 		reloadTime=6;
 		magazineReloadTime=8;
 	};
@@ -1258,7 +1270,7 @@ class CfgVehicles
 				animationSourceGun="mainGun";
 				// 2026-12-02 (просьба пользователя): пуск дымовых завес — у наводчика (мортирки на его башне), не у командира
 				weapons[]={"ACH_Stryker_M68A2","ACH_Stryker_M240C","rhsusf_weap_M6"};
-				magazines[]={"ACH_Stryker_12Rnd_105mm_APFSDS","ACH_Stryker_6Rnd_105mm_HEAT","rhs_mag_762x51_M240_1200","rhs_mag_762x51_M240_1200","rhsusf_mag_L8A3_16"};
+				magazines[]={"ACH_Stryker_12Rnd_105mm_APFSDS","ACH_Stryker_6Rnd_105mm_HEAT","ACH_Stryker_6Rnd_105mm_HE","rhs_mag_762x51_M240_1200","rhs_mag_762x51_M240_1200","rhsusf_mag_L8A3_16"};
 				gunBeg="usti hlavne";
 				gunEnd="konec hlavne";
 				memoryPointGun="usti hlavne2";

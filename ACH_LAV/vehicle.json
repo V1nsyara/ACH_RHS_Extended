@@ -13,6 +13,7 @@
     },
     "interior": "lav_int",
     "own": "ach_lav_ad",
+    "floating": "antiwater",
     "alias": {
       "lav25gun1_5x_ca.paa|default.rvmat": "lav25gun1.5x_ca.paa|default.rvmat"
     }
@@ -30,9 +31,9 @@
       "title": "дыры в тенях"
     },
     {
-      "script": "lav_ad/src/tools/stage8_interior.js",
-      "fn": "interior",
-      "title": "интерьер башни LAV-AD по MDE (прореженный)"
+      "script": "lav_ad/src/tools/stage9_fixes.js",
+      "fn": "fixes",
+      "title": "LAV-AD: без десантного отсека, низ башни закрыт, antiwater в конце"
     }
   ]
 }
